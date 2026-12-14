@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 48,
-    "new": 11,
-    "audited": 16,
-    "demo_ready": 16,
+    "total_leads": 54,
+    "new": 7,
+    "audited": 22,
+    "demo_ready": 20,
     "contacted": 5,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 21,
+    "demos_built": 25,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 12,
-    "with_live_demo": 21,
+    "with_email": 16,
+    "with_live_demo": 25,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 48,
+      "count": 54,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 21,
-      "pct": 43.8
+      "count": 25,
+      "pct": 46.3
     },
     {
       "stage": "Hosted Live",
-      "count": 21,
-      "pct": 43.8
+      "count": 25,
+      "pct": 46.3
     },
     {
       "stage": "Contacted",
       "count": 5,
-      "pct": 10.4
+      "pct": 9.3
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 15,
+      "demos_built": 12,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 48
+    },
+    {
       "niche": "dentist",
       "total": 10,
       "demos_built": 2,
@@ -68,11 +77,11 @@
     {
       "niche": "clinic",
       "total": 10,
-      "demos_built": 1,
+      "demos_built": 2,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0,
-      "avg_health": 48
+      "avg_health": 59
     },
     {
       "niche": "gym",
@@ -82,15 +91,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 50
-    },
-    {
-      "niche": "auto_repair",
-      "total": 9,
-      "demos_built": 9,
-      "contacted": 0,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 41
     },
     {
       "niche": "salon",
@@ -105,7 +105,7 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 48,
+      "total": 54,
       "contacted": 5,
       "won": 0,
       "revenue": 0.0
@@ -156,10 +156,10 @@
     }
   ],
   "score_buckets": {
-    "critical": 9,
+    "critical": 12,
     "weak": 15,
-    "strong": 13,
-    "unaudited": 11
+    "strong": 20,
+    "unaudited": 7
   },
   "recent_emails": [
     {
@@ -200,18 +200,32 @@
   ],
   "recent_runs": [
     {
-      "id": 7,
-      "started_at": "2026-12-14T10:57:25.832187+00:00",
+      "id": 8,
+      "started_at": "2026-12-14T11:57:25.711535+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 7,
+      "started_at": "2026-12-14T10:57:25.832187+00:00",
+      "finished_at": "2026-12-14T10:59:34.198696+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "gym",
+      "discovered": 10,
+      "processed": 5,
+      "deployed": 21,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Bengaluru India: +10 leads, 5 demos built (5 skipped: no email), 21 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 6,
@@ -298,7 +312,7 @@
       "summary": "Target clinic in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Time-out' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informati). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-14T10:59:23.250703+00:00",
+  "server_time": "2026-12-14T11:59:57.608751+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
