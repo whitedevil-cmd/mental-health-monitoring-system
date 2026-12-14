@@ -3,8 +3,8 @@
     "total_leads": 38,
     "new": 11,
     "audited": 11,
-    "demo_ready": 16,
-    "contacted": 0,
+    "demo_ready": 11,
+    "contacted": 5,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 16,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 7,
     "with_live_demo": 16,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 0,
-      "pct": 0.0
+      "count": 5,
+      "pct": 13.2
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "dentist",
       "total": 10,
       "demos_built": 2,
-      "contacted": 0,
+      "contacted": 2,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 38
@@ -87,7 +87,7 @@
       "niche": "salon",
       "total": 9,
       "demos_built": 4,
-      "contacted": 0,
+      "contacted": 3,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 83
@@ -97,7 +97,7 @@
     {
       "city": "Bengaluru India",
       "total": 38,
-      "contacted": 0,
+      "contacted": 5,
       "won": 0,
       "revenue": 0.0
     }
@@ -142,7 +142,7 @@
     {
       "date": "2026-12-14",
       "label": "12-14",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -152,7 +152,43 @@
     "strong": 10,
     "unaudited": 11
   },
-  "recent_emails": [],
+  "recent_emails": [
+    {
+      "lead_name": "Vurve Salon|Jayanagar",
+      "to_email": "c***@vurvesalon.com",
+      "subject": "Quick speed fix + redesign preview for Vurve Salon Jayanagar",
+      "status": "sent",
+      "sent_at": "2026-12-14T10:06:11.746639+00:00"
+    },
+    {
+      "lead_name": "Vurve Salon | Indira Nagar",
+      "to_email": "c***@vurvesalon.com",
+      "subject": "Quick audit & lightning-fast redesign demo for Vurve Salon Indiranagar",
+      "status": "sent",
+      "sent_at": "2026-12-14T10:06:10.709528+00:00"
+    },
+    {
+      "lead_name": "Smilekraft Dental Clinic",
+      "to_email": "i***@smilekraftdc.in",
+      "subject": "Quick website audit & live preview for Smilekraft Dental",
+      "status": "sent",
+      "sent_at": "2026-12-14T10:06:09.683334+00:00"
+    },
+    {
+      "lead_name": "DDC Smiles Dental Clinic - Dentist in HSR Layout",
+      "to_email": "d***@gmail.com",
+      "subject": "Quick question regarding DDC Smiles website, Arpit from Digital Growth Studio",
+      "status": "sent",
+      "sent_at": "2026-12-14T10:06:08.672251+00:00"
+    },
+    {
+      "lead_name": "Bounce Salon & Spa, Indiranagar",
+      "to_email": "b***@gmail.com",
+      "subject": "Quick idea for Bounce Salon's website speed",
+      "status": "sent",
+      "sent_at": "2026-12-14T10:06:07.569198+00:00"
+    }
+  ],
   "recent_runs": [
     {
       "id": 6,
@@ -239,7 +275,7 @@
       "summary": "Target clinic in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Time-out' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informati). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-14T10:06:02.614301+00:00",
+  "server_time": "2026-12-14T10:06:12.070000+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
