@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 64,
-    "new": 7,
-    "audited": 24,
-    "demo_ready": 28,
+    "total_leads": 72,
+    "new": 5,
+    "audited": 33,
+    "demo_ready": 29,
     "contacted": 5,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 33,
+    "demos_built": 34,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 25,
-    "with_live_demo": 33,
+    "with_email": 26,
+    "with_live_demo": 34,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 64,
+      "count": 72,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 33,
-      "pct": 51.6
+      "count": 34,
+      "pct": 47.2
     },
     {
       "stage": "Hosted Live",
-      "count": 33,
-      "pct": 51.6
+      "count": 34,
+      "pct": 47.2
     },
     {
       "stage": "Contacted",
       "count": 5,
-      "pct": 7.8
+      "pct": 6.9
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 72
     },
     {
+      "niche": "clinic",
+      "total": 18,
+      "demos_built": 3,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 57
+    },
+    {
       "niche": "auto_repair",
       "total": 15,
       "demos_built": 12,
@@ -73,15 +82,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
-    },
-    {
-      "niche": "clinic",
-      "total": 10,
-      "demos_built": 2,
-      "contacted": 0,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 59
     },
     {
       "niche": "gym",
@@ -112,7 +112,7 @@
     },
     {
       "city": "Mumbai India",
-      "total": 10,
+      "total": 18,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0
@@ -163,10 +163,10 @@
     }
   ],
   "score_buckets": {
-    "critical": 12,
-    "weak": 15,
-    "strong": 30,
-    "unaudited": 7
+    "critical": 13,
+    "weak": 21,
+    "strong": 33,
+    "unaudited": 5
   },
   "recent_emails": [
     {
@@ -207,18 +207,32 @@
   ],
   "recent_runs": [
     {
-      "id": 9,
-      "started_at": "2026-12-14T12:57:25.802204+00:00",
+      "id": 10,
+      "started_at": "2026-12-14T13:57:25.816386+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Mumbai India",
-      "niche": "dentist",
+      "niche": "clinic",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 9,
+      "started_at": "2026-12-14T12:57:25.802204+00:00",
+      "finished_at": "2026-12-14T12:59:20.089543+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "dentist",
+      "discovered": 10,
+      "processed": 8,
+      "deployed": 33,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target dentist in Mumbai India: +10 leads, 8 demos built (2 skipped: no email), 33 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 8,
@@ -333,7 +347,7 @@
       "summary": "Target clinic in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Time-out' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informati). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-14T12:59:08.715490+00:00",
+  "server_time": "2026-12-14T13:59:00.088154+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
