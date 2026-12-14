@@ -1,0 +1,228 @@
+{
+  "stats": {
+    "total_leads": 29,
+    "new": 12,
+    "audited": 6,
+    "demo_ready": 11,
+    "contacted": 0,
+    "replied": 0,
+    "booked": 0,
+    "won": 0,
+    "lost": 0,
+    "demos_built": 11,
+    "total_revenue": 0.0,
+    "pipeline_value": 0.0,
+    "emails_sent_today": 0,
+    "with_email": 2,
+    "with_live_demo": 11,
+    "reply_rate_pct": 0.0,
+    "win_rate_pct": 0.0
+  },
+  "funnel": [
+    {
+      "stage": "Discovered",
+      "count": 29,
+      "pct": 100.0
+    },
+    {
+      "stage": "Demo Built",
+      "count": 11,
+      "pct": 37.9
+    },
+    {
+      "stage": "Hosted Live",
+      "count": 11,
+      "pct": 37.9
+    },
+    {
+      "stage": "Contacted",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "stage": "Replied",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "stage": "Booked",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "stage": "Won",
+      "count": 0,
+      "pct": 0.0
+    }
+  ],
+  "by_niche": [
+    {
+      "niche": "dentist",
+      "total": 10,
+      "demos_built": 2,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 38
+    },
+    {
+      "niche": "clinic",
+      "total": 10,
+      "demos_built": 0,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 32
+    },
+    {
+      "niche": "auto_repair",
+      "total": 9,
+      "demos_built": 9,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 41
+    }
+  ],
+  "by_city": [
+    {
+      "city": "Bengaluru India",
+      "total": 29,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0
+    }
+  ],
+  "daily_emails_7d": [
+    {
+      "date": "2026-12-08",
+      "label": "12-08",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-09",
+      "label": "12-09",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-10",
+      "label": "12-10",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-11",
+      "label": "12-11",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-12",
+      "label": "12-12",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-13",
+      "label": "12-13",
+      "sent": 0,
+      "failed": 0
+    },
+    {
+      "date": "2026-12-14",
+      "label": "12-14",
+      "sent": 0,
+      "failed": 0
+    }
+  ],
+  "score_buckets": {
+    "critical": 6,
+    "weak": 9,
+    "strong": 2,
+    "unaudited": 12
+  },
+  "recent_emails": [],
+  "recent_runs": [
+    {
+      "id": 5,
+      "started_at": "2026-12-14T09:57:24.170376+00:00",
+      "finished_at": "",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "clinic",
+      "discovered": 0,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Partial run (2 dental demos built)"
+    },
+    {
+      "id": 4,
+      "started_at": "2026-12-14T09:50:43.440295+00:00",
+      "finished_at": "",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "dentist",
+      "discovered": 0,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Partial run (2 dental demos built)"
+    },
+    {
+      "id": 3,
+      "started_at": "2026-12-14T09:05:07.854299+00:00",
+      "finished_at": "2026-12-14T09:05:57.519755+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "auto_repair",
+      "discovered": 9,
+      "processed": 9,
+      "deployed": 9,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target auto_repair in Bengaluru India: +9 leads, 9 audited, 9 hosted, 0 emailed, 0 follow-ups."
+    },
+    {
+      "id": 2,
+      "started_at": "2026-12-14T08:57:22.537089+00:00",
+      "finished_at": "2026-12-14T08:58:42.841997+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "salon",
+      "discovered": 0,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
+    },
+    {
+      "id": 1,
+      "started_at": "2026-12-14T08:56:32.568780+00:00",
+      "finished_at": "2026-12-14T08:57:53.836314+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "dentist",
+      "discovered": 0,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Time-out' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informati). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
+    }
+  ],
+  "server_time": "2026-12-14T10:02:10.992061+00:00",
+  "autopilot": {
+    "enabled": true,
+    "market": "IN",
+    "offer_price": "₹9,999",
+    "daily_email_limit": 5,
+    "gemini_model": "gemini-4-hydrogen",
+    "netlify_site_url": "https://emoiva-previews-48ltp.netlify.app"
+  }
+}

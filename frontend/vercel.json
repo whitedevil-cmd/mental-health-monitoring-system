@@ -1,7 +1,8 @@
 {
+  "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!p/|live-stats/).*)",
       "destination": "/index.html"
     }
   ]

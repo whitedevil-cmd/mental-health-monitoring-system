@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exotic Premium Car Service | Bengaluru&#x27;s Trusted Exotic Car Specialists</title>
+  <meta name="description" content="Precision diagnostics, premium servicing, and uncompromising attention to detail right here in Doddakallasandra." />
+  <style>
+    :root {
+      --primary: #1e293b;
+      --accent: #d97706;
+      --soft: #f8fafc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; background: #ffffff; line-height: 1.6; }
+    .preview-ribbon { background: #0f172a; color: #e2e8f0; text-align: center; font-size: 12.5px; padding: 7px 14px; }
+    .preview-ribbon strong { color: #34d399; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header.nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid #e2e8f0; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 12px; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--primary); text-decoration: none; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; border: none; transition: transform 0.12s ease, opacity 0.12s ease; }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-outline { background: transparent; color: var(--primary); border: 1.5px solid #cbd5e1; }
+    .hero { background: linear-gradient(160deg, var(--soft) 0%, #ffffff 70%); padding: 64px 0 56px; border-bottom: 1px solid #e2e8f0; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #ffffff; border: 1px solid #cbd5e1; color: var(--primary); font-size: 12px; font-weight: 700; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.14; color: #0f172a; margin-bottom: 14px; letter-spacing: -0.02em; }
+    .hero p.lead { font-size: 17px; color: #475569; margin-bottom: 24px; max-width: 560px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+    .quote-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; box-shadow: 0 18px 40px rgba(15,23,42,0.08); }
+    .quote-card h2 { font-size: 19px; margin-bottom: 4px; color: #0f172a; }
+    .quote-card p.sub { font-size: 13px; color: #64748b; margin-bottom: 14px; }
+    .field { margin-bottom: 10px; }
+    .field input, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; font-family: inherit; }
+    .field input:focus, .field textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .form-ok { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: #ecfdf5; color: #065f46; font-size: 13.5px; font-weight: 600; }
+    .stats-bar { background: var(--primary); color: #ffffff; padding: 26px 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: center; }
+    .stat-item strong { display: block; font-size: 26px; font-weight: 800; }
+    .stat-item span { font-size: 13px; opacity: 0.88; }
+    section.block { padding: 64px 0; }
+    section.alt { background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .sec-head { text-align: center; max-width: 620px; margin: 0 auto 36px; }
+    .sec-head h2 { font-size: 28px; margin-bottom: 8px; }
+    .sec-head p { color: #64748b; font-size: 15px; }
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .svc-card { border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; background: #ffffff; }
+    .svc-tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); background: var(--soft); padding: 3px 9px; border-radius: 999px; margin-bottom: 10px; }
+    .svc-card h3 { font-size: 17px; margin-bottom: 6px; }
+    .svc-card p { font-size: 14px; color: #475569; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+    .why-list { list-style: none; display: grid; gap: 12px; }
+    .why-list li { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; font-weight: 500; display: flex; gap: 10px; align-items: flex-start; }
+    .why-list li span { color: var(--accent); font-weight: 900; }
+    .rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .rev-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; }
+    .stars { color: #f59e0b; font-size: 15px; margin-bottom: 8px; }
+    .rev-card p { font-size: 14px; color: #334155; margin-bottom: 12px; }
+    .rev-author { font-size: 12.5px; color: #64748b; }
+    .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 10px; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; background: #ffffff; }
+    .faq-item summary { font-weight: 700; cursor: pointer; font-size: 15px; }
+    .faq-item p { margin-top: 8px; color: #475569; font-size: 14px; }
+    footer { background: #0f172a; color: #cbd5e1; padding: 36px 0; font-size: 14px; }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    @media (max-width: 820px) {
+      .hero-grid, .why-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .nav-actions .btn-outline { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Interactive Redesign Preview prepared for <strong>Exotic Premium Car Service</strong> by Digital Growth Studio
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">Exotic Premium Car Service</a>
+      <div class="nav-actions">
+        <a href="tel:+919380554489" class="btn btn-outline">+91 93805 54489</a>
+        <a href="#quote-form" class="btn btn-primary">Call For Service</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Auto Service &bull; Bengaluru India</span>
+        <h1>Expert Care for Your Luxury Vehicle in Bengaluru</h1>
+        <p class="lead">Precision diagnostics, premium servicing, and uncompromising attention to detail right here in Doddakallasandra.</p>
+        <div class="hero-ctas">
+          <a href="#quote-form" class="btn btn-primary">Call For Service</a>
+          <a href="tel:+919380554489" class="btn btn-outline">Call +91 93805 54489</a>
+        </div>
+      </div>
+
+      <div class="quote-card" id="quote-form">
+        <h2>Request Fast Availability</h2>
+        <p class="sub">Takes 30 seconds &mdash; Exotic Premium Car Service follows up promptly.</p>
+        <form onsubmit="event.preventDefault(); document.getElementById('demo-ok').style.display='block'; this.reset();">
+          <div class="field"><input type="text" placeholder="Your Full Name" required /></div>
+          <div class="field"><input type="tel" placeholder="Phone Number" required /></div>
+          <div class="field"><textarea rows="2" placeholder="How can we help you today?"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Call For Service</button>
+        </form>
+        <div id="demo-ok" class="form-ok">Thanks! Demo request captured. In the live launch, this routes directly to Exotic Premium Car Service's inbox &amp; SMS.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-bar">
+    <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Precision Work</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>15+</strong>
+          <span>Years Combined Experience</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>500+</strong>
+          <span>Exotic Cars Serviced</span>
+        </div>
+        </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Services Built Around Bengaluru India Customers</h2>
+        <p>Clear options, straightforward pricing, and fast local scheduling.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <span class="svc-tag">Starts at ₹2,999</span>
+          <h3>Comprehensive Diagnostics</h3>
+          <p>Advanced computerized scan and fault detection tailored for exotic and luxury vehicles.</p>
+        </div>
+        
+        <div class="svc-card">
+          <span class="svc-tag">Starts at ₹4,999</span>
+          <h3>Scheduled Maintenance</h3>
+          <p>OEM-grade oil changes, fluid flushes, brake service, and multi-point inspections.</p>
+        </div>
+        
+        <div class="svc-card">
+          <span class="svc-tag">Custom Quote</span>
+          <h3>Engine &amp; Performance Tuning</h3>
+          <p>Expert mechanical repairs and performance tuning to keep your machine running at its peak.</p>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="container why-grid">
+      <div>
+        <h2 style="font-size:28px;margin-bottom:12px;">Why Locals Choose Exotic Premium Car Service</h2>
+        <p style="color:#475569;font-size:15px;">At Exotic Premium Car Service, we combine passion with technical expertise to deliver unmatched automotive care for luxury vehicle owners across Bengaluru.</p>
+      </div>
+      <ul class="why-list"><li><span>✓</span> Specialized tools and diagnostics built for high-end luxury brands</li><li><span>✓</span> Conveniently located in Doddakallasandra Rd, Narayana Nagar 1st Block</li><li><span>✓</span> Transparent pricing with no hidden surprises on your bill</li></ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="sec-head">
+        <h2>What Customers Value Most</h2>
+        <p>Sample social proof layout (replace with your verified Google reviews on launch).</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>"Finding someone in Bengaluru who truly understands exotic engines is tough. Exotic Premium Car Service nailed the repair and kept me updated throughout."</p>
+          <div class="rev-author"><strong>Vikram M.</strong> &middot; <span>City Resident (Sample Placeholder)</span></div>
+        </div>
+        
+        <div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>"Prompt service, professional team, and genuine care for my vehicle. Highly recommend them to any luxury car owner."</p>
+          <div class="rev-author"><strong>Ananya S.</strong> &middot; <span>City Resident (Sample Placeholder)</span></div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What brands do you service?</summary>
+          <p>We specialize in servicing a wide range of luxury and exotic automotive brands with manufacturer-level precision.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>Where are you located in Bengaluru?</summary>
+          <p>Our workshop is conveniently situated at 14/3, Doddakallasandra Rd, Narayana Nagar 1st Block, Bengaluru, Karnataka 560062.</p>
+        </details>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-inner">
+      <div>
+        <strong style="color:#fff;font-size:16px;">Exotic Premium Car Service</strong><br />
+        <span>14/3, Doddakallasandra Rd, Narayana Nagar 1st Block, Bengaluru, Karnataka 560062, India</span>
+      </div>
+      <div>
+        <span>+91 93805 54489</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
