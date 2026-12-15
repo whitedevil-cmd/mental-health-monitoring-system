@@ -3,8 +3,8 @@
     "total_leads": 82,
     "new": 5,
     "audited": 39,
-    "demo_ready": 33,
-    "contacted": 5,
+    "demo_ready": 28,
+    "contacted": 10,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 38,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 30,
     "with_live_demo": 38,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 5,
-      "pct": 6.1
+      "count": 10,
+      "pct": 12.2
     },
     {
       "stage": "Replied",
@@ -69,7 +69,7 @@
       "niche": "salon",
       "total": 19,
       "demos_built": 8,
-      "contacted": 3,
+      "contacted": 4,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 72
@@ -96,7 +96,7 @@
       "niche": "gym",
       "total": 10,
       "demos_built": 5,
-      "contacted": 0,
+      "contacted": 4,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 50
@@ -106,14 +106,14 @@
     {
       "city": "Bengaluru India",
       "total": 54,
-      "contacted": 5,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0
     },
     {
       "city": "Mumbai India",
       "total": 28,
-      "contacted": 0,
+      "contacted": 1,
       "won": 0,
       "revenue": 0.0
     }
@@ -158,7 +158,7 @@
     {
       "date": "2026-12-15",
       "label": "12-15",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -169,6 +169,41 @@
     "unaudited": 5
   },
   "recent_emails": [
+    {
+      "lead_name": "Namastey Salon",
+      "to_email": "i***@namasteysalon.com",
+      "subject": "A faster website preview for Namastey Salon",
+      "status": "sent",
+      "sent_at": "2026-12-15T11:11:04.731326+00:00"
+    },
+    {
+      "lead_name": "Indian Gymkhana Club",
+      "to_email": "i***@yahoo.com",
+      "subject": "Quick website upgrade idea for Indian Gymkhana Club",
+      "status": "sent",
+      "sent_at": "2026-12-15T11:11:02.231715+00:00"
+    },
+    {
+      "lead_name": "The India Fitness Connect Pvt. Ltd.",
+      "to_email": "f***@tifc.co.in",
+      "subject": "Quick mobile demo for The India Fitness Connect",
+      "status": "sent",
+      "sent_at": "2026-12-15T11:10:59.370638+00:00"
+    },
+    {
+      "lead_name": "Fit N Fab Fitness Studio",
+      "to_email": "s***@shimmer-craft.com",
+      "subject": "Mobile website preview for Fit N Fab Fitness Studio",
+      "status": "sent",
+      "sent_at": "2026-12-15T11:10:56.720316+00:00"
+    },
+    {
+      "lead_name": "TheFit24",
+      "to_email": "s***@lifefitnessindia.com",
+      "subject": "Built a quick website demo for TheFit24 (Yelahanka)",
+      "status": "sent",
+      "sent_at": "2026-12-15T11:10:54.273358+00:00"
+    },
     {
       "lead_name": "Vurve Salon|Jayanagar",
       "to_email": "c***@vurvesalon.com",
@@ -347,7 +382,7 @@
       "summary": "Target gym in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-15T11:10:35.401490+00:00",
+  "server_time": "2026-12-15T11:11:06.152783+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
