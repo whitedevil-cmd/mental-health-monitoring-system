@@ -4,15 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Website &amp; Conversion Audit — Namastey Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.55; padding: 24px; }
-    .sheet { max-width: 880px; margin: 0 auto; background: #ffffff; border-radius: 16px; box-shadow: 0 12px 35px rgba(15,23,42,0.08); overflow: hidden; }
-    .topbar { background: #0f172a; color: #f8fafc; padding: 28px 32px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.55; padding: 24px; }
+    .sheet { max-width: 900px; margin: 0 auto; background: #ffffff; border-radius: 18px; box-shadow: 0 18px 45px rgba(15,23,42,0.09); overflow: hidden; }
+    .topbar { background: #0b1120; color: #f8fafc; padding: 28px 32px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .topbar small { color: #94a3b8; text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; display: block; margin-bottom: 4px; }
-    .topbar h1 { font-size: 24px; font-weight: 700; }
-    .topbar .meta { color: #cbd5e1; font-size: 14px; margin-top: 4px; }
-    .print-btn { background: #10b981; color: #06281e; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 13px; }
+    .topbar h1 { font-size: 24px; font-weight: 800; }
+    .topbar .meta { color: #cbd5e1; font-size: 13.5px; margin-top: 4px; word-break: break-word; }
+    .top-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .print-btn { background: #10b981; color: #052e16; border: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; cursor: pointer; font-size: 13px; text-decoration: none; }
+    .demo-btn { background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; text-decoration: none; }
     .content { padding: 28px 32px; }
     .hero-grid { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; margin-bottom: 24px; }
     .gauge { position: relative; width: 130px; height: 130px; margin: 0 auto; display: flex; align-items: center; justify-content: center; }
@@ -35,12 +40,12 @@
     .issue-card p { font-size: 13.5px; color: #475569; margin-top: 4px; }
     .fix-line { color: #0f766e !important; }
     .positives { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-bottom: 24px; }
-    .positives li { background: #ecfdf5; color: #065f46; padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 500; }
-    .offer-box { background: linear-gradient(135deg, #0f172a, #1e293b); color: #f8fafc; border-radius: 14px; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .positives li { background: #ecfdf5; color: #065f46; padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; }
+    .offer-box { background: linear-gradient(135deg, #0b1120, #1e293b); color: #f8fafc; border-radius: 14px; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
     .offer-box h3 { font-size: 18px; margin-bottom: 4px; }
     .offer-box p { font-size: 13.5px; color: #cbd5e1; max-width: 540px; }
     .price-pill { font-size: 22px; font-weight: 800; color: #34d399; }
-    .cta-btn { display: inline-block; margin-top: 10px; background: #10b981; color: #06281e; text-decoration: none; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 13px; }
+    .cta-btn { display: inline-block; margin-top: 12px; background: #10b981; color: #052e16; text-decoration: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; }
     .muted { color: #64748b; font-size: 14px; }
     @media (max-width: 680px) {
       .hero-grid { grid-template-columns: 1fr; text-align: center; }
@@ -51,7 +56,7 @@
     @media print {
       body { background: #fff; padding: 0; }
       .sheet { box-shadow: none; }
-      .print-btn { display: none; }
+      .print-btn, .demo-btn { display: none; }
     }
   </style>
 </head>
@@ -59,11 +64,14 @@
   <div class="sheet">
     <header class="topbar">
       <div>
-        <small>Prepared by Digital Growth Studio (Arpit)</small>
+        <small>Prepared by Digital Growth Studio (Arpit) &bull; emoiva.in</small>
         <h1>Local Conversion Audit: Namastey Salon</h1>
         <div class="meta">Mumbai India &bull; https://namasteysalon.com/ &bull; Opportunity Score: 50/100</div>
       </div>
-      <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      <div class="top-btns">
+        <a class="demo-btn" href="./index.html">View Live Demo</a>
+        <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      </div>
     </header>
     <main class="content">
       <section class="hero-grid">
@@ -80,7 +88,7 @@
         </div>
         <div>
           <span class="grade-badge">Needs Conversion Upgrade</span>
-          <p class="summary-text">Namastey Salon&#x27;s current website scores 60/100, primarily held back by a 9.1-second server response time that causes mobile visitors in Kharghar to bounce before the page loads. Additionally, a missing primary H1 headline, weak Google search metadata, and an outdated 2022 copyright year reduce local search visibility and visitor trust. A fast, mobile-first redesign can immediately turn local Navi Mumbai searches into phone bookings.</p>
+          <p class="summary-text">Namastey Salon currently scores 60/100 on our local conversion &amp; mobile readiness check. Key blockers include slow server response (9141 ms) and weak google search title or meta description, which cause mobile visitors in Mumbai India to leave before calling or booking. Upgrading to the attached instant-loading landing page typically lifts inbound calls and quote requests immediately.</p>
         </div>
       </section>
 
@@ -145,8 +153,8 @@
       <section class="offer-box">
         <div>
           <h3>Turnkey Redesign &amp; Lead Capture Launch</h3>
-          <p>We already built a live, mobile-first preview page for Namastey Salon. Keep everything you see — click-to-call, service showcase, FAQ, and 24/7 quote capture — deployed fast with zero monthly lock-in.</p>
-          <a class="cta-btn" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Reserve &amp; Launch Now (₹9,999)</a>
+          <p>We already built a live, mobile-first preview page for Namastey Salon. Keep everything you see — click-to-call, WhatsApp booking, service showcase, FAQ, and 24/7 quote capture — launched on your domain in 48 hours.</p>
+          <a class="cta-btn" style="background:#ffffff;color:#0f172a;margin-right:8px;" href="./index.html">View Your Redesigned Demo &rarr;</a><a class="cta-btn" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Reserve &amp; Launch Now (₹9,999)</a>
         </div>
         <div>
           <div class="price-pill">₹9,999 flat</div>
