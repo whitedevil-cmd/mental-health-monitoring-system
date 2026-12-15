@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 72,
+    "total_leads": 82,
     "new": 5,
-    "audited": 33,
-    "demo_ready": 29,
+    "audited": 39,
+    "demo_ready": 33,
     "contacted": 5,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 34,
+    "demos_built": 38,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 26,
-    "with_live_demo": 34,
+    "emails_sent_today": 0,
+    "with_email": 30,
+    "with_live_demo": 38,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 72,
+      "count": 82,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 34,
-      "pct": 47.2
+      "count": 38,
+      "pct": 46.3
     },
     {
       "stage": "Hosted Live",
-      "count": 34,
-      "pct": 47.2
+      "count": 38,
+      "pct": 46.3
     },
     {
       "stage": "Contacted",
       "count": 5,
-      "pct": 6.9
+      "pct": 6.1
     },
     {
       "stage": "Replied",
@@ -61,6 +61,15 @@
       "total": 20,
       "demos_built": 10,
       "contacted": 2,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 72
+    },
+    {
+      "niche": "salon",
+      "total": 19,
+      "demos_built": 8,
+      "contacted": 3,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 72
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 50
-    },
-    {
-      "niche": "salon",
-      "total": 9,
-      "demos_built": 4,
-      "contacted": 3,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 83
     }
   ],
   "by_city": [
@@ -112,19 +112,13 @@
     },
     {
       "city": "Mumbai India",
-      "total": 18,
+      "total": 28,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-08",
-      "label": "12-08",
-      "sent": 0,
-      "failed": 0
-    },
     {
       "date": "2026-12-09",
       "label": "12-09",
@@ -160,12 +154,18 @@
       "label": "12-14",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-15",
+      "label": "12-15",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 13,
-    "weak": 21,
-    "strong": 33,
+    "critical": 15,
+    "weak": 23,
+    "strong": 39,
     "unaudited": 5
   },
   "recent_emails": [
@@ -207,18 +207,32 @@
   ],
   "recent_runs": [
     {
-      "id": 10,
-      "started_at": "2026-12-14T13:57:25.816386+00:00",
+      "id": 11,
+      "started_at": "2026-12-15T11:06:09.278321+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Mumbai India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 10,
+      "started_at": "2026-12-14T13:57:25.816386+00:00",
+      "finished_at": "2026-12-14T13:59:11.425091+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "clinic",
+      "discovered": 8,
+      "processed": 1,
+      "deployed": 34,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Mumbai India: +8 leads, 1 demos built (9 skipped: no email), 34 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 9,
@@ -331,23 +345,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
-    },
-    {
-      "id": 1,
-      "started_at": "2026-12-14T08:56:32.568780+00:00",
-      "finished_at": "2026-12-14T08:57:53.836314+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "dentist",
-      "discovered": 0,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target clinic in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Time-out' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informati). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-14T13:59:00.088154+00:00",
+  "server_time": "2026-12-15T11:10:35.401490+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",

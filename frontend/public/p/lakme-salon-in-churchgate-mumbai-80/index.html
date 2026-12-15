@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakme Salon in Churchgate,Mumbai | Runway-Ready Hair, Skin &amp; Bridal Care in Churchgate</title>
+  <meta name="description" content="Skip generic booking portals and connect directly with our Churchgate stylists for precision haircuts, facials, and bridal transformations." />
+  <style>
+    :root {
+      --primary: #1c1917;
+      --accent: #b45309;
+      --soft: #fefce8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; background: #ffffff; line-height: 1.6; }
+    .preview-ribbon { background: #0f172a; color: #e2e8f0; text-align: center; font-size: 12.5px; padding: 7px 14px; }
+    .preview-ribbon strong { color: #34d399; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header.nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid #e2e8f0; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 12px; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--primary); text-decoration: none; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; border: none; transition: transform 0.12s ease, opacity 0.12s ease; }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-outline { background: transparent; color: var(--primary); border: 1.5px solid #cbd5e1; }
+    .hero { background: linear-gradient(160deg, var(--soft) 0%, #ffffff 70%); padding: 64px 0 56px; border-bottom: 1px solid #e2e8f0; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #ffffff; border: 1px solid #cbd5e1; color: var(--primary); font-size: 12px; font-weight: 700; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.14; color: #0f172a; margin-bottom: 14px; letter-spacing: -0.02em; }
+    .hero p.lead { font-size: 17px; color: #475569; margin-bottom: 24px; max-width: 560px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+    .quote-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; box-shadow: 0 18px 40px rgba(15,23,42,0.08); }
+    .quote-card h2 { font-size: 19px; margin-bottom: 4px; color: #0f172a; }
+    .quote-card p.sub { font-size: 13px; color: #64748b; margin-bottom: 14px; }
+    .field { margin-bottom: 10px; }
+    .field input, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; font-family: inherit; }
+    .field input:focus, .field textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .form-ok { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: #ecfdf5; color: #065f46; font-size: 13.5px; font-weight: 600; }
+    .stats-bar { background: var(--primary); color: #ffffff; padding: 26px 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: center; }
+    .stat-item strong { display: block; font-size: 26px; font-weight: 800; }
+    .stat-item span { font-size: 13px; opacity: 0.88; }
+    section.block { padding: 64px 0; }
+    section.alt { background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .sec-head { text-align: center; max-width: 620px; margin: 0 auto 36px; }
+    .sec-head h2 { font-size: 28px; margin-bottom: 8px; }
+    .sec-head p { color: #64748b; font-size: 15px; }
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .svc-card { border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; background: #ffffff; }
+    .svc-tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); background: var(--soft); padding: 3px 9px; border-radius: 999px; margin-bottom: 10px; }
+    .svc-card h3 { font-size: 17px; margin-bottom: 6px; }
+    .svc-card p { font-size: 14px; color: #475569; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+    .why-list { list-style: none; display: grid; gap: 12px; }
+    .why-list li { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; font-weight: 500; display: flex; gap: 10px; align-items: flex-start; }
+    .why-list li span { color: var(--accent); font-weight: 900; }
+    .rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .rev-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; }
+    .stars { color: #f59e0b; font-size: 15px; margin-bottom: 8px; }
+    .rev-card p { font-size: 14px; color: #334155; margin-bottom: 12px; }
+    .rev-author { font-size: 12.5px; color: #64748b; }
+    .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 10px; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; background: #ffffff; }
+    .faq-item summary { font-weight: 700; cursor: pointer; font-size: 15px; }
+    .faq-item p { margin-top: 8px; color: #475569; font-size: 14px; }
+    footer { background: #0f172a; color: #cbd5e1; padding: 36px 0; font-size: 14px; }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    @media (max-width: 820px) {
+      .hero-grid, .why-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .nav-actions .btn-outline { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">
+    Interactive Redesign Preview prepared for <strong>Lakme Salon in Churchgate,Mumbai</strong> by Digital Growth Studio
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">Lakme Salon in Churchgate,Mumbai</a>
+      <div class="nav-actions">
+        <a href="tel:+918879068828" class="btn btn-outline">+91 88790 68828</a>
+        <a href="#quote-form" class="btn btn-primary">Book Appointment Now</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Beauty &amp; Hair &bull; Mumbai India</span>
+        <h1>South Mumbai&#x27;s Signature Beauty &amp; Hair Studio, Right Opposite Eros Cinema</h1>
+        <p class="lead">Skip generic booking portals and connect directly with our Churchgate stylists for precision haircuts, facials, and bridal transformations.</p>
+        <div class="hero-ctas">
+          <a href="#quote-form" class="btn btn-primary">Book Appointment Now</a>
+          <a href="tel:+918879068828" class="btn btn-outline">Call +91 88790 68828</a>
+        </div>
+      </div>
+
+      <div class="quote-card" id="quote-form">
+        <h2>Request Fast Availability</h2>
+        <p class="sub">Takes 30 seconds &mdash; Lakme Salon in Churchgate,Mumbai follows up promptly.</p>
+        <form onsubmit="event.preventDefault(); document.getElementById('demo-ok').style.display='block'; this.reset();">
+          <div class="field"><input type="text" placeholder="Your Full Name" required /></div>
+          <div class="field"><input type="tel" placeholder="Phone Number" required /></div>
+          <div class="field"><textarea rows="2" placeholder="How can we help you today?"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Book Appointment Now</button>
+        </form>
+        <div id="demo-ok" class="form-ok">Thanks! Demo request captured. In the live launch, this routes directly to Lakme Salon in Churchgate,Mumbai's inbox &amp; SMS.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-bar">
+    <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>Opposite Eros</strong>
+          <span>Steps from Churchgate Station</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>48-Hr Setup</strong>
+          <span>Direct Call &amp; WhatsApp Booking</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>100% Mobile</strong>
+          <span>Fast-Loading Local Experience</span>
+        </div>
+        </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Services Built Around Mumbai India Customers</h2>
+        <p>Clear options, straightforward pricing, and fast local scheduling.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <span class="svc-tag">Ask for Churchgate menu</span>
+          <h3>Precision Haircuts &amp; Styling</h3>
+          <p>Tailored cuts, blow-dries, and global hair colour crafted by trained stylists for effortless everyday wear.</p>
+        </div>
+        
+        <div class="svc-card">
+          <span class="svc-tag">Packages available</span>
+          <h3>Signature Facials &amp; Skin Care</h3>
+          <p>Targeted glow facials, clean-ups, and skin rejuvenation rituals designed for Mumbai&#x27;s humid climate.</p>
+        </div>
+        
+        <div class="svc-card">
+          <span class="svc-tag">Custom bridal quotes</span>
+          <h3>Bridal &amp; Occasion Makeup</h3>
+          <p>Custom HD and airbrush bridal looks, pre-bridal grooming, and party styling with trial consultations.</p>
+        </div>
+        
+        <div class="svc-card">
+          <span class="svc-tag">Walk-ins welcome</span>
+          <h3>Manicure, Pedicure &amp; Nails</h3>
+          <p>Relaxing hand and foot spa treatments, gel polish, and nail care in a clean, calm studio setting.</p>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="container why-grid">
+      <div>
+        <h2 style="font-size:28px;margin-bottom:12px;">Why Locals Choose Lakme Salon in Churchgate,Mumbai</h2>
+        <p style="color:#475569;font-size:15px;">Conveniently situated in the Industrial Assurance Building on Jamshedji Tata Road opposite Eros Cinema, Lakme Salon in Churchgate brings everyday grooming, hair styling, skin treatments, and occasion makeup to South Mumbai. Whether you are commuting through Churchgate or preparing for a special event, our team delivers attentive service in a welcoming studio.</p>
+      </div>
+      <ul class="why-list"><li><span>✓</span> Prime Churchgate location at Industrial Assurance Building on Jamshedji Tata Road, steps from Churchgate Station.</li><li><span>✓</span> Direct phone and walk-in booking without confusing corporate directory menus or masked contact numbers.</li><li><span>✓</span> Complete hair, skin, nails, and bridal grooming services tailored for busy South Mumbai professionals and brides.</li></ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="sec-head">
+        <h2>What Customers Value Most</h2>
+        <p>Sample social proof layout (replace with your verified Google reviews on launch).</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>"So convenient being right opposite Eros Cinema. I booked a pre-event blow-dry and facial during my lunch break and walked out feeling refreshed."</p>
+          <div class="rev-author"><strong>Meera K.</strong> &middot; <span>Churchgate Resident (Sample Placeholder)</span></div>
+        </div>
+        
+        <div class="rev-card">
+          <div class="stars">★★★★★</div>
+          <p>"Clean studio, polite staff, and great hair colour advice. Having a direct number to confirm my weekend slot makes all the difference."</p>
+          <div class="rev-author"><strong>Rhea D.</strong> &middot; <span>South Mumbai Client (Sample Placeholder)</span></div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Where is Lakme Salon in Churchgate located?</summary>
+          <p>We are located at Industrial Assurance Building, Jamshedji Tata Road, right opposite Eros Cinema in Churchgate, Mumbai 400020.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>How can I book an appointment directly?</summary>
+          <p>You can call us directly at +91 88790 68828 or tap our booking button to reserve your preferred time slot with our stylists.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>Do you accept walk-in clients?</summary>
+          <p>Yes, walk-ins are welcome based on stylist availability, though we recommend calling ahead for weekend slots and bridal consultations.</p>
+        </details>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-inner">
+      <div>
+        <strong style="color:#fff;font-size:16px;">Lakme Salon in Churchgate,Mumbai</strong><br />
+        <span>Industrial Assurance Building, Jamshedji Tata Road, opposite Eros Cinema, Churchgate, Mumbai, Maharashtra 400020, India</span>
+      </div>
+      <div>
+        <span>+91 88790 68828</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
