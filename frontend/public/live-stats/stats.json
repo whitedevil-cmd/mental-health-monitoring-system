@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 82,
-    "new": 5,
-    "audited": 39,
-    "demo_ready": 28,
+    "total_leads": 91,
+    "new": 4,
+    "audited": 44,
+    "demo_ready": 33,
     "contacted": 10,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 38,
+    "demos_built": 43,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 30,
-    "with_live_demo": 38,
+    "with_email": 35,
+    "with_live_demo": 43,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 82,
+      "count": 91,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 38,
-      "pct": 46.3
+      "count": 43,
+      "pct": 47.3
     },
     {
       "stage": "Hosted Live",
-      "count": 38,
-      "pct": 46.3
+      "count": 43,
+      "pct": 47.3
     },
     {
       "stage": "Contacted",
       "count": 10,
-      "pct": 12.2
+      "pct": 11.0
     },
     {
       "stage": "Replied",
@@ -59,11 +59,11 @@
     {
       "niche": "dentist",
       "total": 20,
-      "demos_built": 10,
+      "demos_built": 11,
       "contacted": 2,
       "won": 0,
       "revenue": 0.0,
-      "avg_health": 72
+      "avg_health": 73
     },
     {
       "niche": "salon",
@@ -73,6 +73,15 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 72
+    },
+    {
+      "niche": "gym",
+      "total": 19,
+      "demos_built": 9,
+      "contacted": 4,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 66
     },
     {
       "niche": "clinic",
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
-    },
-    {
-      "niche": "gym",
-      "total": 10,
-      "demos_built": 5,
-      "contacted": 4,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 50
     }
   ],
   "by_city": [
@@ -112,7 +112,7 @@
     },
     {
       "city": "Mumbai India",
-      "total": 28,
+      "total": 37,
       "contacted": 1,
       "won": 0,
       "revenue": 0.0
@@ -165,8 +165,8 @@
   "score_buckets": {
     "critical": 15,
     "weak": 23,
-    "strong": 39,
-    "unaudited": 5
+    "strong": 49,
+    "unaudited": 4
   },
   "recent_emails": [
     {
@@ -241,6 +241,20 @@
     }
   ],
   "recent_runs": [
+    {
+      "id": 12,
+      "started_at": "2026-12-15T11:57:24.002725+00:00",
+      "finished_at": "",
+      "status": "running",
+      "city": "Mumbai India",
+      "niche": "gym",
+      "discovered": 0,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": ""
+    },
     {
       "id": 11,
       "started_at": "2026-12-15T11:06:09.278321+00:00",
@@ -366,23 +380,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target auto_repair in Bengaluru India: +9 leads, 9 audited, 9 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 2,
-      "started_at": "2026-12-14T08:57:22.537089+00:00",
-      "finished_at": "2026-12-14T08:58:42.841997+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "salon",
-      "discovered": 0,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Bengaluru India: +0 leads, 0 audited, 0 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads. | OpenStreetMap Overpass mirrors are busy (The read operation timed out). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-15T11:34:23.583756+00:00",
+  "server_time": "2026-12-15T11:59:49.433654+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
