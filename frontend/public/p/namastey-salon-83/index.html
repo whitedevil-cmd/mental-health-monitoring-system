@@ -80,7 +80,8 @@
       padding: 16px 22px 20px;
     }
     .mob-drawer.open { display: grid; gap: 12px; }
-    .mob-drawer a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; padding: 4px 0; }
+    .mob-drawer a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; padding: 6px 0; }
+    .mob-drawer a.btn-primary { color: var(--accent-ink); padding: 12px 18px; margin-top: 4px; width: 100%; }
 
     .btn {
       display: inline-flex;
@@ -173,7 +174,7 @@
     .sec-head p { color: var(--muted); font-size: 15px; }
 
     /* Services Grid */
-    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 18px; }
     .svc-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -216,7 +217,7 @@
       font-size: 14.5px;
       font-weight: 500;
     }
-    .chk-svg { width: 19px; height: 19px; color: var(--accent); shrink: 0; flex-shrink: 0; margin-top: 2px; }
+    .chk-svg { width: 19px; height: 19px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
     .accent-photo {
       border-radius: 18px;
       overflow: hidden;
@@ -287,7 +288,7 @@
     }
 
     /* Reviews & FAQ */
-    .rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+    .rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 18px; }
     .rev-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
     .stars { color: #f59e0b; font-size: 15px; margin-bottom: 10px; letter-spacing: 1px; }
     .rev-quote { font-size: 14.5px; margin-bottom: 14px; }
@@ -322,6 +323,7 @@
       max-width: calc(100vw - 24px);
     }
     .emoiva-pill a { color: #34d399; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .emoiva-pill-short { display: none; }
     .emoiva-pill-cta { background: #10b981; color: #052e16 !important; padding: 5px 11px; border-radius: 999px; font-weight: 800; }
     .emoiva-close { background: transparent; border: none; color: #94a3b8; cursor: pointer; font-size: 16px; line-height: 1; padding: 2px 4px; }
 
@@ -342,11 +344,38 @@
     @media (max-width: 900px) {
       .nav-links, .nav-actions { display: none; }
       .mob-toggle { display: inline-flex; }
+      .brand { flex: 1; min-width: 0; max-width: none; font-size: clamp(16px, 4.5vw, 20px); }
       .hero-grid, .split-grid { grid-template-columns: 1fr; }
-      .stats-grid { grid-template-columns: 1fr; }
-      .emoiva-pill { bottom: 68px; border-radius: 14px; flex-wrap: wrap; justify-content: center; }
+      .emoiva-pill {
+        left: 8px;
+        right: 8px;
+        bottom: 62px;
+        transform: none;
+        max-width: none;
+        width: auto;
+        border-radius: 12px;
+        padding: 7px 10px;
+        gap: 8px;
+        font-size: 11.5px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+      }
+      .emoiva-pill-label { display: none; }
+      .emoiva-pill-short { display: inline; font-weight: 700; color: #cbd5e1; white-space: nowrap; }
+      .emoiva-pill-cta { padding: 4px 9px; font-size: 11.5px; }
       .mob-bar { display: flex; }
-      body { padding-bottom: 130px; }
+      body { padding-bottom: 124px; }
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .hero { padding: 28px 0 38px; }
+      section.block { padding: 46px 0; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .booking-card { padding: 20px; }
+      .hero-ctas .btn { flex: 1 1 140px; }
+      .float-card { left: 10px; right: 10px; bottom: 10px; padding: 10px 12px; gap: 8px; }
+      .float-card small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     }
   </style>
 </head>
@@ -636,7 +665,8 @@
   </div>
 
   <div class="emoiva-pill" id="emoiva-pill">
-    <span>Preview crafted for <strong>Namastey Salon</strong></span>
+    <span class="emoiva-pill-label">Preview crafted for <strong>Namastey Salon</strong></span>
+    <span class="emoiva-pill-short">Demo</span>
     <a href="./audit.html">Audit Report</a>
     <a class="emoiva-pill-cta" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Launch Live (₹9,999)</a>
     <button type="button" class="emoiva-close" id="emoiva-close" aria-label="Dismiss preview banner">&times;</button>

@@ -39,18 +39,21 @@
     .sev-pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
     .issue-card p { font-size: 13.5px; color: #475569; margin-top: 4px; }
     .fix-line { color: #0f766e !important; }
-    .positives { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-bottom: 24px; }
+    .positives { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 8px; margin-bottom: 24px; }
     .positives li { background: #ecfdf5; color: #065f46; padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; }
     .offer-box { background: linear-gradient(135deg, #0b1120, #1e293b); color: #f8fafc; border-radius: 14px; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
     .offer-box h3 { font-size: 18px; margin-bottom: 4px; }
     .offer-box p { font-size: 13.5px; color: #cbd5e1; max-width: 540px; }
     .price-pill { font-size: 22px; font-weight: 800; color: #34d399; }
-    .cta-btn { display: inline-block; margin-top: 12px; background: #10b981; color: #052e16; text-decoration: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .cta-btn { display: inline-block; background: #10b981; color: #052e16; text-decoration: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; }
     .muted { color: #64748b; font-size: 14px; }
     @media (max-width: 680px) {
       .hero-grid { grid-template-columns: 1fr; text-align: center; }
       .metrics { grid-template-columns: repeat(2, 1fr); }
       body { padding: 10px; }
+      .topbar { padding: 20px 18px; }
+      .topbar h1 { font-size: 20px; }
       .content { padding: 18px; }
     }
     @media print {
@@ -109,7 +112,7 @@
         <div>
           <h3>Turnkey Redesign &amp; Lead Capture Launch</h3>
           <p>We already built a live, mobile-first preview page for Mitrasen Dental &amp; Health Clinic (Dr. Mitesh N. Jain). Keep everything you see — click-to-call, WhatsApp booking, service showcase, FAQ, and 24/7 quote capture — launched on your domain in 48 hours.</p>
-          <a class="cta-btn" style="background:#ffffff;color:#0f172a;margin-right:8px;" href="./index.html">View Your Redesigned Demo &rarr;</a><a class="cta-btn" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Reserve &amp; Launch Now (₹9,999)</a>
+          <div class="cta-row"><a class="cta-btn" style="background:#ffffff;color:#0f172a;" href="./index.html">View Your Redesigned Demo &rarr;</a><a class="cta-btn" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Reserve &amp; Launch Now (₹9,999)</a></div>
         </div>
         <div>
           <div class="price-pill">₹9,999 flat</div>
