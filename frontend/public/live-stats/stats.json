@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 111,
+    "total_leads": 121,
     "new": 4,
-    "audited": 59,
-    "demo_ready": 33,
+    "audited": 67,
+    "demo_ready": 35,
     "contacted": 15,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 48,
+    "demos_built": 50,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 41,
-    "with_live_demo": 48,
+    "with_email": 43,
+    "with_live_demo": 50,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 111,
+      "count": 121,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 48,
-      "pct": 43.2
+      "count": 50,
+      "pct": 41.3
     },
     {
       "stage": "Hosted Live",
-      "count": 48,
-      "pct": 43.2
+      "count": 50,
+      "pct": 41.3
     },
     {
       "stage": "Contacted",
       "count": 15,
-      "pct": 13.5
+      "pct": 12.4
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 69
     },
     {
+      "niche": "clinic",
+      "total": 28,
+      "demos_built": 5,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 53
+    },
+    {
       "niche": "auto_repair",
       "total": 25,
       "demos_built": 12,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 66
-    },
-    {
-      "niche": "clinic",
-      "total": 18,
-      "demos_built": 3,
-      "contacted": 0,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 57
     }
   ],
   "by_city": [
@@ -119,7 +119,7 @@
     },
     {
       "city": "Pune India",
-      "total": 10,
+      "total": 20,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0
@@ -171,8 +171,8 @@
   ],
   "score_buckets": {
     "critical": 22,
-    "weak": 30,
-    "strong": 55,
+    "weak": 39,
+    "strong": 56,
     "unaudited": 4
   },
   "recent_emails": [
@@ -263,18 +263,32 @@
   ],
   "recent_runs": [
     {
-      "id": 14,
-      "started_at": "2026-12-16T16:48:06.555712+00:00",
+      "id": 15,
+      "started_at": "2026-12-16T23:49:36.445987+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Pune India",
-      "niche": "dentist",
+      "niche": "clinic",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 14,
+      "started_at": "2026-12-16T16:48:06.555712+00:00",
+      "finished_at": "2026-12-16T16:50:17.879325+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "dentist",
+      "discovered": 10,
+      "processed": 5,
+      "deployed": 48,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target dentist in Pune India: +10 leads, 5 demos built (5 skipped: no email), 48 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 13,
@@ -387,23 +401,9 @@
       "emailed": 5,
       "followups": 0,
       "summary": "Target salon in Bengaluru India: +9 leads, 5 demos built (5 skipped: no email), 16 hosted, 5 emailed, 0 follow-ups."
-    },
-    {
-      "id": 5,
-      "started_at": "2026-12-14T09:57:24.170376+00:00",
-      "finished_at": "",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "clinic",
-      "discovered": 0,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Partial run (2 dental demos built)"
     }
   ],
-  "server_time": "2026-12-16T16:50:16.056045+00:00",
+  "server_time": "2026-12-16T23:50:45.262955+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
