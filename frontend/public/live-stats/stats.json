@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 101,
+    "total_leads": 111,
     "new": 4,
-    "audited": 54,
-    "demo_ready": 28,
+    "audited": 59,
+    "demo_ready": 33,
     "contacted": 15,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 43,
+    "demos_built": 48,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 36,
-    "with_live_demo": 43,
+    "with_email": 41,
+    "with_live_demo": 48,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 101,
+      "count": 111,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 43,
-      "pct": 42.6
+      "count": 48,
+      "pct": 43.2
     },
     {
       "stage": "Hosted Live",
-      "count": 43,
-      "pct": 42.6
+      "count": 48,
+      "pct": 43.2
     },
     {
       "stage": "Contacted",
       "count": 15,
-      "pct": 14.9
+      "pct": 13.5
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "dentist",
+      "total": 30,
+      "demos_built": 16,
+      "contacted": 4,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 69
+    },
+    {
       "niche": "auto_repair",
       "total": 25,
       "demos_built": 12,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 42
-    },
-    {
-      "niche": "dentist",
-      "total": 20,
-      "demos_built": 11,
-      "contacted": 4,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 73
     },
     {
       "niche": "salon",
@@ -114,6 +114,13 @@
       "city": "Mumbai India",
       "total": 47,
       "contacted": 5,
+      "won": 0,
+      "revenue": 0.0
+    },
+    {
+      "city": "Pune India",
+      "total": 10,
+      "contacted": 0,
       "won": 0,
       "revenue": 0.0
     }
@@ -163,9 +170,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 20,
-    "weak": 27,
-    "strong": 50,
+    "critical": 22,
+    "weak": 30,
+    "strong": 55,
     "unaudited": 4
   },
   "recent_emails": [
@@ -256,18 +263,32 @@
   ],
   "recent_runs": [
     {
-      "id": 13,
-      "started_at": "2026-12-16T05:56:20.621936+00:00",
+      "id": 14,
+      "started_at": "2026-12-16T16:48:06.555712+00:00",
       "finished_at": "",
       "status": "running",
-      "city": "Mumbai India",
-      "niche": "auto_repair",
+      "city": "Pune India",
+      "niche": "dentist",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 13,
+      "started_at": "2026-12-16T05:56:20.621936+00:00",
+      "finished_at": "2026-12-16T05:56:36.758719+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "auto_repair",
+      "discovered": 10,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 5,
+      "followups": 0,
+      "summary": "Target auto_repair in Mumbai India: +10 leads, 0 demos built (10 skipped: no email), 0 hosted, 5 emailed, 0 follow-ups."
     },
     {
       "id": 12,
@@ -380,23 +401,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Partial run (2 dental demos built)"
-    },
-    {
-      "id": 4,
-      "started_at": "2026-12-14T09:50:43.440295+00:00",
-      "finished_at": "",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "dentist",
-      "discovered": 0,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Partial run (2 dental demos built)"
     }
   ],
-  "server_time": "2026-12-16T05:56:35.404339+00:00",
+  "server_time": "2026-12-16T16:50:16.056045+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
