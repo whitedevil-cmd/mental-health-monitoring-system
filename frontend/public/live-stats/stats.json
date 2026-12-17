@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 121,
+    "total_leads": 131,
     "new": 4,
-    "audited": 67,
-    "demo_ready": 35,
+    "audited": 72,
+    "demo_ready": 40,
     "contacted": 15,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 50,
+    "demos_built": 55,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 43,
-    "with_live_demo": 50,
+    "emails_sent_today": 0,
+    "with_email": 48,
+    "with_live_demo": 55,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 121,
+      "count": 131,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 50,
-      "pct": 41.3
+      "count": 55,
+      "pct": 42.0
     },
     {
       "stage": "Hosted Live",
-      "count": 50,
-      "pct": 41.3
+      "count": 55,
+      "pct": 42.0
     },
     {
       "stage": "Contacted",
       "count": 15,
-      "pct": 12.4
+      "pct": 11.5
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 69
     },
     {
+      "niche": "salon",
+      "total": 29,
+      "demos_built": 13,
+      "contacted": 6,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 70
+    },
+    {
       "niche": "clinic",
       "total": 28,
       "demos_built": 5,
@@ -82,15 +91,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 42
-    },
-    {
-      "niche": "salon",
-      "total": 19,
-      "demos_built": 8,
-      "contacted": 6,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 72
     },
     {
       "niche": "gym",
@@ -119,19 +119,13 @@
     },
     {
       "city": "Pune India",
-      "total": 20,
+      "total": 30,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-10",
-      "label": "12-10",
-      "sent": 0,
-      "failed": 0
-    },
     {
       "date": "2026-12-11",
       "label": "12-11",
@@ -167,12 +161,18 @@
       "label": "12-16",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-17",
+      "label": "12-17",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 22,
-    "weak": 39,
-    "strong": 56,
+    "critical": 23,
+    "weak": 41,
+    "strong": 63,
     "unaudited": 4
   },
   "recent_emails": [
@@ -263,18 +263,32 @@
   ],
   "recent_runs": [
     {
-      "id": 15,
-      "started_at": "2026-12-16T23:49:36.445987+00:00",
+      "id": 16,
+      "started_at": "2026-12-17T04:57:14.830491+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Pune India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 15,
+      "started_at": "2026-12-16T23:49:36.445987+00:00",
+      "finished_at": "2026-12-16T23:50:46.781173+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "clinic",
+      "discovered": 10,
+      "processed": 2,
+      "deployed": 50,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Pune India: +10 leads, 2 demos built (8 skipped: no email), 50 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 14,
@@ -387,23 +401,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Bengaluru India: +10 leads, 5 demos built (5 skipped: no email), 21 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 6,
-      "started_at": "2026-12-14T10:03:25.141988+00:00",
-      "finished_at": "2026-12-14T10:06:15.706713+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "salon",
-      "discovered": 9,
-      "processed": 5,
-      "deployed": 16,
-      "emailed": 5,
-      "followups": 0,
-      "summary": "Target salon in Bengaluru India: +9 leads, 5 demos built (5 skipped: no email), 16 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-16T23:50:45.262955+00:00",
+  "server_time": "2026-12-17T04:59:00.316580+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
