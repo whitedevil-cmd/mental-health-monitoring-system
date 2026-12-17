@@ -3,8 +3,8 @@
     "total_leads": 131,
     "new": 4,
     "audited": 72,
-    "demo_ready": 40,
-    "contacted": 15,
+    "demo_ready": 35,
+    "contacted": 20,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 55,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 48,
     "with_live_demo": 55,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 15,
-      "pct": 11.5
+      "count": 20,
+      "pct": 15.3
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "dentist",
       "total": 30,
       "demos_built": 16,
-      "contacted": 4,
+      "contacted": 6,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 69
@@ -69,7 +69,7 @@
       "niche": "salon",
       "total": 29,
       "demos_built": 13,
-      "contacted": 6,
+      "contacted": 8,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 70
@@ -78,7 +78,7 @@
       "niche": "clinic",
       "total": 28,
       "demos_built": 5,
-      "contacted": 0,
+      "contacted": 1,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 53
@@ -120,7 +120,7 @@
     {
       "city": "Pune India",
       "total": 30,
-      "contacted": 0,
+      "contacted": 5,
       "won": 0,
       "revenue": 0.0
     }
@@ -165,7 +165,7 @@
     {
       "date": "2026-12-17",
       "label": "12-17",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -176,6 +176,41 @@
     "unaudited": 4
   },
   "recent_emails": [
+    {
+      "lead_name": "Acme Dental Lounge ®",
+      "to_email": "g***@gmail.com",
+      "subject": "Quick idea for Acme Dental Lounge ®",
+      "status": "sent",
+      "sent_at": "2026-12-17T04:59:02.369364+00:00"
+    },
+    {
+      "lead_name": "The House of Hair - Best Unisex Salon in Karve Nagar, Pune",
+      "to_email": "8***@gmail.com",
+      "subject": "Quick idea for The House of Hair Karve Nagar",
+      "status": "sent",
+      "sent_at": "2026-12-17T04:59:02.232369+00:00"
+    },
+    {
+      "lead_name": "Salon Apple [Unisex] Koregaon Park | Best Salon in Koregaon Park",
+      "to_email": "i***@applesalon.in",
+      "subject": "Quick question about Salon Apple's website",
+      "status": "sent",
+      "sent_at": "2026-12-17T04:59:02.107509+00:00"
+    },
+    {
+      "lead_name": "Chaitanya Clinic Sexologist Pune",
+      "to_email": "s***@gmail.com",
+      "subject": "Quick thought on Chaitanya Clinic's mobile site",
+      "status": "sent",
+      "sent_at": "2026-12-17T04:59:01.972779+00:00"
+    },
+    {
+      "lead_name": "32Smiles",
+      "to_email": "i***@32smiles.in",
+      "subject": "Quick thought on 32Smiles's website",
+      "status": "sent",
+      "sent_at": "2026-12-17T04:59:01.816707+00:00"
+    },
     {
       "lead_name": "Smile Couture Dental Clinic | Dental Clinic in Lokhandwala, Andheri West",
       "to_email": "i***@smilecouturedental.com",
@@ -224,41 +259,6 @@
       "subject": "Quick website upgrade idea for Indian Gymkhana Club",
       "status": "sent",
       "sent_at": "2026-12-15T11:11:02.231715+00:00"
-    },
-    {
-      "lead_name": "The India Fitness Connect Pvt. Ltd.",
-      "to_email": "f***@tifc.co.in",
-      "subject": "Quick mobile demo for The India Fitness Connect",
-      "status": "sent",
-      "sent_at": "2026-12-15T11:10:59.370638+00:00"
-    },
-    {
-      "lead_name": "Fit N Fab Fitness Studio",
-      "to_email": "s***@shimmer-craft.com",
-      "subject": "Mobile website preview for Fit N Fab Fitness Studio",
-      "status": "sent",
-      "sent_at": "2026-12-15T11:10:56.720316+00:00"
-    },
-    {
-      "lead_name": "TheFit24",
-      "to_email": "s***@lifefitnessindia.com",
-      "subject": "Built a quick website demo for TheFit24 (Yelahanka)",
-      "status": "sent",
-      "sent_at": "2026-12-15T11:10:54.273358+00:00"
-    },
-    {
-      "lead_name": "Vurve Salon|Jayanagar",
-      "to_email": "c***@vurvesalon.com",
-      "subject": "Quick speed fix + redesign preview for Vurve Salon Jayanagar",
-      "status": "sent",
-      "sent_at": "2026-12-14T10:06:11.746639+00:00"
-    },
-    {
-      "lead_name": "Vurve Salon | Indira Nagar",
-      "to_email": "c***@vurvesalon.com",
-      "subject": "Quick audit & lightning-fast redesign demo for Vurve Salon Indiranagar",
-      "status": "sent",
-      "sent_at": "2026-12-14T10:06:10.709528+00:00"
     }
   ],
   "recent_runs": [
@@ -403,7 +403,7 @@
       "summary": "Target gym in Bengaluru India: +10 leads, 5 demos built (5 skipped: no email), 21 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-17T04:59:00.316580+00:00",
+  "server_time": "2026-12-17T04:59:02.426350+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
