@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 161,
+    "total_leads": 171,
     "new": 4,
-    "audited": 89,
-    "demo_ready": 48,
+    "audited": 98,
+    "demo_ready": 49,
     "contacted": 20,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 68,
+    "demos_built": 69,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 61,
-    "with_live_demo": 68,
+    "emails_sent_today": 0,
+    "with_email": 62,
+    "with_live_demo": 69,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 161,
+      "count": 171,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 68,
-      "pct": 42.2
+      "count": 69,
+      "pct": 40.4
     },
     {
       "stage": "Hosted Live",
-      "count": 68,
-      "pct": 42.2
+      "count": 69,
+      "pct": 40.4
     },
     {
       "stage": "Contacted",
       "count": 20,
-      "pct": 12.4
+      "pct": 11.7
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 76
     },
     {
+      "niche": "clinic",
+      "total": 38,
+      "demos_built": 6,
+      "contacted": 1,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 52
+    },
+    {
       "niche": "auto_repair",
       "total": 35,
       "demos_built": 13,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 60
-    },
-    {
-      "niche": "clinic",
-      "total": 28,
-      "demos_built": 5,
-      "contacted": 1,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 53
     }
   ],
   "by_city": [
@@ -126,19 +126,13 @@
     },
     {
       "city": "Hyderabad India",
-      "total": 10,
+      "total": 20,
       "contacted": 0,
       "won": 0,
       "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-11",
-      "label": "12-11",
-      "sent": 0,
-      "failed": 0
-    },
     {
       "date": "2026-12-12",
       "label": "12-12",
@@ -174,12 +168,18 @@
       "label": "12-17",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-18",
+      "label": "12-18",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 29,
-    "weak": 51,
-    "strong": 77,
+    "critical": 30,
+    "weak": 58,
+    "strong": 79,
     "unaudited": 4
   },
   "recent_emails": [
@@ -270,18 +270,32 @@
   ],
   "recent_runs": [
     {
-      "id": 19,
-      "started_at": "2026-12-17T23:23:42.184891+00:00",
+      "id": 20,
+      "started_at": "2026-12-18T04:19:50.564899+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Hyderabad India",
-      "niche": "dentist",
+      "niche": "clinic",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 19,
+      "started_at": "2026-12-17T23:23:42.184891+00:00",
+      "finished_at": "2026-12-17T23:26:36.097836+00:00",
+      "status": "completed",
+      "city": "Hyderabad India",
+      "niche": "dentist",
+      "discovered": 10,
+      "processed": 8,
+      "deployed": 68,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target dentist in Hyderabad India: +10 leads, 8 demos built (2 skipped: no email), 68 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 18,
@@ -394,23 +408,9 @@
       "emailed": 5,
       "followups": 0,
       "summary": "Target salon in Mumbai India: +10 leads, 4 demos built (6 skipped: no email), 0 hosted, 5 emailed, 0 follow-ups. Notes: Deploy error: Command '['git', 'push', 'origin', 'HEAD:main', 'HEAD:master']' returned non-zero exit status 3221225786."
-    },
-    {
-      "id": 10,
-      "started_at": "2026-12-14T13:57:25.816386+00:00",
-      "finished_at": "2026-12-14T13:59:11.425091+00:00",
-      "status": "completed",
-      "city": "Mumbai India",
-      "niche": "clinic",
-      "discovered": 8,
-      "processed": 1,
-      "deployed": 34,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target clinic in Mumbai India: +8 leads, 1 demos built (9 skipped: no email), 34 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-17T23:26:34.558501+00:00",
+  "server_time": "2026-12-18T04:20:31.346922+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
