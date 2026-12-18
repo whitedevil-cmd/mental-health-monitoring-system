@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 191,
+    "total_leads": 201,
     "new": 4,
-    "audited": 110,
-    "demo_ready": 52,
+    "audited": 115,
+    "demo_ready": 57,
     "contacted": 25,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 77,
+    "demos_built": 82,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 70,
-    "with_live_demo": 77,
+    "with_email": 75,
+    "with_live_demo": 82,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 191,
+      "count": 201,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 77,
-      "pct": 40.3
+      "count": 82,
+      "pct": 40.8
     },
     {
       "stage": "Hosted Live",
-      "count": 77,
-      "pct": 40.3
+      "count": 82,
+      "pct": 40.8
     },
     {
       "stage": "Contacted",
       "count": 25,
-      "pct": 13.1
+      "pct": 12.4
     },
     {
       "stage": "Replied",
@@ -56,6 +56,15 @@
     }
   ],
   "by_niche": [
+    {
+      "niche": "auto_repair",
+      "total": 45,
+      "demos_built": 18,
+      "contacted": 2,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 42
+    },
     {
       "niche": "dentist",
       "total": 40,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
-    },
-    {
-      "niche": "auto_repair",
-      "total": 35,
-      "demos_built": 13,
-      "contacted": 2,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 40
     }
   ],
   "by_city": [
@@ -118,16 +118,16 @@
       "revenue": 0.0
     },
     {
-      "city": "Mumbai India",
-      "total": 47,
-      "contacted": 5,
+      "city": "Hyderabad India",
+      "total": 50,
+      "contacted": 0,
       "won": 0,
       "revenue": 0.0
     },
     {
-      "city": "Hyderabad India",
-      "total": 40,
-      "contacted": 0,
+      "city": "Mumbai India",
+      "total": 47,
+      "contacted": 5,
       "won": 0,
       "revenue": 0.0
     }
@@ -177,9 +177,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 33,
-    "weak": 64,
-    "strong": 90,
+    "critical": 36,
+    "weak": 68,
+    "strong": 93,
     "unaudited": 4
   },
   "recent_emails": [
@@ -270,18 +270,32 @@
   ],
   "recent_runs": [
     {
-      "id": 22,
-      "started_at": "2026-12-18T18:40:42.186281+00:00",
+      "id": 23,
+      "started_at": "2026-12-18T23:24:27.788243+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Hyderabad India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 22,
+      "started_at": "2026-12-18T18:40:42.186281+00:00",
+      "finished_at": "2026-12-18T18:42:41.482254+00:00",
+      "status": "completed",
+      "city": "Hyderabad India",
+      "niche": "gym",
+      "discovered": 10,
+      "processed": 4,
+      "deployed": 77,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Hyderabad India: +10 leads, 4 demos built (6 skipped: no email), 77 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 21,
@@ -394,23 +408,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target dentist in Pune India: +10 leads, 5 demos built (5 skipped: no email), 48 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 13,
-      "started_at": "2026-12-16T05:56:20.621936+00:00",
-      "finished_at": "2026-12-16T05:56:36.758719+00:00",
-      "status": "completed",
-      "city": "Mumbai India",
-      "niche": "auto_repair",
-      "discovered": 10,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 5,
-      "followups": 0,
-      "summary": "Target auto_repair in Mumbai India: +10 leads, 0 demos built (10 skipped: no email), 0 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-18T18:42:39.810757+00:00",
+  "server_time": "2026-12-18T23:26:00.400251+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
