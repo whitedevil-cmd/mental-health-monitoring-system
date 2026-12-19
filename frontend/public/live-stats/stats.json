@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 201,
+    "total_leads": 211,
     "new": 4,
-    "audited": 115,
-    "demo_ready": 57,
+    "audited": 119,
+    "demo_ready": 63,
     "contacted": 25,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 82,
+    "demos_built": 88,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 75,
-    "with_live_demo": 82,
+    "emails_sent_today": 0,
+    "with_email": 81,
+    "with_live_demo": 88,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 201,
+      "count": 211,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 82,
-      "pct": 40.8
+      "count": 88,
+      "pct": 41.7
     },
     {
       "stage": "Hosted Live",
-      "count": 82,
-      "pct": 40.8
+      "count": 88,
+      "pct": 41.7
     },
     {
       "stage": "Contacted",
       "count": 25,
-      "pct": 12.4
+      "pct": 11.8
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "dentist",
+      "total": 50,
+      "demos_built": 30,
+      "contacted": 6,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 76
+    },
+    {
       "niche": "auto_repair",
       "total": 45,
       "demos_built": 18,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 42
-    },
-    {
-      "niche": "dentist",
-      "total": 40,
-      "demos_built": 24,
-      "contacted": 6,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 76
     },
     {
       "niche": "salon",
@@ -130,15 +130,16 @@
       "contacted": 5,
       "won": 0,
       "revenue": 0.0
+    },
+    {
+      "city": "Gurugram India",
+      "total": 10,
+      "contacted": 0,
+      "won": 0,
+      "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-12",
-      "label": "12-12",
-      "sent": 0,
-      "failed": 0
-    },
     {
       "date": "2026-12-13",
       "label": "12-13",
@@ -174,12 +175,18 @@
       "label": "12-18",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-19",
+      "label": "12-19",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 36,
+    "critical": 38,
     "weak": 68,
-    "strong": 93,
+    "strong": 101,
     "unaudited": 4
   },
   "recent_emails": [
@@ -270,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 23,
-      "started_at": "2026-12-18T23:24:27.788243+00:00",
+      "id": 24,
+      "started_at": "2026-12-19T04:14:27.761325+00:00",
       "finished_at": "",
       "status": "running",
-      "city": "Hyderabad India",
-      "niche": "auto_repair",
+      "city": "Gurugram India",
+      "niche": "dentist",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 23,
+      "started_at": "2026-12-18T23:24:27.788243+00:00",
+      "finished_at": "2026-12-18T23:26:02.070243+00:00",
+      "status": "completed",
+      "city": "Hyderabad India",
+      "niche": "auto_repair",
+      "discovered": 10,
+      "processed": 5,
+      "deployed": 82,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target auto_repair in Hyderabad India: +10 leads, 5 demos built (5 skipped: no email), 82 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 22,
@@ -394,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target clinic in Pune India: +10 leads, 2 demos built (8 skipped: no email), 50 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 14,
-      "started_at": "2026-12-16T16:48:06.555712+00:00",
-      "finished_at": "2026-12-16T16:50:17.879325+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "dentist",
-      "discovered": 10,
-      "processed": 5,
-      "deployed": 48,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target dentist in Pune India: +10 leads, 5 demos built (5 skipped: no email), 48 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-18T23:26:00.400251+00:00",
+  "server_time": "2026-12-19T04:17:21.194412+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
