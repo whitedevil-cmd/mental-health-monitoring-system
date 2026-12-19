@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 231,
+    "total_leads": 241,
     "new": 4,
-    "audited": 124,
-    "demo_ready": 73,
+    "audited": 125,
+    "demo_ready": 82,
     "contacted": 30,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 103,
+    "demos_built": 112,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 96,
-    "with_live_demo": 103,
+    "with_email": 105,
+    "with_live_demo": 112,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 231,
+      "count": 241,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 103,
-      "pct": 44.6
+      "count": 112,
+      "pct": 46.5
     },
     {
       "stage": "Hosted Live",
-      "count": 103,
-      "pct": 44.6
+      "count": 112,
+      "pct": 46.5
     },
     {
       "stage": "Contacted",
       "count": 30,
-      "pct": 13.0
+      "pct": 12.4
     },
     {
       "stage": "Replied",
@@ -75,6 +75,15 @@
       "avg_health": 68
     },
     {
+      "niche": "gym",
+      "total": 49,
+      "demos_built": 26,
+      "contacted": 7,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 60
+    },
+    {
       "niche": "clinic",
       "total": 48,
       "demos_built": 13,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 42
-    },
-    {
-      "niche": "gym",
-      "total": 39,
-      "demos_built": 17,
-      "contacted": 7,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 62
     }
   ],
   "by_city": [
@@ -133,7 +133,7 @@
     },
     {
       "city": "Gurugram India",
-      "total": 30,
+      "total": 40,
       "contacted": 1,
       "won": 0,
       "revenue": 0.0
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 42,
-    "weak": 71,
-    "strong": 114,
+    "critical": 46,
+    "weak": 72,
+    "strong": 119,
     "unaudited": 4
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 26,
-      "started_at": "2026-12-19T16:38:28.929155+00:00",
+      "id": 27,
+      "started_at": "2026-12-19T20:57:24.219472+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Gurugram India",
-      "niche": "salon",
+      "niche": "gym",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 26,
+      "started_at": "2026-12-19T16:38:28.929155+00:00",
+      "finished_at": "2026-12-19T16:42:30.126590+00:00",
+      "status": "completed",
+      "city": "Gurugram India",
+      "niche": "salon",
+      "discovered": 10,
+      "processed": 8,
+      "deployed": 103,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target salon in Gurugram India: +10 leads, 8 demos built (2 skipped: no email), 103 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 25,
@@ -401,29 +415,15 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target auto_repair in Pune India: +10 leads, 1 demos built (9 skipped: no email), 60 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 17,
-      "started_at": "2026-12-17T12:32:47.788344+00:00",
-      "finished_at": "2026-12-17T12:33:51.763687+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "gym",
-      "discovered": 10,
-      "processed": 4,
-      "deployed": 59,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Pune India: +10 leads, 4 demos built (6 skipped: no email), 59 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-19T16:42:28.503440+00:00",
+  "server_time": "2026-12-19T21:00:15.823257+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
     "offer_price": "₹9,999",
     "daily_email_limit": 5,
-    "gemini_model": "gemini-4-hydrogen",
+    "gemini_model": "gemini-4-helium",
     "netlify_site_url": "https://emoiva-previews-48ltp.netlify.app"
   }
 }

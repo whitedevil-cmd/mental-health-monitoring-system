@@ -82,7 +82,7 @@
       document.getElementById("k-built").textContent = "Built: " + (s.demos_built || 0);
       document.getElementById("k-quota").textContent = (s.emails_sent_today || 0) + " / " + (ap.daily_email_limit || 5);
       document.getElementById("k-reply").textContent = "Reply rate: " + (s.reply_rate_pct || 0) + "%";
-      document.getElementById("k-model").textContent = ap.gemini_model || "gemini-4-hydrogen";
+      document.getElementById("k-model").textContent = ap.gemini_model || "gemini-4-helium";
       document.getElementById("k-mkt").textContent = "Market: " + (ap.market || "IN") + " • " + (ap.offer_price || "₹9,999");
 
       document.getElementById("funnel").innerHTML = (d.funnel || []).map(f =>
