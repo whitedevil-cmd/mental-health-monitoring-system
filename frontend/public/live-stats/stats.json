@@ -3,8 +3,8 @@
     "total_leads": 211,
     "new": 4,
     "audited": 119,
-    "demo_ready": 63,
-    "contacted": 25,
+    "demo_ready": 58,
+    "contacted": 30,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 88,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 81,
     "with_live_demo": 88,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 25,
-      "pct": 11.8
+      "count": 30,
+      "pct": 14.2
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "dentist",
       "total": 50,
       "demos_built": 30,
-      "contacted": 6,
+      "contacted": 7,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 76
@@ -69,7 +69,7 @@
       "niche": "auto_repair",
       "total": 45,
       "demos_built": 18,
-      "contacted": 2,
+      "contacted": 5,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 42
@@ -78,7 +78,7 @@
       "niche": "salon",
       "total": 39,
       "demos_built": 17,
-      "contacted": 9,
+      "contacted": 10,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 66
@@ -120,7 +120,7 @@
     {
       "city": "Hyderabad India",
       "total": 50,
-      "contacted": 0,
+      "contacted": 4,
       "won": 0,
       "revenue": 0.0
     },
@@ -134,7 +134,7 @@
     {
       "city": "Gurugram India",
       "total": 10,
-      "contacted": 0,
+      "contacted": 1,
       "won": 0,
       "revenue": 0.0
     }
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-19",
       "label": "12-19",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,41 @@
     "unaudited": 4
   },
   "recent_emails": [
+    {
+      "lead_name": "Dr. Gupta's Dental & LASER Clinic",
+      "to_email": "d***@gmail.com",
+      "subject": "Quick security note for drguptadental.com",
+      "status": "sent",
+      "sent_at": "2026-12-19T04:17:22.813552+00:00"
+    },
+    {
+      "lead_name": "Mirrors Luxury Salons, Jubilee Hills",
+      "to_email": "i***@mirrrorsspaandsalon.com",
+      "subject": "Quick idea for Mirrors Luxury Salons, Jubilee Hills",
+      "status": "sent",
+      "sent_at": "2026-12-19T04:17:22.761394+00:00"
+    },
+    {
+      "lead_name": "Express car services car mechanic Hyderabad",
+      "to_email": "f***@gmail.com",
+      "subject": "Quick question regarding your website",
+      "status": "sent",
+      "sent_at": "2026-12-19T04:17:22.711205+00:00"
+    },
+    {
+      "lead_name": "Dynamic Car Work Shop",
+      "to_email": "p***@gmail.com",
+      "subject": "Quick thought on Dynamic Car Work Shop's website",
+      "status": "sent",
+      "sent_at": "2026-12-19T04:17:22.662953+00:00"
+    },
+    {
+      "lead_name": "Go Car Care Car Service Center",
+      "to_email": "c***@gomechanic.in",
+      "subject": "Quick thought on Go Car Care's online booking",
+      "status": "sent",
+      "sent_at": "2026-12-19T04:17:22.611859+00:00"
+    },
     {
       "lead_name": "Enlive Unisex Salon",
       "to_email": "e***@gmail.com",
@@ -238,41 +273,6 @@
       "subject": "Quick idea for The House of Hair Karve Nagar",
       "status": "sent",
       "sent_at": "2026-12-17T04:59:02.232369+00:00"
-    },
-    {
-      "lead_name": "Salon Apple [Unisex] Koregaon Park | Best Salon in Koregaon Park",
-      "to_email": "i***@applesalon.in",
-      "subject": "Quick question about Salon Apple's website",
-      "status": "sent",
-      "sent_at": "2026-12-17T04:59:02.107509+00:00"
-    },
-    {
-      "lead_name": "Chaitanya Clinic Sexologist Pune",
-      "to_email": "s***@gmail.com",
-      "subject": "Quick thought on Chaitanya Clinic's mobile site",
-      "status": "sent",
-      "sent_at": "2026-12-17T04:59:01.972779+00:00"
-    },
-    {
-      "lead_name": "32Smiles",
-      "to_email": "i***@32smiles.in",
-      "subject": "Quick thought on 32Smiles's website",
-      "status": "sent",
-      "sent_at": "2026-12-17T04:59:01.816707+00:00"
-    },
-    {
-      "lead_name": "Smile Couture Dental Clinic | Dental Clinic in Lokhandwala, Andheri West",
-      "to_email": "i***@smilecouturedental.com",
-      "subject": "Quick speed & SEO audit for Smile Couture Dental",
-      "status": "sent",
-      "sent_at": "2026-12-16T05:56:35.327746+00:00"
-    },
-    {
-      "lead_name": "Lakme Salon in Churchgate,Mumbai",
-      "to_email": "c***@unilever.com",
-      "subject": "Quick upgrade for Lakme Salon Churchgate (+ fast mobile demo)",
-      "status": "sent",
-      "sent_at": "2026-12-16T05:56:35.224306+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target clinic in Pune India: +10 leads, 2 demos built (8 skipped: no email), 50 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-19T04:17:21.194412+00:00",
+  "server_time": "2026-12-19T04:17:22.980769+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
