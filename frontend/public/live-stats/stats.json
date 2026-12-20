@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 257,
+    "total_leads": 259,
     "new": 0,
-    "audited": 130,
-    "demo_ready": 92,
+    "audited": 131,
+    "demo_ready": 93,
     "contacted": 35,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 127,
+    "demos_built": 128,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 120,
-    "with_live_demo": 127,
+    "with_email": 121,
+    "with_live_demo": 128,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 257,
+      "count": 259,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 127,
+      "count": 128,
       "pct": 49.4
     },
     {
       "stage": "Hosted Live",
-      "count": 127,
+      "count": 128,
       "pct": 49.4
     },
     {
       "stage": "Contacted",
       "count": 35,
-      "pct": 13.6
+      "pct": 13.5
     },
     {
       "stage": "Replied",
@@ -76,8 +76,8 @@
     },
     {
       "niche": "salon",
-      "total": 49,
-      "demos_built": 25,
+      "total": 51,
+      "demos_built": 26,
       "contacted": 10,
       "won": 0,
       "revenue": 0.0,
@@ -105,7 +105,7 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 60,
+      "total": 62,
       "contacted": 10,
       "won": 0,
       "revenue": 0.0
@@ -185,7 +185,7 @@
   ],
   "score_buckets": {
     "critical": 48,
-    "weak": 73,
+    "weak": 75,
     "strong": 136,
     "unaudited": 0
   },
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 29,
-      "started_at": "2026-12-20T07:42:29.745432+00:00",
+      "id": 30,
+      "started_at": "2026-12-20T14:08:11.883776+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "dentist",
+      "niche": "clinic",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 29,
+      "started_at": "2026-12-20T07:42:29.745432+00:00",
+      "finished_at": "2026-12-20T07:44:52.570213+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "dentist",
+      "discovered": 6,
+      "processed": 7,
+      "deployed": 127,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target dentist in Bengaluru India: +6 leads, 7 demos built (3 skipped: no email), 127 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 28,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target salon in Hyderabad India: +10 leads, 4 demos built (6 skipped: no email), 73 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 20,
-      "started_at": "2026-12-18T04:19:50.564899+00:00",
-      "finished_at": "2026-12-18T04:20:35.271795+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "clinic",
-      "discovered": 10,
-      "processed": 1,
-      "deployed": 69,
-      "emailed": 5,
-      "followups": 0,
-      "summary": "Target clinic in Hyderabad India: +10 leads, 1 demos built (9 skipped: no email), 69 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-20T07:44:51.163494+00:00",
+  "server_time": "2026-12-20T14:09:46.319892+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
