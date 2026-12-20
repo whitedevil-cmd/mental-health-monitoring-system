@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 259,
+    "total_leads": 268,
     "new": 0,
-    "audited": 131,
-    "demo_ready": 93,
+    "audited": 139,
+    "demo_ready": 94,
     "contacted": 35,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 128,
+    "demos_built": 129,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 121,
-    "with_live_demo": 128,
+    "with_email": 122,
+    "with_live_demo": 129,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 259,
+      "count": 268,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 128,
-      "pct": 49.4
+      "count": 129,
+      "pct": 48.1
     },
     {
       "stage": "Hosted Live",
-      "count": 128,
-      "pct": 49.4
+      "count": 129,
+      "pct": 48.1
     },
     {
       "stage": "Contacted",
       "count": 35,
-      "pct": 13.5
+      "pct": 13.1
     },
     {
       "stage": "Replied",
@@ -56,6 +56,15 @@
     }
   ],
   "by_niche": [
+    {
+      "niche": "gym",
+      "total": 58,
+      "demos_built": 27,
+      "contacted": 10,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 56
+    },
     {
       "niche": "dentist",
       "total": 56,
@@ -84,15 +93,6 @@
       "avg_health": 68
     },
     {
-      "niche": "gym",
-      "total": 49,
-      "demos_built": 26,
-      "contacted": 10,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 60
-    },
-    {
       "niche": "clinic",
       "total": 48,
       "demos_built": 13,
@@ -105,7 +105,7 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 62,
+      "total": 71,
       "contacted": 10,
       "won": 0,
       "revenue": 0.0
@@ -184,8 +184,8 @@
     }
   ],
   "score_buckets": {
-    "critical": 48,
-    "weak": 75,
+    "critical": 50,
+    "weak": 82,
     "strong": 136,
     "unaudited": 0
   },
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 30,
-      "started_at": "2026-12-20T14:08:11.883776+00:00",
+      "id": 31,
+      "started_at": "2026-12-20T19:50:13.273509+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "clinic",
+      "niche": "gym",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 30,
+      "started_at": "2026-12-20T14:08:11.883776+00:00",
+      "finished_at": "2026-12-20T14:09:47.667935+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "clinic",
+      "discovered": 2,
+      "processed": 1,
+      "deployed": 128,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target salon in Bengaluru India: +2 leads, 1 demos built (1 skipped: no email), 128 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Timeout' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informatio). Try again in 10s, reduce radius, or use Sample Leads."
     },
     {
       "id": 29,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Hyderabad India: +10 leads, 4 demos built (6 skipped: no email), 77 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 21,
-      "started_at": "2026-12-18T12:08:14.315393+00:00",
-      "finished_at": "2026-12-18T12:10:07.701780+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "salon",
-      "discovered": 10,
-      "processed": 4,
-      "deployed": 73,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target salon in Hyderabad India: +10 leads, 4 demos built (6 skipped: no email), 73 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-20T14:09:46.319892+00:00",
+  "server_time": "2026-12-20T19:50:49.292619+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
