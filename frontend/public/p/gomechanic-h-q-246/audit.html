@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website &amp; Conversion Audit — GoMechanic (H.Q.)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.55; padding: 24px; }
+    .sheet { max-width: 900px; margin: 0 auto; background: #ffffff; border-radius: 18px; box-shadow: 0 18px 45px rgba(15,23,42,0.09); overflow: hidden; }
+    .topbar { background: #0b1120; color: #f8fafc; padding: 28px 32px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .topbar small { color: #94a3b8; text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; display: block; margin-bottom: 4px; }
+    .topbar h1 { font-size: 24px; font-weight: 800; }
+    .topbar .meta { color: #cbd5e1; font-size: 13.5px; margin-top: 4px; word-break: break-word; }
+    .top-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .print-btn { background: #10b981; color: #052e16; border: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; cursor: pointer; font-size: 13px; text-decoration: none; }
+    .demo-btn { background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; text-decoration: none; }
+    .content { padding: 28px 32px; }
+    .hero-grid { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; margin-bottom: 24px; }
+    .gauge { position: relative; width: 130px; height: 130px; margin: 0 auto; display: flex; align-items: center; justify-content: center; }
+    .gauge svg { transform: rotate(-90deg); width: 130px; height: 130px; }
+    .gauge-val { position: absolute; text-align: center; }
+    .gauge-val strong { font-size: 30px; display: block; line-height: 1; color: #10b981; }
+    .gauge-val span { font-size: 11px; color: #64748b; text-transform: uppercase; }
+    .grade-badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #e2e8f0; color: #0f172a; margin-bottom: 8px; }
+    .summary-text { color: #334155; font-size: 15px; }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 26px; }
+    .metric { border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; background: #fff; }
+    .metric label { font-size: 11px; text-transform: uppercase; color: #64748b; letter-spacing: 0.05em; display: block; }
+    .metric strong { font-size: 15px; color: #0f172a; margin-top: 2px; display: block; }
+    h2.sec-title { font-size: 17px; margin-bottom: 12px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+    .issues-grid { display: grid; gap: 12px; margin-bottom: 24px; }
+    .issue-card { border: 1px solid #e2e8f0; border-left: 4px solid #0f172a; border-radius: 10px; padding: 14px 16px; background: #ffffff; }
+    .issue-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .issue-head h3 { font-size: 15px; color: #0f172a; }
+    .sev-pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+    .issue-card p { font-size: 13.5px; color: #475569; margin-top: 4px; }
+    .fix-line { color: #0f766e !important; }
+    .positives { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 8px; margin-bottom: 24px; }
+    .positives li { background: #ecfdf5; color: #065f46; padding: 8px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; }
+    .offer-box { background: linear-gradient(135deg, #0b1120, #1e293b); color: #f8fafc; border-radius: 14px; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .offer-box h3 { font-size: 18px; margin-bottom: 4px; }
+    .offer-box p { font-size: 13.5px; color: #cbd5e1; max-width: 540px; }
+    .price-pill { font-size: 22px; font-weight: 800; color: #34d399; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .cta-btn { display: inline-block; background: #059669; color: #ffffff; text-decoration: none; padding: 10px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; }
+    .muted { color: #64748b; font-size: 14px; }
+    @media (max-width: 680px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+      body { padding: 10px; }
+      .topbar { padding: 20px 18px; }
+      .topbar h1 { font-size: 20px; }
+      .content { padding: 18px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .sheet { box-shadow: none; }
+      .print-btn, .demo-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header class="topbar">
+      <div>
+        <small>Prepared by Digital Growth Studio (Arpit) &bull; emoiva.in</small>
+        <h1>Local Conversion Audit: GoMechanic (H.Q.)</h1>
+        <div class="meta">Gurugram India &bull; https://srd1.onelink.me/7EYj/GMB &bull; Opportunity Score: 35/100</div>
+      </div>
+      <div class="top-btns">
+        <a class="demo-btn" href="./index.html">View Live Demo</a>
+        <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </header>
+    <main class="content">
+      <section class="hero-grid">
+        <div class="gauge">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="48" fill="none" stroke="#e2e8f0" stroke-width="11" />
+            <circle cx="60" cy="60" r="48" fill="none" stroke="#10b981" stroke-width="11"
+              stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="45.2" />
+          </svg>
+          <div class="gauge-val">
+            <strong>85</strong>
+            <span>/ 100</span>
+          </div>
+        </div>
+        <div>
+          <span class="grade-badge">Good (Optimization Ready)</span>
+          <p class="summary-text">GoMechanic (H.Q.) holds a solid 85/100 baseline health score, yet its current Google Business link suffers from a slow 3,071 ms server response—a threshold where over half of mobile visitors abandon the page. Additionally, the link routes Gurugram visitors to a generic Vijayawada landing summary instead of a focused Sector 49 booking experience. Replacing this redirect with a fast, city-specific service page can immediately lift mobile appointment conversions across Gurugram.</p>
+        </div>
+      </section>
+
+      <section class="metrics">
+        <div class="metric"><label>SSL Security</label><strong>Active</strong></div>
+        <div class="metric"><label>Mobile Layout</label><strong>Configured</strong></div>
+        <div class="metric"><label>Response Speed</label><strong>3071 ms</strong></div>
+        <div class="metric"><label>Lead Capture</label><strong>Found</strong></div>
+      </section>
+
+      <h2 class="sec-title">Priority Fixes Holding Back Calls &amp; Bookings</h2>
+      <section class="issues-grid">
+        <div class="issue-card">
+          <div class="issue-head">
+            <span class="sev-pill" style="color:#d97706;background:#fffbeb;">MEDIUM PRIORITY</span>
+            <h3>Slow server response (3071 ms)</h3>
+          </div>
+          <p><strong>Business Impact:</strong> Over half of mobile visitors abandon local business sites that take more than 3 seconds to load.</p>
+          <p class="fix-line"><strong>Recommended Fix:</strong> Replace heavy legacy scripts with a lightweight static landing page.</p>
+        </div>
+        </section>
+
+      <h2 class="sec-title">Current Strengths</h2>
+      <ul class='positives'><li>✓ Valid HTTPS encryption active</li><li>✓ Mobile viewport configured</li><li>✓ SEO title and meta description present</li><li>✓ Click-to-call phone link detected</li><li>✓ Lead capture or booking CTA detected</li></ul>
+
+      <section class="offer-box">
+        <div>
+          <h3>Turnkey Redesign &amp; Lead Capture Launch</h3>
+          <p>We already built a live, mobile-first preview page for GoMechanic (H.Q.). Keep everything you see — click-to-call, WhatsApp booking, service showcase, FAQ, and 24/7 quote capture — launched on your domain in 48 hours.</p>
+          <div class="cta-row"><a class="cta-btn" style="background:#ffffff;color:#0f172a;" href="./index.html">View Your Redesigned Demo &rarr;</a><a class="cta-btn" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Reserve &amp; Launch Now (₹9,999)</a></div>
+        </div>
+        <div>
+          <div class="price-pill">₹9,999 flat</div>
+          <small style="color:#94a3b8;">One-time setup</small>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

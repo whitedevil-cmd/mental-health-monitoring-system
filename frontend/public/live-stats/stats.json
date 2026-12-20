@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 241,
+    "total_leads": 251,
     "new": 4,
-    "audited": 125,
-    "demo_ready": 82,
+    "audited": 127,
+    "demo_ready": 90,
     "contacted": 30,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 112,
+    "demos_built": 120,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 105,
-    "with_live_demo": 112,
+    "emails_sent_today": 0,
+    "with_email": 113,
+    "with_live_demo": 120,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 241,
+      "count": 251,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 112,
-      "pct": 46.5
+      "count": 120,
+      "pct": 47.8
     },
     {
       "stage": "Hosted Live",
-      "count": 112,
-      "pct": 46.5
+      "count": 120,
+      "pct": 47.8
     },
     {
       "stage": "Contacted",
       "count": 30,
-      "pct": 12.4
+      "pct": 12.0
     },
     {
       "stage": "Replied",
@@ -56,6 +56,15 @@
     }
   ],
   "by_niche": [
+    {
+      "niche": "auto_repair",
+      "total": 55,
+      "demos_built": 26,
+      "contacted": 5,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 48
+    },
     {
       "niche": "dentist",
       "total": 50,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
-    },
-    {
-      "niche": "auto_repair",
-      "total": 45,
-      "demos_built": 18,
-      "contacted": 5,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 42
     }
   ],
   "by_city": [
@@ -125,27 +125,21 @@
       "revenue": 0.0
     },
     {
+      "city": "Gurugram India",
+      "total": 50,
+      "contacted": 1,
+      "won": 0,
+      "revenue": 0.0
+    },
+    {
       "city": "Mumbai India",
       "total": 47,
       "contacted": 5,
       "won": 0,
       "revenue": 0.0
-    },
-    {
-      "city": "Gurugram India",
-      "total": 40,
-      "contacted": 1,
-      "won": 0,
-      "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-13",
-      "label": "12-13",
-      "sent": 0,
-      "failed": 0
-    },
     {
       "date": "2026-12-14",
       "label": "12-14",
@@ -181,12 +175,18 @@
       "label": "12-19",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-20",
+      "label": "12-20",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 46,
+    "critical": 47,
     "weak": 72,
-    "strong": 119,
+    "strong": 128,
     "unaudited": 4
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 27,
-      "started_at": "2026-12-19T20:57:24.219472+00:00",
+      "id": 28,
+      "started_at": "2026-12-20T00:33:03.298067+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Gurugram India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 27,
+      "started_at": "2026-12-19T20:57:24.219472+00:00",
+      "finished_at": "2026-12-19T21:00:17.394673+00:00",
+      "status": "completed",
+      "city": "Gurugram India",
+      "niche": "gym",
+      "discovered": 10,
+      "processed": 9,
+      "deployed": 112,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Gurugram India: +10 leads, 9 demos built (1 skipped: no email), 112 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 26,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target dentist in Hyderabad India: +10 leads, 8 demos built (2 skipped: no email), 68 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 18,
-      "started_at": "2026-12-17T18:51:56.062849+00:00",
-      "finished_at": "2026-12-17T18:52:41.950993+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "auto_repair",
-      "discovered": 10,
-      "processed": 1,
-      "deployed": 60,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target auto_repair in Pune India: +10 leads, 1 demos built (9 skipped: no email), 60 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-19T21:00:15.823257+00:00",
+  "server_time": "2026-12-20T00:35:36.437032+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
