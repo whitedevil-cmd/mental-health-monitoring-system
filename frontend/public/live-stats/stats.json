@@ -3,8 +3,8 @@
     "total_leads": 251,
     "new": 4,
     "audited": 127,
-    "demo_ready": 90,
-    "contacted": 30,
+    "demo_ready": 85,
+    "contacted": 35,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 120,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 113,
     "with_live_demo": 120,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 30,
-      "pct": 12.0
+      "count": 35,
+      "pct": 13.9
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "auto_repair",
       "total": 55,
       "demos_built": 26,
-      "contacted": 5,
+      "contacted": 6,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
@@ -87,7 +87,7 @@
       "niche": "gym",
       "total": 49,
       "demos_built": 26,
-      "contacted": 7,
+      "contacted": 10,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 60
@@ -96,7 +96,7 @@
       "niche": "clinic",
       "total": 48,
       "demos_built": 13,
-      "contacted": 1,
+      "contacted": 2,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
@@ -127,7 +127,7 @@
     {
       "city": "Gurugram India",
       "total": 50,
-      "contacted": 1,
+      "contacted": 6,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-20",
       "label": "12-20",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,41 @@
     "unaudited": 4
   },
   "recent_emails": [
+    {
+      "lead_name": "National Automobile l Car Work Shop Gurgaon",
+      "to_email": "g***@aryamotors.in",
+      "subject": "Quick website concept for National Automobile",
+      "status": "sent",
+      "sent_at": "2026-12-20T00:35:38.545016+00:00"
+    },
+    {
+      "lead_name": "Pro Ultimate Gyms - Sec. 48 Gurgaon",
+      "to_email": "e***@proultimate.com",
+      "subject": "Quick website demo for Pro Ultimate Gyms Sec. 48",
+      "status": "sent",
+      "sent_at": "2026-12-20T00:35:38.436884+00:00"
+    },
+    {
+      "lead_name": "Gym 52 By The Workout Factory",
+      "to_email": "c***@magicpin.in",
+      "subject": "Quick preview site for Gym 52, Sector 52",
+      "status": "sent",
+      "sent_at": "2026-12-20T00:35:38.325572+00:00"
+    },
+    {
+      "lead_name": "Curl Fitness",
+      "to_email": "b***@burakozcivit.co",
+      "subject": "Quick fix for Curl Fitness's Google listing link",
+      "status": "sent",
+      "sent_at": "2026-12-20T00:35:38.217145+00:00"
+    },
+    {
+      "lead_name": "Max Hospital, Gurgaon | Hospital in Gurugram",
+      "to_email": "s***@maxhealthcare.com",
+      "subject": "Quick fix for Max Hospital Gurgaon's Google link",
+      "status": "sent",
+      "sent_at": "2026-12-20T00:35:38.119099+00:00"
+    },
     {
       "lead_name": "Dr. Gupta's Dental & LASER Clinic",
       "to_email": "d***@gmail.com",
@@ -238,41 +273,6 @@
       "subject": "Quick note regarding skyfitnessindia.com security",
       "status": "sent",
       "sent_at": "2026-12-18T04:20:33.720240+00:00"
-    },
-    {
-      "lead_name": "SINGH GARAGE- Car Garage Service Center in Pune",
-      "to_email": "i***@gmail.com",
-      "subject": "Quick question about Singh Garage's website",
-      "status": "sent",
-      "sent_at": "2026-12-18T04:20:33.576399+00:00"
-    },
-    {
-      "lead_name": "ABS FITNESS",
-      "to_email": "i***@absfitnessclub.in",
-      "subject": "Quick thought on absfitnessclub.in",
-      "status": "sent",
-      "sent_at": "2026-12-18T04:20:33.439016+00:00"
-    },
-    {
-      "lead_name": "Integrity Gym",
-      "to_email": "s***@gmail.com",
-      "subject": "Quick idea for Integrity Gym",
-      "status": "sent",
-      "sent_at": "2026-12-18T04:20:33.298843+00:00"
-    },
-    {
-      "lead_name": "Acme Dental Lounge ®",
-      "to_email": "g***@gmail.com",
-      "subject": "Quick idea for Acme Dental Lounge ®",
-      "status": "sent",
-      "sent_at": "2026-12-17T04:59:02.369364+00:00"
-    },
-    {
-      "lead_name": "The House of Hair - Best Unisex Salon in Karve Nagar, Pune",
-      "to_email": "8***@gmail.com",
-      "subject": "Quick idea for The House of Hair Karve Nagar",
-      "status": "sent",
-      "sent_at": "2026-12-17T04:59:02.232369+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target dentist in Hyderabad India: +10 leads, 8 demos built (2 skipped: no email), 68 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-20T00:35:36.437032+00:00",
+  "server_time": "2026-12-20T00:35:38.794875+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
