@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 268,
+    "total_leads": 276,
     "new": 0,
-    "audited": 139,
-    "demo_ready": 94,
+    "audited": 142,
+    "demo_ready": 99,
     "contacted": 35,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 129,
+    "demos_built": 134,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 122,
-    "with_live_demo": 129,
+    "with_email": 127,
+    "with_live_demo": 134,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 268,
+      "count": 276,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 129,
-      "pct": 48.1
+      "count": 134,
+      "pct": 48.6
     },
     {
       "stage": "Hosted Live",
-      "count": 129,
-      "pct": 48.1
+      "count": 134,
+      "pct": 48.6
     },
     {
       "stage": "Contacted",
       "count": 35,
-      "pct": 13.1
+      "pct": 12.7
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 63,
+      "demos_built": 31,
+      "contacted": 6,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 47
+    },
+    {
       "niche": "gym",
       "total": 58,
       "demos_built": 27,
@@ -73,15 +82,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 76
-    },
-    {
-      "niche": "auto_repair",
-      "total": 55,
-      "demos_built": 26,
-      "contacted": 6,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 48
     },
     {
       "niche": "salon",
@@ -105,7 +105,7 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 71,
+      "total": 79,
       "contacted": 10,
       "won": 0,
       "revenue": 0.0
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 50,
-    "weak": 82,
-    "strong": 136,
+    "critical": 54,
+    "weak": 83,
+    "strong": 139,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 31,
-      "started_at": "2026-12-20T19:50:13.273509+00:00",
+      "id": 32,
+      "started_at": "2026-12-20T23:08:47.386800+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 31,
+      "started_at": "2026-12-20T19:50:13.273509+00:00",
+      "finished_at": "2026-12-20T19:50:50.817592+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "gym",
+      "discovered": 9,
+      "processed": 1,
+      "deployed": 129,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Bengaluru India: +9 leads, 1 demos built (8 skipped: no email), 129 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 30,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target auto_repair in Hyderabad India: +10 leads, 5 demos built (5 skipped: no email), 82 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 22,
-      "started_at": "2026-12-18T18:40:42.186281+00:00",
-      "finished_at": "2026-12-18T18:42:41.482254+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "gym",
-      "discovered": 10,
-      "processed": 4,
-      "deployed": 77,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Hyderabad India: +10 leads, 4 demos built (6 skipped: no email), 77 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-20T19:50:49.292619+00:00",
+  "server_time": "2026-12-20T23:10:31.211092+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
