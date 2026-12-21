@@ -3,8 +3,8 @@
     "total_leads": 285,
     "new": 0,
     "audited": 144,
-    "demo_ready": 106,
-    "contacted": 35,
+    "demo_ready": 101,
+    "contacted": 40,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 141,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 5,
     "with_email": 134,
     "with_live_demo": 141,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 35,
-      "pct": 12.3
+      "count": 40,
+      "pct": 14.0
     },
     {
       "stage": "Replied",
@@ -69,7 +69,7 @@
       "niche": "auto_repair",
       "total": 63,
       "demos_built": 31,
-      "contacted": 6,
+      "contacted": 7,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 47
@@ -78,7 +78,7 @@
       "niche": "gym",
       "total": 58,
       "demos_built": 27,
-      "contacted": 10,
+      "contacted": 12,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 56
@@ -87,7 +87,7 @@
       "niche": "salon",
       "total": 51,
       "demos_built": 26,
-      "contacted": 10,
+      "contacted": 12,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 68
@@ -106,7 +106,7 @@
     {
       "city": "Bengaluru India",
       "total": 79,
-      "contacted": 10,
+      "contacted": 13,
       "won": 0,
       "revenue": 0.0
     },
@@ -134,7 +134,7 @@
     {
       "city": "Gurugram India",
       "total": 50,
-      "contacted": 6,
+      "contacted": 8,
       "won": 0,
       "revenue": 0.0
     }
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-21",
       "label": "12-21",
-      "sent": 0,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,41 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Fitness Empire-Aecs Layout (Brookfield)",
+      "to_email": "s***@onepassgym.com",
+      "subject": "Quick idea for Fitness Empire AECS Layout",
+      "status": "sent",
+      "sent_at": "2026-12-21T04:29:01.581995+00:00"
+    },
+    {
+      "lead_name": "BBlunt Salon - Koramangala, Bengaluru",
+      "to_email": "C***@BBlunt.com",
+      "subject": "Quick mobile preview for BBlunt Koramangala",
+      "status": "sent",
+      "sent_at": "2026-12-21T04:29:01.467687+00:00"
+    },
+    {
+      "lead_name": "All Time Fitness",
+      "to_email": "c***@abcfitness.com",
+      "subject": "Quick idea for All Time Fitness in Sector 57",
+      "status": "sent",
+      "sent_at": "2026-12-21T04:29:01.344806+00:00"
+    },
+    {
+      "lead_name": "Good Style Unisex Salon",
+      "to_email": "n***@gmail.com",
+      "subject": "Quick thought on Good Style Salon's mobile site",
+      "status": "sent",
+      "sent_at": "2026-12-21T04:29:01.241859+00:00"
+    },
+    {
+      "lead_name": "India auto service Ch",
+      "to_email": "s***@ymail.com",
+      "subject": "Quick idea for India auto service Ch",
+      "status": "sent",
+      "sent_at": "2026-12-21T04:29:01.121760+00:00"
+    },
     {
       "lead_name": "National Automobile l Car Work Shop Gurgaon",
       "to_email": "g***@aryamotors.in",
@@ -238,41 +273,6 @@
       "subject": "Quick idea for Mirrors Luxury Salons, Jubilee Hills",
       "status": "sent",
       "sent_at": "2026-12-19T04:17:22.761394+00:00"
-    },
-    {
-      "lead_name": "Express car services car mechanic Hyderabad",
-      "to_email": "f***@gmail.com",
-      "subject": "Quick question regarding your website",
-      "status": "sent",
-      "sent_at": "2026-12-19T04:17:22.711205+00:00"
-    },
-    {
-      "lead_name": "Dynamic Car Work Shop",
-      "to_email": "p***@gmail.com",
-      "subject": "Quick thought on Dynamic Car Work Shop's website",
-      "status": "sent",
-      "sent_at": "2026-12-19T04:17:22.662953+00:00"
-    },
-    {
-      "lead_name": "Go Car Care Car Service Center",
-      "to_email": "c***@gomechanic.in",
-      "subject": "Quick thought on Go Car Care's online booking",
-      "status": "sent",
-      "sent_at": "2026-12-19T04:17:22.611859+00:00"
-    },
-    {
-      "lead_name": "Enlive Unisex Salon",
-      "to_email": "e***@gmail.com",
-      "subject": "Quick note on Enlive Salon's Viman Nagar site",
-      "status": "sent",
-      "sent_at": "2026-12-18T04:20:33.851425+00:00"
-    },
-    {
-      "lead_name": "Sky Fitness & Wellness",
-      "to_email": "s***@skyfitnessindia.com",
-      "subject": "Quick note regarding skyfitnessindia.com security",
-      "status": "sent",
-      "sent_at": "2026-12-18T04:20:33.720240+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target dentist in Gurugram India: +10 leads, 6 demos built (4 skipped: no email), 88 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-21T04:28:59.315424+00:00",
+  "server_time": "2026-12-21T04:29:01.841421+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
