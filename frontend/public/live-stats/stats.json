@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 276,
+    "total_leads": 285,
     "new": 0,
-    "audited": 142,
-    "demo_ready": 99,
+    "audited": 144,
+    "demo_ready": 106,
     "contacted": 35,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 134,
+    "demos_built": 141,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 127,
-    "with_live_demo": 134,
+    "emails_sent_today": 0,
+    "with_email": 134,
+    "with_live_demo": 141,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 276,
+      "count": 285,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 134,
-      "pct": 48.6
+      "count": 141,
+      "pct": 49.5
     },
     {
       "stage": "Hosted Live",
-      "count": 134,
-      "pct": 48.6
+      "count": 141,
+      "pct": 49.5
     },
     {
       "stage": "Contacted",
       "count": 35,
-      "pct": 12.7
+      "pct": 12.3
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "dentist",
+      "total": 65,
+      "demos_built": 44,
+      "contacted": 7,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 77
+    },
+    {
       "niche": "auto_repair",
       "total": 63,
       "demos_built": 31,
@@ -73,15 +82,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 56
-    },
-    {
-      "niche": "dentist",
-      "total": 56,
-      "demos_built": 37,
-      "contacted": 7,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 76
     },
     {
       "niche": "salon",
@@ -111,6 +111,13 @@
       "revenue": 0.0
     },
     {
+      "city": "Mumbai India",
+      "total": 56,
+      "contacted": 5,
+      "won": 0,
+      "revenue": 0.0
+    },
+    {
       "city": "Pune India",
       "total": 50,
       "contacted": 10,
@@ -130,22 +137,9 @@
       "contacted": 6,
       "won": 0,
       "revenue": 0.0
-    },
-    {
-      "city": "Mumbai India",
-      "total": 47,
-      "contacted": 5,
-      "won": 0,
-      "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-14",
-      "label": "12-14",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-15",
       "label": "12-15",
@@ -181,12 +175,18 @@
       "label": "12-20",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-21",
+      "label": "12-21",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 54,
+    "critical": 55,
     "weak": 83,
-    "strong": 139,
+    "strong": 147,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 32,
-      "started_at": "2026-12-20T23:08:47.386800+00:00",
+      "id": 33,
+      "started_at": "2026-12-21T04:26:31.343423+00:00",
       "finished_at": "",
       "status": "running",
-      "city": "Bengaluru India",
-      "niche": "auto_repair",
+      "city": "Mumbai India",
+      "niche": "dentist",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 32,
+      "started_at": "2026-12-20T23:08:47.386800+00:00",
+      "finished_at": "2026-12-20T23:10:35.036205+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "auto_repair",
+      "discovered": 8,
+      "processed": 5,
+      "deployed": 134,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target auto_repair in Bengaluru India: +8 leads, 5 demos built (3 skipped: no email), 134 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 31,
@@ -401,23 +415,9 @@
       "emailed": 5,
       "followups": 0,
       "summary": "Target dentist in Gurugram India: +10 leads, 6 demos built (4 skipped: no email), 88 hosted, 5 emailed, 0 follow-ups."
-    },
-    {
-      "id": 23,
-      "started_at": "2026-12-18T23:24:27.788243+00:00",
-      "finished_at": "2026-12-18T23:26:02.070243+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "auto_repair",
-      "discovered": 10,
-      "processed": 5,
-      "deployed": 82,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target auto_repair in Hyderabad India: +10 leads, 5 demos built (5 skipped: no email), 82 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-20T23:10:31.211092+00:00",
+  "server_time": "2026-12-21T04:28:59.315424+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
