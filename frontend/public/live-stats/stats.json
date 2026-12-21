@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 292,
+    "total_leads": 295,
     "new": 0,
-    "audited": 146,
-    "demo_ready": 106,
+    "audited": 148,
+    "demo_ready": 107,
     "contacted": 40,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 146,
+    "demos_built": 147,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 5,
-    "with_email": 139,
-    "with_live_demo": 146,
+    "with_email": 140,
+    "with_live_demo": 147,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 292,
+      "count": 295,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 146,
-      "pct": 50.0
+      "count": 147,
+      "pct": 49.8
     },
     {
       "stage": "Hosted Live",
-      "count": 146,
-      "pct": 50.0
+      "count": 147,
+      "pct": 49.8
     },
     {
       "stage": "Contacted",
       "count": 40,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "stage": "Replied",
@@ -94,12 +94,12 @@
     },
     {
       "niche": "salon",
-      "total": 51,
-      "demos_built": 26,
+      "total": 54,
+      "demos_built": 27,
       "contacted": 12,
       "won": 0,
       "revenue": 0.0,
-      "avg_health": 68
+      "avg_health": 66
     }
   ],
   "by_city": [
@@ -112,7 +112,7 @@
     },
     {
       "city": "Mumbai India",
-      "total": 63,
+      "total": 66,
       "contacted": 5,
       "won": 0,
       "revenue": 0.0
@@ -184,8 +184,8 @@
     }
   ],
   "score_buckets": {
-    "critical": 57,
-    "weak": 84,
+    "critical": 58,
+    "weak": 86,
     "strong": 151,
     "unaudited": 0
   },
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 34,
-      "started_at": "2026-12-21T14:29:13.732925+00:00",
+      "id": 35,
+      "started_at": "2026-12-21T22:52:31.786524+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Mumbai India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 34,
+      "started_at": "2026-12-21T14:29:13.732925+00:00",
+      "finished_at": "2026-12-21T14:30:11.004593+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "clinic",
+      "discovered": 7,
+      "processed": 5,
+      "deployed": 146,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Mumbai India: +7 leads, 5 demos built (2 skipped: no email), 146 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 33,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target salon in Gurugram India: +10 leads, 8 demos built (2 skipped: no email), 103 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 25,
-      "started_at": "2026-12-19T11:36:52.545545+00:00",
-      "finished_at": "2026-12-19T11:39:14.336685+00:00",
-      "status": "completed",
-      "city": "Gurugram India",
-      "niche": "clinic",
-      "discovered": 10,
-      "processed": 7,
-      "deployed": 95,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target clinic in Gurugram India: +10 leads, 7 demos built (3 skipped: no email), 95 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-21T14:30:09.495196+00:00",
+  "server_time": "2026-12-21T22:53:18.634743+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
