@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEERONA HEALTH CARE AND WELLNESS PVT. LTD. | Walk-In &amp; Specialist Medical Care in Mumbai India</title>
+  <meta name="description" content="SEERONA HEALTH CARE AND WELLNESS PVT. LTD. delivers fast response times, transparent pricing, and attentive local care — reserve your preferred slot online in 30 seconds." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #FFFFFF;
+      --surface-alt: #F2F8F6;
+      --border: #DCE9E5;
+      --ink: #0F172A;
+      --muted: #475569;
+      --primary: #0D5C56;
+      --accent: #0D7C6E;
+      --accent-ink: #FFFFFF;
+      --soft: #E6F4F1;
+      --band-bg: #0D5C56;
+      --band-ink: #FFFFFF;
+      --display: 'DM Serif Display', Georgia, serif;
+      --body: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--body);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 72px;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
+
+    /* Header */
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #DCE9E5;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+    .brand {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 21px;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      max-width: 280px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .nav-links { display: flex; gap: 26px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; transition: color .15s; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .mob-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .mob-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 16px 22px 20px;
+    }
+    .mob-drawer.open { display: grid; gap: 12px; }
+    .mob-drawer a:not(.btn) { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; padding: 6px 0; }
+    .mob-drawer a.btn-primary { color: var(--accent-ink); padding: 12px 18px; margin-top: 4px; width: 100%; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary { background: var(--accent); color: var(--accent-ink); box-shadow: 0 8px 20px -6px rgba(0,0,0,0.28); }
+    .btn-outline { background: transparent; color: var(--ink); border-color: var(--border); }
+
+    /* Hero */
+    .hero { padding: 56px 0 64px; position: relative; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 44px; align-items: center; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 16px;
+    }
+    .dot-live { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+    .hero h1 {
+      font-family: var(--display);
+      font-size: clamp(34px, 4.6vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+    .hero p.lead { font-size: 17px; color: var(--muted); max-width: 540px; margin-bottom: 24px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+    .trust-micro { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--muted); font-weight: 600; }
+    .trust-micro span { display: inline-flex; align-items: center; gap: 6px; }
+
+    .hero-media {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--band-bg), var(--accent));
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.22);
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .float-card {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(15, 23, 42, 0.84);
+      backdrop-filter: blur(10px);
+      color: #f8fafc;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .float-card strong { display: block; font-size: 13.5px; }
+    .float-card small { font-size: 12px; color: #cbd5e1; }
+    .float-pill { background: var(--accent); color: #fff; font-size: 11.5px; font-weight: 800; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+
+    /* Stats Band */
+    .stats-bar { background: var(--band-bg); color: var(--band-ink); padding: 28px 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: center; }
+    .stat-item strong { font-family: var(--display); display: block; font-size: 30px; font-weight: 700; line-height: 1.15; }
+    .stat-item span { font-size: 13px; opacity: 0.85; }
+
+    /* Sections */
+    section.block { padding: 72px 0; }
+    section.alt { background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { text-align: center; max-width: 640px; margin: 0 auto 40px; }
+    .sec-kicker { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 6px; display: block; }
+    .sec-head h2 { font-family: var(--display); font-size: clamp(26px, 3.3vw, 36px); line-height: 1.15; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    /* Services Grid */
+    .svc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 18px; }
+    .svc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .svc-card:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 16px 32px rgba(0,0,0,0.08); }
+    .svc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .svc-tag { font-size: 11px; font-weight: 800; color: var(--accent); background: var(--soft); padding: 4px 10px; border-radius: 999px; }
+    .svc-dur { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .svc-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .svc-card p { font-size: 14px; color: var(--muted); flex: 1; margin-bottom: 16px; }
+    .svc-select-btn {
+      align-self: flex-start;
+      background: transparent;
+      border: none;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      padding: 0;
+      font-family: inherit;
+    }
+    .svc-select-btn:hover { text-decoration: underline; }
+
+    /* Booking & Why Grid */
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; align-items: center; }
+    .why-list { list-style: none; display: grid; gap: 12px; margin-top: 20px; }
+    .why-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 16px;
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+    .chk-svg { width: 19px; height: 19px; color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+    .accent-photo {
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, var(--band-bg), var(--accent));
+      margin-bottom: 16px;
+    }
+    .accent-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .map-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .map-bar small { display: block; color: var(--muted); font-size: 12.5px; }
+
+    .booking-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 22px 48px rgba(0,0,0,0.12);
+      transition: box-shadow .25s ease;
+    }
+    .booking-card.flash { box-shadow: 0 0 0 3px var(--accent), 0 22px 48px rgba(0,0,0,0.15); }
+    .booking-card h2 { font-family: var(--display); font-size: 24px; margin-bottom: 4px; }
+    .booking-card p.sub { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      background: #FFFFFF;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .slot-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .slot-chip {
+      background: var(--surface-alt);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      font-family: inherit;
+    }
+    .slot-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .form-ok {
+      display: none;
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      background: var(--soft);
+      border: 1px solid var(--accent);
+      font-size: 13.5px;
+    }
+
+    /* Reviews & FAQ */
+    .rev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 18px; }
+    .rev-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .stars { color: #f59e0b; font-size: 15px; margin-bottom: 10px; letter-spacing: 1px; }
+    .rev-quote { font-size: 14.5px; margin-bottom: 14px; }
+    .rev-author { font-size: 12.5px; color: var(--muted); }
+    .faq-list { max-width: 780px; margin: 0 auto; display: grid; gap: 10px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 12px; padding: 15px 18px; background: var(--surface); }
+    .faq-item summary { font-weight: 700; cursor: pointer; font-size: 15px; }
+    .faq-item p { margin-top: 8px; color: var(--muted); font-size: 14px; }
+
+    footer { background: var(--band-bg); color: var(--band-ink); padding: 44px 0 36px; font-size: 14px; }
+    .foot-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+    .foot-inner a { color: inherit; opacity: 0.9; text-decoration: none; }
+
+    /* Dismissible Emoiva Preview Pill & Mobile Sticky Bar */
+    .emoiva-pill {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 70;
+      background: rgba(11, 17, 32, 0.94);
+      backdrop-filter: blur(10px);
+      color: #f1f5f9;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: 999px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      box-shadow: 0 14px 34px rgba(0,0,0,0.35);
+      max-width: calc(100vw - 24px);
+    }
+    .emoiva-pill a { color: #34d399; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .emoiva-pill-short { display: none; }
+    .emoiva-pill-cta { background: #10b981; color: #052e16 !important; padding: 5px 11px; border-radius: 999px; font-weight: 800; }
+    .emoiva-close { background: transparent; border: none; color: #94a3b8; cursor: pointer; font-size: 16px; line-height: 1; padding: 2px 4px; }
+
+    .mob-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 65;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 12px;
+      gap: 8px;
+    }
+    .mob-bar a { flex: 1; text-align: center; padding: 10px 8px; border-radius: 10px; font-size: 13px; font-weight: 700; text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .nav-links, .nav-actions { display: none; }
+      .mob-toggle { display: inline-flex; }
+      .brand { flex: 1; min-width: 0; max-width: none; font-size: clamp(16px, 4.5vw, 20px); }
+      .hero-grid, .split-grid { grid-template-columns: 1fr; }
+      .emoiva-pill {
+        left: 8px;
+        right: 8px;
+        bottom: 62px;
+        transform: none;
+        max-width: none;
+        width: auto;
+        border-radius: 12px;
+        padding: 7px 10px;
+        gap: 8px;
+        font-size: 11.5px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+      }
+      .emoiva-pill-label { display: none; }
+      .emoiva-pill-short { display: inline; font-weight: 700; color: #cbd5e1; white-space: nowrap; }
+      .emoiva-pill-cta { padding: 4px 9px; font-size: 11.5px; }
+      .mob-bar { display: flex; }
+      body { padding-bottom: 124px; }
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .hero { padding: 28px 0 38px; }
+      section.block { padding: 46px 0; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .booking-card { padding: 20px; }
+      .hero-ctas .btn { flex: 1 1 140px; }
+      .float-card { left: 10px; right: 10px; bottom: 10px; padding: 10px 12px; gap: 8px; }
+      .float-card small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:+919076219551" class="btn btn-outline">+91 90762 19551</a>
+        <a href="#quote-form" class="btn btn-primary">Book Consultation</a>
+      </div>
+      <button type="button" class="mob-toggle" id="mob-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    </div>
+    <div class="mob-drawer" id="mob-drawer">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Choose Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#quote-form" class="btn btn-primary">Book Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot-live"></span> Medical Clinic &bull; Mumbai India</span>
+          <h1>Trusted Clinic Care &amp; Service in Mumbai India</h1>
+          <p class="lead">SEERONA HEALTH CARE AND WELLNESS PVT. LTD. delivers fast response times, transparent pricing, and attentive local care — reserve your preferred slot online in 30 seconds.</p>
+          <div class="hero-ctas">
+            <a href="#quote-form" class="btn btn-primary">Book Consultation &rarr;</a>
+            <a href="tel:+919076219551" class="btn btn-outline">Call +91 90762 19551</a>
+          </div>
+          <div class="trust-micro">
+            <span>&#10003; Mon–Sun · 8:30 AM – 8:30 PM</span>
+            <span>&#10003; Transparent Upfront Quotes</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85" alt="SEERONA HEALTH CARE AND WELLNESS PVT. LTD. in Mumbai India" loading="eager" />
+          <div class="float-card">
+            <div>
+              <strong>SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</strong>
+              <small>Attentive specialist consultations with minimal wait time and digital reports</small>
+            </div>
+            <span class="float-pill">4.9&#9733; Focus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>4.9★</strong>
+          <span>Local Client Rating</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>Same-Day</strong>
+          <span>Fast Slot Availability</span>
+        </div>
+        
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Upfront Estimates</span>
+        </div>
+        </div>
+    </section>
+
+    <section class="block" id="services">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Tailored Local Services</span>
+          <h2>Services Designed Around Mumbai India Clients</h2>
+          <p>Tap any service below to pre-select it and reserve your preferred time slot in under 30 seconds.</p>
+        </div>
+        <div class="svc-grid">
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">Walk-Ins Welcome</span>
+            <span class="svc-dur">20 min</span>
+          </div>
+          <h3>Same-Day Physician Visits</h3>
+          <p>Thorough primary care for acute symptoms, fevers, and checkups.</p>
+          <button type="button" class="svc-select-btn" data-service="Same-Day Physician Visits">Select &amp; Book &rarr;</button>
+        </article>
+        
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">Same-Day Reports</span>
+            <span class="svc-dur">30 min</span>
+          </div>
+          <h3>Preventive Health Panels</h3>
+          <p>Curated blood profiles, cardiac screening, and wellness reviews.</p>
+          <button type="button" class="svc-select-btn" data-service="Preventive Health Panels">Select &amp; Book &rarr;</button>
+        </article>
+        
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">MD Dermatologist</span>
+            <span class="svc-dur">30 min</span>
+          </div>
+          <h3>Skin, Hair &amp; Aesthetic Care</h3>
+          <p>Evidence-based dermatology and personalized treatment protocols.</p>
+          <button type="button" class="svc-select-btn" data-service="Skin, Hair &amp; Aesthetic Care">Select &amp; Book &rarr;</button>
+        </article>
+        
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">Care Plan</span>
+            <span class="svc-dur">30 min</span>
+          </div>
+          <h3>Diabetes &amp; Thyroid Care</h3>
+          <p>Structured ongoing monitoring, diet guidance, and titration plans.</p>
+          <button type="button" class="svc-select-btn" data-service="Diabetes &amp; Thyroid Care">Select &amp; Book &rarr;</button>
+        </article>
+        
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">Family Care</span>
+            <span class="svc-dur">25 min</span>
+          </div>
+          <h3>Pediatric &amp; Family Care</h3>
+          <p>Warm, unhurried care for children, adults, and senior family members.</p>
+          <button type="button" class="svc-select-btn" data-service="Pediatric &amp; Family Care">Select &amp; Book &rarr;</button>
+        </article>
+        
+        <article class="svc-card reveal">
+          <div class="svc-top">
+            <span class="svc-tag">Online Slot</span>
+            <span class="svc-dur">15 min</span>
+          </div>
+          <h3>Video Follow-Up Visits</h3>
+          <p>Quick prescription reviews and lab report walkthroughs from home.</p>
+          <button type="button" class="svc-select-btn" data-service="Video Follow-Up Visits">Select &amp; Book &rarr;</button>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="why-us">
+      <div class="container split-grid">
+        <div>
+          <div class="accent-photo">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Medical Clinic studio" loading="lazy" />
+          </div>
+          <span class="sec-kicker">Why Locals Choose SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</span>
+          <h2 style="font-family:var(--display);font-size:30px;line-height:1.15;margin-bottom:10px;">Modern Care Backed by Real Transparency</h2>
+          <p style="color:var(--muted);font-size:15px;">Serving Mumbai India with pride, SEERONA HEALTH CARE AND WELLNESS PVT. LTD. blends experienced local specialists with modern, stress-free scheduling and honest communication from first click to final follow-up.</p>
+          <ul class="why-list"><li><svg class="chk-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42l2.793 2.794 6.793-6.794a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span>Dedicated local specialists proudly serving Mumbai India and surrounding neighborhoods</span></li><li><svg class="chk-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42l2.793 2.794 6.793-6.794a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span>Clear, honest options and pricing before any service begins — zero surprise add-ons</span></li><li><svg class="chk-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 5.29a1 1 0 010 1.42l-7.5 7.5a1 1 0 01-1.414 0l-3.5-3.5a1 1 0 011.414-1.42l2.793 2.794 6.793-6.794a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span>Instant phone, WhatsApp, and online booking confirmation so you never wait on hold</span></li></ul>
+          <div class="map-bar" style="margin-top:16px;">
+            <div>
+              <strong>Visit Us in Mumbai India</strong>
+              <small>Shop No. 20, X- Point Bldg, Prem Bhavana Society, next to BDBA Shatabadi Hospital, Kandivali West, Mumbai, Maharashtra 400067, India</small>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=SEERONA%20HEALTH%20CARE%20AND%20WELLNESS%20PVT.%20LTD.%20Shop%20No.%2020%2C%20X-%20Point%20Bldg%2C%20Prem%20Bhavana%20Society%2C%20next%20to%20BDBA%20Shatabadi%20Hospital%2C%20Kandivali%20West%2C%20Mumbai%2C%20Maharashtra%20400067%2C%20India" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 13px;font-size:12.5px;">Open in Maps &rarr;</a>
+          </div>
+        </div>
+
+        <div class="booking-card" id="quote-form">
+          <h2>Reserve Your Slot</h2>
+          <p class="sub">Mon–Sun · 8:30 AM – 8:30 PM &mdash; instant confirmation from SEERONA HEALTH CARE AND WELLNESS PVT. LTD..</p>
+          <form id="demo-book-form">
+            <div class="field">
+              <label for="booking-service">Selected Service</label>
+              <select id="booking-service" name="service"><option value="Same-Day Physician Visits">Same-Day Physician Visits</option><option value="Preventive Health Panels">Preventive Health Panels</option><option value="Skin, Hair &amp; Aesthetic Care">Skin, Hair &amp; Aesthetic Care</option><option value="Diabetes &amp; Thyroid Care">Diabetes &amp; Thyroid Care</option><option value="Pediatric &amp; Family Care">Pediatric &amp; Family Care</option><option value="Video Follow-Up Visits">Video Follow-Up Visits</option></select>
+            </div>
+            <div class="field">
+              <label>Preferred Time Window</label>
+              <div class="slot-row" id="slot-row">
+                <button type="button" class="slot-chip active" data-slot="Morning (10 AM - 1 PM)">Morning</button>
+                <button type="button" class="slot-chip" data-slot="Afternoon (1 PM - 5 PM)">Afternoon</button>
+                <button type="button" class="slot-chip" data-slot="Evening (5 PM - 8 PM)">Evening</button>
+              </div>
+              <input type="hidden" id="booking-slot" value="Morning (10 AM - 1 PM)" />
+            </div>
+            <div class="field">
+              <label for="cust-name">Your Full Name</label>
+              <input id="cust-name" type="text" placeholder="e.g. Ananya Sharma" required />
+            </div>
+            <div class="field">
+              <label for="cust-phone">Phone / WhatsApp Number</label>
+              <input id="cust-phone" type="tel" placeholder="+91 98..." required />
+            </div>
+            <div class="field">
+              <label for="cust-notes">Notes (optional)</label>
+              <textarea id="cust-notes" rows="2" placeholder="Any questions or preferred date?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;padding:13px;">Book Consultation</button>
+          </form>
+          <div id="demo-ok" class="form-ok">
+            <strong>Request ready!</strong> <span id="demo-ok-text"></span>
+            <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+              <a id="wa-confirm-link" href="https://wa.me/919076219551?text=Hi%20SEERONA%20HEALTH%20CARE%20AND%20WELLNESS%20PVT.%20LTD.%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn-primary" style="padding:8px 13px;font-size:12.5px;">Send on WhatsApp &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="reviews">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Social Proof Showcase</span>
+          <h2>Why Clients Recommend SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</h2>
+          <p>Preview layout &mdash; your verified Google reviews and ratings sync automatically upon launch.</p>
+        </div>
+        <div class="rev-grid">
+        <article class="rev-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="rev-quote">&ldquo;Super easy to book and the team at SEERONA HEALTH CARE AND WELLNESS PVT. LTD. was punctual and clear with pricing from start to finish.&rdquo;</p>
+          <div class="rev-author"><strong>Rohan M.</strong> &middot; <span>Mumbai India Resident</span></div>
+        </article>
+        
+        <article class="rev-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="rev-quote">&ldquo;Best local experience I have had in years. Warm staff, spotless setup, and smooth follow-up.&rdquo;</p>
+          <div class="rev-author"><strong>Ananya S.</strong> &middot; <span>Returning Client</span></div>
+        </article>
+        
+        <article class="rev-card reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="rev-quote">&ldquo;Clean work, fair pricing, and zero hassle. Already recommended them to neighbors.&rdquo;</p>
+          <div class="rev-author"><strong>Vikram K.</strong> &middot; <span>Mumbai India Resident</span></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+        <details class="faq-item">
+          <summary>How quickly can SEERONA HEALTH CARE AND WELLNESS PVT. LTD. schedule my visit in Mumbai India?</summary>
+          <p>Choose a service and preferred time slot on this page or tap Call Now — our desk confirms same-day or next-day availability promptly.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>Do you share clear pricing before starting?</summary>
+          <p>Yes. You always receive transparent options and upfront pricing before we begin.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>Which areas around Mumbai India do you serve?</summary>
+          <p>We serve Mumbai India and nearby neighborhoods with easy access and convenient hours.</p>
+        </details>
+        
+        <details class="faq-item">
+          <summary>How do I book or ask a question after hours?</summary>
+          <p>Submit the quick booking form below or message us on WhatsApp and our team will confirm first thing in the morning.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <div>
+        <strong style="font-size:17px;">SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</strong><br />
+        <span style="opacity:0.8;">Shop No. 20, X- Point Bldg, Prem Bhavana Society, next to BDBA Shatabadi Hospital, Kandivali West, Mumbai, Maharashtra 400067, India &bull; Mon–Sun · 8:30 AM – 8:30 PM</span>
+      </div>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
+        <a href="tel:+919076219551">+91 90762 19551</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=SEERONA%20HEALTH%20CARE%20AND%20WELLNESS%20PVT.%20LTD.%20Shop%20No.%2020%2C%20X-%20Point%20Bldg%2C%20Prem%20Bhavana%20Society%2C%20next%20to%20BDBA%20Shatabadi%20Hospital%2C%20Kandivali%20West%2C%20Mumbai%2C%20Maharashtra%20400067%2C%20India" target="_blank" rel="noopener">Directions</a>
+        <a href="./audit.html">Site Audit</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mob-bar">
+    <a href="tel:+919076219551" style="background:var(--surface-alt);color:var(--ink);border:1px solid var(--border);">Call Now</a>
+    <a href="https://wa.me/919076219551?text=Hi%20SEERONA%20HEALTH%20CARE%20AND%20WELLNESS%20PVT.%20LTD.%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" style="background:#059669;color:#fff;">WhatsApp</a>
+    <a href="#quote-form" style="background:var(--accent);color:#fff;">Book Slot</a>
+  </div>
+
+  <div class="emoiva-pill" id="emoiva-pill">
+    <span class="emoiva-pill-label">Preview crafted for <strong>SEERONA HEALTH CARE AND WELLNESS PVT. LTD.</strong></span>
+    <span class="emoiva-pill-short">Demo</span>
+    <a href="./audit.html">Audit Report</a>
+    <a class="emoiva-pill-cta" href="https://u.payu.in/PAYUMN/SIJbpZW7JZk1" target="_blank" rel="noopener">Launch Live (₹9,999)</a>
+    <button type="button" class="emoiva-close" id="emoiva-close" aria-label="Dismiss preview banner">&times;</button>
+  </div>
+
+  <script>
+    (function () {
+      const mobBtn = document.getElementById("mob-toggle");
+      const mobDrawer = document.getElementById("mob-drawer");
+      mobBtn.addEventListener("click", () => {
+        const open = mobDrawer.classList.toggle("open");
+        mobBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      mobDrawer.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          mobDrawer.classList.remove("open");
+          mobBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      const svcSelect = document.getElementById("booking-service");
+      const bookCard = document.getElementById("quote-form");
+      document.querySelectorAll(".svc-select-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const svc = btn.getAttribute("data-service");
+          if (svc && svcSelect) svcSelect.value = svc;
+          bookCard.scrollIntoView({ behavior: "smooth", block: "center" });
+          bookCard.classList.add("flash");
+          setTimeout(() => bookCard.classList.remove("flash"), 1100);
+        });
+      });
+
+      const slotInput = document.getElementById("booking-slot");
+      document.querySelectorAll(".slot-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".slot-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          slotInput.value = chip.getAttribute("data-slot") || chip.textContent;
+        });
+      });
+
+      const waDigits = "919076219551";
+      const bizName = "SEERONA HEALTH CARE AND WELLNESS PVT. LTD.";
+      document.getElementById("demo-book-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const custName = document.getElementById("cust-name").value.trim();
+        const custPhone = document.getElementById("cust-phone").value.trim();
+        const svc = svcSelect ? svcSelect.value : "Consultation";
+        const slot = slotInput.value || "Preferred Slot";
+        const okBox = document.getElementById("demo-ok");
+        document.getElementById("demo-ok-text").textContent =
+          custName + " (" + custPhone + ") — " + svc + " • " + slot + ".";
+        if (waDigits) {
+          const msg = "Hi " + bizName + ", I'd like to book " + svc + " (" + slot + "). Name: " + custName + ", Phone: " + custPhone;
+          document.getElementById("wa-confirm-link").href = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(msg);
+        }
+        okBox.style.display = "block";
+      });
+
+      const closeBtn = document.getElementById("emoiva-close");
+      if (closeBtn) {
+        closeBtn.addEventListener("click", () => {
+          document.getElementById("emoiva-pill").style.display = "none";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
