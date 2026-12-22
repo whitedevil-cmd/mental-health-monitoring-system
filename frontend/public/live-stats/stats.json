@@ -3,8 +3,8 @@
     "total_leads": 301,
     "new": 0,
     "audited": 150,
-    "demo_ready": 107,
-    "contacted": 44,
+    "demo_ready": 106,
+    "contacted": 45,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 151,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 4,
+    "emails_sent_today": 5,
     "with_email": 144,
     "with_live_demo": 151,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 44,
-      "pct": 14.6
+      "count": 45,
+      "pct": 15.0
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "auto_repair",
       "total": 67,
       "demos_built": 35,
-      "contacted": 8,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
@@ -113,7 +113,7 @@
     {
       "city": "Mumbai India",
       "total": 72,
-      "contacted": 8,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-22",
       "label": "12-22",
-      "sent": 4,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Rehan Auto Repair Services Machanic",
+      "to_email": "a***@gmail.com",
+      "subject": "Quick idea for Rehan Auto Repair Services Machanic",
+      "status": "sent",
+      "sent_at": "2026-12-22T13:39:46.701736+00:00"
+    },
     {
       "lead_name": "New Light Beauty saloon",
       "to_email": "s***@yesmadam.com",
@@ -266,13 +273,6 @@
       "subject": "Quick website demo for Pro Ultimate Gyms Sec. 48",
       "status": "sent",
       "sent_at": "2026-12-20T00:35:38.436884+00:00"
-    },
-    {
-      "lead_name": "Gym 52 By The Workout Factory",
-      "to_email": "c***@magicpin.in",
-      "subject": "Quick preview site for Gym 52, Sector 52",
-      "status": "sent",
-      "sent_at": "2026-12-20T00:35:38.325572+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target auto_repair in Gurugram India: +10 leads, 8 demos built (2 skipped: no email), 120 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-22T13:39:44.910618+00:00",
+  "server_time": "2026-12-22T13:39:46.975469+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
