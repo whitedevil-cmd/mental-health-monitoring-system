@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 297,
+    "total_leads": 301,
     "new": 0,
     "audited": 150,
-    "demo_ready": 103,
+    "demo_ready": 107,
     "contacted": 44,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 147,
+    "demos_built": 151,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 4,
-    "with_email": 140,
-    "with_live_demo": 147,
+    "with_email": 144,
+    "with_live_demo": 151,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 297,
+      "count": 301,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 147,
-      "pct": 49.5
+      "count": 151,
+      "pct": 50.2
     },
     {
       "stage": "Hosted Live",
-      "count": 147,
-      "pct": 49.5
+      "count": 151,
+      "pct": 50.2
     },
     {
       "stage": "Contacted",
       "count": 44,
-      "pct": 14.8
+      "pct": 14.6
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 67,
+      "demos_built": 35,
+      "contacted": 8,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 48
+    },
+    {
       "niche": "dentist",
       "total": 65,
       "demos_built": 44,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 77
-    },
-    {
-      "niche": "auto_repair",
-      "total": 63,
-      "demos_built": 31,
-      "contacted": 8,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 47
     },
     {
       "niche": "gym",
@@ -112,7 +112,7 @@
     },
     {
       "city": "Mumbai India",
-      "total": 68,
+      "total": 72,
       "contacted": 8,
       "won": 0,
       "revenue": 0.0
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 58,
-    "weak": 88,
-    "strong": 151,
+    "critical": 59,
+    "weak": 89,
+    "strong": 153,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 36,
-      "started_at": "2026-12-22T05:50:43.372544+00:00",
+      "id": 37,
+      "started_at": "2026-12-22T13:38:40.390727+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Mumbai India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 36,
+      "started_at": "2026-12-22T05:50:43.372544+00:00",
+      "finished_at": "2026-12-22T05:50:50.867247+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "gym",
+      "discovered": 2,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 4,
+      "followups": 0,
+      "summary": "Target gym in Mumbai India: +2 leads, 0 demos built (2 skipped: no email), 0 hosted, 4 emailed, 0 follow-ups."
     },
     {
       "id": 35,
@@ -401,23 +415,9 @@
       "emailed": 5,
       "followups": 0,
       "summary": "Target auto_repair in Gurugram India: +10 leads, 8 demos built (2 skipped: no email), 120 hosted, 5 emailed, 0 follow-ups."
-    },
-    {
-      "id": 27,
-      "started_at": "2026-12-19T20:57:24.219472+00:00",
-      "finished_at": "2026-12-19T21:00:17.394673+00:00",
-      "status": "completed",
-      "city": "Gurugram India",
-      "niche": "gym",
-      "discovered": 10,
-      "processed": 9,
-      "deployed": 112,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Gurugram India: +10 leads, 9 demos built (1 skipped: no email), 112 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-22T05:50:49.326796+00:00",
+  "server_time": "2026-12-22T13:39:44.910618+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
