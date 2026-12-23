@@ -3,8 +3,8 @@
     "total_leads": 318,
     "new": 0,
     "audited": 158,
-    "demo_ready": 112,
-    "contacted": 48,
+    "demo_ready": 111,
+    "contacted": 49,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 160,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 3,
+    "emails_sent_today": 4,
     "with_email": 153,
     "with_live_demo": 160,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 48,
-      "pct": 15.1
+      "count": 49,
+      "pct": 15.4
     },
     {
       "stage": "Replied",
@@ -87,7 +87,7 @@
       "niche": "salon",
       "total": 60,
       "demos_built": 29,
-      "contacted": 13,
+      "contacted": 14,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 63
@@ -120,7 +120,7 @@
     {
       "city": "Pune India",
       "total": 67,
-      "contacted": 11,
+      "contacted": 12,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-23",
       "label": "12-23",
-      "sent": 3,
+      "sent": 4,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "K SALONS PROFESSIONALS",
+      "to_email": "k***@gmail.com",
+      "subject": "Quick idea for K SALONS PROFESSIONALS",
+      "status": "sent",
+      "sent_at": "2026-12-23T08:41:05.192018+00:00"
+    },
     {
       "lead_name": "House Of Dentistry™️- Sadashivanagar | Invisalign Bangalore",
       "to_email": "i***@houseofdentistry.in",
@@ -266,13 +273,6 @@
       "subject": "Quick idea for All Time Fitness in Sector 57",
       "status": "sent",
       "sent_at": "2026-12-21T04:29:01.344806+00:00"
-    },
-    {
-      "lead_name": "Good Style Unisex Salon",
-      "to_email": "n***@gmail.com",
-      "subject": "Quick thought on Good Style Salon's mobile site",
-      "status": "sent",
-      "sent_at": "2026-12-21T04:29:01.241859+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target gym in Bengaluru India: +9 leads, 1 demos built (8 skipped: no email), 129 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-23T08:41:03.293663+00:00",
+  "server_time": "2026-12-23T08:41:05.497495+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
