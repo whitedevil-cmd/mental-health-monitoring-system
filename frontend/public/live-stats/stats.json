@@ -3,8 +3,8 @@
     "total_leads": 312,
     "new": 0,
     "audited": 154,
-    "demo_ready": 113,
-    "contacted": 45,
+    "demo_ready": 110,
+    "contacted": 48,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 158,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 3,
     "with_email": 151,
     "with_live_demo": 158,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 45,
-      "pct": 14.4
+      "count": 48,
+      "pct": 15.4
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "dentist",
       "total": 68,
       "demos_built": 45,
-      "contacted": 7,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 76
@@ -69,7 +69,7 @@
       "niche": "auto_repair",
       "total": 67,
       "demos_built": 35,
-      "contacted": 9,
+      "contacted": 10,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
@@ -106,21 +106,21 @@
     {
       "city": "Bengaluru India",
       "total": 79,
-      "contacted": 14,
+      "contacted": 15,
       "won": 0,
       "revenue": 0.0
     },
     {
       "city": "Mumbai India",
       "total": 72,
-      "contacted": 9,
+      "contacted": 10,
       "won": 0,
       "revenue": 0.0
     },
     {
       "city": "Pune India",
       "total": 61,
-      "contacted": 10,
+      "contacted": 11,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-23",
       "label": "12-23",
-      "sent": 0,
+      "sent": 3,
       "failed": 0
     }
   ],
@@ -190,6 +190,27 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "House Of Dentistry™️- Sadashivanagar | Invisalign Bangalore",
+      "to_email": "i***@houseofdentistry.in",
+      "subject": "Quick note on House of Dentistry's website",
+      "status": "sent",
+      "sent_at": "2026-12-23T02:01:31.314216+00:00"
+    },
+    {
+      "lead_name": "Go-Best Dentist | Dr Mokashi Dental clinic | Baner",
+      "to_email": "d***@gmail.com",
+      "subject": "Quick thought on Go-Best Dentist website",
+      "status": "sent",
+      "sent_at": "2026-12-23T02:01:31.214564+00:00"
+    },
+    {
+      "lead_name": "GoMechanic - Garage on Wheelx",
+      "to_email": "f***@gomechanic.in",
+      "subject": "Quick mobile preview for GoMechanic - Garage on Wheelx",
+      "status": "sent",
+      "sent_at": "2026-12-23T02:01:31.119661+00:00"
+    },
     {
       "lead_name": "Rehan Auto Repair Services Machanic",
       "to_email": "a***@gmail.com",
@@ -252,27 +273,6 @@
       "subject": "Quick thought on Good Style Salon's mobile site",
       "status": "sent",
       "sent_at": "2026-12-21T04:29:01.241859+00:00"
-    },
-    {
-      "lead_name": "India auto service Ch",
-      "to_email": "s***@ymail.com",
-      "subject": "Quick idea for India auto service Ch",
-      "status": "sent",
-      "sent_at": "2026-12-21T04:29:01.121760+00:00"
-    },
-    {
-      "lead_name": "National Automobile l Car Work Shop Gurgaon",
-      "to_email": "g***@aryamotors.in",
-      "subject": "Quick website concept for National Automobile",
-      "status": "sent",
-      "sent_at": "2026-12-20T00:35:38.545016+00:00"
-    },
-    {
-      "lead_name": "Pro Ultimate Gyms - Sec. 48 Gurgaon",
-      "to_email": "e***@proultimate.com",
-      "subject": "Quick website demo for Pro Ultimate Gyms Sec. 48",
-      "status": "sent",
-      "sent_at": "2026-12-20T00:35:38.436884+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target salon in Bengaluru India: +2 leads, 1 demos built (1 skipped: no email), 128 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Timeout' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informatio). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-23T02:01:29.260394+00:00",
+  "server_time": "2026-12-23T02:01:31.628455+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
