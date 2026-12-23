@@ -3,8 +3,8 @@
     "total_leads": 323,
     "new": 0,
     "audited": 162,
-    "demo_ready": 112,
-    "contacted": 49,
+    "demo_ready": 111,
+    "contacted": 50,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 161,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 4,
+    "emails_sent_today": 5,
     "with_email": 154,
     "with_live_demo": 161,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 49,
-      "pct": 15.2
+      "count": 50,
+      "pct": 15.5
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "auto_repair",
       "total": 69,
       "demos_built": 36,
-      "contacted": 10,
+      "contacted": 11,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
@@ -120,7 +120,7 @@
     {
       "city": "Pune India",
       "total": 72,
-      "contacted": 12,
+      "contacted": 13,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-23",
       "label": "12-23",
-      "sent": 4,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Autoscan Car Solutions",
+      "to_email": "f***@gmail.com",
+      "subject": "Quick question regarding Autoscan Car Solutions's website",
+      "status": "sent",
+      "sent_at": "2026-12-23T22:40:09.959412+00:00"
+    },
     {
       "lead_name": "K SALONS PROFESSIONALS",
       "to_email": "k***@gmail.com",
@@ -266,13 +273,6 @@
       "subject": "Quick mobile preview for BBlunt Koramangala",
       "status": "sent",
       "sent_at": "2026-12-21T04:29:01.467687+00:00"
-    },
-    {
-      "lead_name": "All Time Fitness",
-      "to_email": "c***@abcfitness.com",
-      "subject": "Quick idea for All Time Fitness in Sector 57",
-      "status": "sent",
-      "sent_at": "2026-12-21T04:29:01.344806+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target dentist in Mumbai India: +9 leads, 7 demos built (2 skipped: no email), 141 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-23T22:40:08.235519+00:00",
+  "server_time": "2026-12-23T22:40:10.256106+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
