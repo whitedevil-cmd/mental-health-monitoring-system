@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 312,
+    "total_leads": 318,
     "new": 0,
-    "audited": 154,
-    "demo_ready": 110,
+    "audited": 158,
+    "demo_ready": 112,
     "contacted": 48,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 158,
+    "demos_built": 160,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 3,
-    "with_email": 151,
-    "with_live_demo": 158,
+    "with_email": 153,
+    "with_live_demo": 160,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 312,
+      "count": 318,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 158,
-      "pct": 50.6
+      "count": 160,
+      "pct": 50.3
     },
     {
       "stage": "Hosted Live",
-      "count": 158,
-      "pct": 50.6
+      "count": 160,
+      "pct": 50.3
     },
     {
       "stage": "Contacted",
       "count": 48,
-      "pct": 15.4
+      "pct": 15.1
     },
     {
       "stage": "Replied",
@@ -84,6 +84,15 @@
       "avg_health": 59
     },
     {
+      "niche": "salon",
+      "total": 60,
+      "demos_built": 29,
+      "contacted": 13,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 63
+    },
+    {
       "niche": "gym",
       "total": 60,
       "demos_built": 27,
@@ -91,15 +100,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 56
-    },
-    {
-      "niche": "salon",
-      "total": 54,
-      "demos_built": 27,
-      "contacted": 13,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 66
     }
   ],
   "by_city": [
@@ -119,7 +119,7 @@
     },
     {
       "city": "Pune India",
-      "total": 61,
+      "total": 67,
       "contacted": 11,
       "won": 0,
       "revenue": 0.0
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 59,
-    "weak": 91,
-    "strong": 162,
+    "critical": 60,
+    "weak": 95,
+    "strong": 163,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 39,
-      "started_at": "2026-12-23T01:58:54.860636+00:00",
+      "id": 40,
+      "started_at": "2026-12-23T08:40:16.028942+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Pune India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 39,
+      "started_at": "2026-12-23T01:58:54.860636+00:00",
+      "finished_at": "2026-12-23T02:01:33.044375+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "clinic",
+      "discovered": 8,
+      "processed": 6,
+      "deployed": 158,
+      "emailed": 3,
+      "followups": 0,
+      "summary": "Target clinic in Pune India: +8 leads, 6 demos built (2 skipped: no email), 158 hosted, 3 emailed, 0 follow-ups."
     },
     {
       "id": 38,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Bengaluru India: +9 leads, 1 demos built (8 skipped: no email), 129 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 30,
-      "started_at": "2026-12-20T14:08:11.883776+00:00",
-      "finished_at": "2026-12-20T14:09:47.667935+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "clinic",
-      "discovered": 2,
-      "processed": 1,
-      "deployed": 128,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target salon in Bengaluru India: +2 leads, 1 demos built (1 skipped: no email), 128 hosted, 0 emailed, 0 follow-ups. Notes: OpenStreetMap Overpass mirrors are busy (Server error '504 Gateway Timeout' for url 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'\nFor more informatio). Try again in 10s, reduce radius, or use Sample Leads."
     }
   ],
-  "server_time": "2026-12-23T02:01:31.628455+00:00",
+  "server_time": "2026-12-23T08:41:03.293663+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
