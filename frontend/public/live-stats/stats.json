@@ -3,8 +3,8 @@
     "total_leads": 336,
     "new": 0,
     "audited": 164,
-    "demo_ready": 118,
-    "contacted": 54,
+    "demo_ready": 117,
+    "contacted": 55,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 172,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 4,
+    "emails_sent_today": 5,
     "with_email": 165,
     "with_live_demo": 172,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 54,
-      "pct": 16.1
+      "count": 55,
+      "pct": 16.4
     },
     {
       "stage": "Replied",
@@ -87,7 +87,7 @@
       "niche": "salon",
       "total": 64,
       "demos_built": 33,
-      "contacted": 14,
+      "contacted": 15,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 64
@@ -127,7 +127,7 @@
     {
       "city": "Hyderabad India",
       "total": 63,
-      "contacted": 5,
+      "contacted": 6,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-24",
       "label": "12-24",
-      "sent": 4,
+      "sent": 5,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Envi Salon & Spa - Next Galleria Mall, Punjagutta",
+      "to_email": "s***@mychitti.net",
+      "subject": "Quick idea for Envi Salon & Spa - Next Galleria Mall, Punjagutta",
+      "status": "sent",
+      "sent_at": "2026-12-24T19:51:28.009975+00:00"
+    },
     {
       "lead_name": "Dr Prahalad Health Care Clinic / sugar clinic",
       "to_email": "s***@healthsonline.com",
@@ -266,13 +273,6 @@
       "subject": "Quick thought on New Light Beauty Saloon's website",
       "status": "sent",
       "sent_at": "2026-12-22T05:50:49.048842+00:00"
-    },
-    {
-      "lead_name": "RESCUE Roadside Assistance",
-      "to_email": "c***@getrescued.in",
-      "subject": "Quick mobile fix for RESCUE Roadside Assistance",
-      "status": "sent",
-      "sent_at": "2026-12-22T05:50:48.968984+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target gym in Mumbai India: +2 leads, 0 demos built (2 skipped: no email), 0 hosted, 4 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-24T19:51:26.040843+00:00",
+  "server_time": "2026-12-24T19:51:28.363890+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
