@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 323,
+    "total_leads": 326,
     "new": 0,
     "audited": 162,
-    "demo_ready": 111,
+    "demo_ready": 114,
     "contacted": 50,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 161,
+    "demos_built": 164,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 154,
-    "with_live_demo": 161,
+    "emails_sent_today": 0,
+    "with_email": 157,
+    "with_live_demo": 164,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 323,
+      "count": 326,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 161,
-      "pct": 49.8
+      "count": 164,
+      "pct": 50.3
     },
     {
       "stage": "Hosted Live",
-      "count": 161,
-      "pct": 49.8
+      "count": 164,
+      "pct": 50.3
     },
     {
       "stage": "Contacted",
       "count": 50,
-      "pct": 15.5
+      "pct": 15.3
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "dentist",
+      "total": 71,
+      "demos_built": 48,
+      "contacted": 9,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 77
+    },
+    {
       "niche": "auto_repair",
       "total": 69,
       "demos_built": 36,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 48
-    },
-    {
-      "niche": "dentist",
-      "total": 68,
-      "demos_built": 45,
-      "contacted": 9,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 76
     },
     {
       "niche": "clinic",
@@ -126,7 +126,7 @@
     },
     {
       "city": "Hyderabad India",
-      "total": 50,
+      "total": 53,
       "contacted": 4,
       "won": 0,
       "revenue": 0.0
@@ -140,12 +140,6 @@
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-17",
-      "label": "12-17",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-18",
       "label": "12-18",
@@ -181,12 +175,18 @@
       "label": "12-23",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-24",
+      "label": "12-24",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
     "critical": 63,
     "weak": 97,
-    "strong": 163,
+    "strong": 166,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 42,
-      "started_at": "2026-12-23T22:39:35.572821+00:00",
+      "id": 43,
+      "started_at": "2026-12-24T05:12:33.880156+00:00",
       "finished_at": "",
       "status": "running",
-      "city": "Pune India",
-      "niche": "auto_repair",
+      "city": "Hyderabad India",
+      "niche": "dentist",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 42,
+      "started_at": "2026-12-23T22:39:35.572821+00:00",
+      "finished_at": "2026-12-23T22:40:11.919787+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "auto_repair",
+      "discovered": 2,
+      "processed": 1,
+      "deployed": 161,
+      "emailed": 1,
+      "followups": 0,
+      "summary": "Target auto_repair in Pune India: +2 leads, 1 demos built (1 skipped: no email), 161 hosted, 1 emailed, 0 follow-ups."
     },
     {
       "id": 41,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target clinic in Mumbai India: +7 leads, 5 demos built (2 skipped: no email), 146 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 33,
-      "started_at": "2026-12-21T04:26:31.343423+00:00",
-      "finished_at": "2026-12-21T04:29:03.176331+00:00",
-      "status": "completed",
-      "city": "Mumbai India",
-      "niche": "dentist",
-      "discovered": 9,
-      "processed": 7,
-      "deployed": 141,
-      "emailed": 5,
-      "followups": 0,
-      "summary": "Target dentist in Mumbai India: +9 leads, 7 demos built (2 skipped: no email), 141 hosted, 5 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-23T22:40:10.256106+00:00",
+  "server_time": "2026-12-24T05:13:15.639520+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
