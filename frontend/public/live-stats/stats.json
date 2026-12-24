@@ -3,8 +3,8 @@
     "total_leads": 332,
     "new": 0,
     "audited": 164,
-    "demo_ready": 115,
-    "contacted": 53,
+    "demo_ready": 114,
+    "contacted": 54,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 168,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 3,
+    "emails_sent_today": 4,
     "with_email": 161,
     "with_live_demo": 168,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 53,
-      "pct": 16.0
+      "count": 54,
+      "pct": 16.3
     },
     {
       "stage": "Replied",
@@ -78,7 +78,7 @@
       "niche": "clinic",
       "total": 69,
       "demos_built": 28,
-      "contacted": 5,
+      "contacted": 6,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 60
@@ -127,7 +127,7 @@
     {
       "city": "Hyderabad India",
       "total": 59,
-      "contacted": 4,
+      "contacted": 5,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-24",
       "label": "12-24",
-      "sent": 3,
+      "sent": 4,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Dr Prahalad Health Care Clinic / sugar clinic",
+      "to_email": "s***@healthsonline.com",
+      "subject": "Quick website concept for your Himayatnagar clinic",
+      "status": "sent",
+      "sent_at": "2026-12-24T13:26:32.541098+00:00"
+    },
     {
       "lead_name": "The Dentist - Electronic City Phase 1",
       "to_email": "p***@thedentistindia.in",
@@ -266,13 +273,6 @@
       "subject": "Quick mobile fix for RESCUE Roadside Assistance",
       "status": "sent",
       "sent_at": "2026-12-22T05:50:48.968984+00:00"
-    },
-    {
-      "lead_name": "SEERONA HEALTH CARE AND WELLNESS PVT. LTD.",
-      "to_email": "s***@gmail.com",
-      "subject": "Quick idea for SEERONA HEALTH CARE AND WELLNESS PVT. LTD.",
-      "status": "sent",
-      "sent_at": "2026-12-22T05:50:48.890697+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target salon in Mumbai India: +3 leads, 1 demos built (2 skipped: no email), 147 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-24T13:26:30.946279+00:00",
+  "server_time": "2026-12-24T13:26:32.694920+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
