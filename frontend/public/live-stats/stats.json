@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 341,
+    "total_leads": 346,
     "new": 0,
-    "audited": 166,
-    "demo_ready": 120,
+    "audited": 169,
+    "demo_ready": 122,
     "contacted": 55,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 175,
+    "demos_built": 177,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 5,
-    "with_email": 168,
-    "with_live_demo": 175,
+    "emails_sent_today": 0,
+    "with_email": 170,
+    "with_live_demo": 177,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 341,
+      "count": 346,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 175,
-      "pct": 51.3
+      "count": 177,
+      "pct": 51.2
     },
     {
       "stage": "Hosted Live",
-      "count": 175,
-      "pct": 51.3
+      "count": 177,
+      "pct": 51.2
     },
     {
       "stage": "Contacted",
       "count": 55,
-      "pct": 16.1
+      "pct": 15.9
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 74,
+      "demos_built": 38,
+      "contacted": 12,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 47
+    },
+    {
       "niche": "dentist",
       "total": 71,
       "demos_built": 48,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 77
-    },
-    {
-      "niche": "auto_repair",
-      "total": 69,
-      "demos_built": 36,
-      "contacted": 12,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 48
     },
     {
       "niche": "clinic",
@@ -111,6 +111,13 @@
       "revenue": 0.0
     },
     {
+      "city": "Hyderabad India",
+      "total": 73,
+      "contacted": 6,
+      "won": 0,
+      "revenue": 0.0
+    },
+    {
       "city": "Mumbai India",
       "total": 72,
       "contacted": 11,
@@ -125,13 +132,6 @@
       "revenue": 0.0
     },
     {
-      "city": "Hyderabad India",
-      "total": 68,
-      "contacted": 6,
-      "won": 0,
-      "revenue": 0.0
-    },
-    {
       "city": "Gurugram India",
       "total": 50,
       "contacted": 9,
@@ -140,12 +140,6 @@
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-18",
-      "label": "12-18",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-19",
       "label": "12-19",
@@ -181,11 +175,17 @@
       "label": "12-24",
       "sent": 5,
       "failed": 0
+    },
+    {
+      "date": "2026-12-25",
+      "label": "12-25",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 67,
-    "weak": 102,
+    "critical": 69,
+    "weak": 105,
     "strong": 172,
     "unaudited": 0
   },
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 46,
-      "started_at": "2026-12-24T23:57:12.509449+00:00",
+      "id": 47,
+      "started_at": "2026-12-25T05:28:07.272925+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Hyderabad India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 46,
+      "started_at": "2026-12-24T23:57:12.509449+00:00",
+      "finished_at": "2026-12-24T23:58:41.399991+00:00",
+      "status": "completed",
+      "city": "Hyderabad India",
+      "niche": "gym",
+      "discovered": 5,
+      "processed": 3,
+      "deployed": 175,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Hyderabad India: +5 leads, 3 demos built (2 skipped: no email), 175 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 45,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target dentist in Pune India: +3 leads, 1 demos built (2 skipped: no email), 152 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 37,
-      "started_at": "2026-12-22T13:38:40.390727+00:00",
-      "finished_at": "2026-12-22T13:39:48.353445+00:00",
-      "status": "completed",
-      "city": "Mumbai India",
-      "niche": "auto_repair",
-      "discovered": 4,
-      "processed": 4,
-      "deployed": 151,
-      "emailed": 1,
-      "followups": 0,
-      "summary": "Target auto_repair in Mumbai India: +4 leads, 4 demos built (0 skipped: no email), 151 hosted, 1 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-24T23:58:40.044302+00:00",
+  "server_time": "2026-12-25T05:29:09.774467+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
