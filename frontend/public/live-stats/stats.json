@@ -3,8 +3,8 @@
     "total_leads": 346,
     "new": 0,
     "audited": 169,
-    "demo_ready": 122,
-    "contacted": 55,
+    "demo_ready": 119,
+    "contacted": 58,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 177,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 3,
     "with_email": 170,
     "with_live_demo": 177,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 55,
-      "pct": 15.9
+      "count": 58,
+      "pct": 16.8
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "auto_repair",
       "total": 74,
       "demos_built": 38,
-      "contacted": 12,
+      "contacted": 14,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 47
@@ -87,7 +87,7 @@
       "niche": "gym",
       "total": 68,
       "demos_built": 30,
-      "contacted": 12,
+      "contacted": 13,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 53
@@ -113,7 +113,7 @@
     {
       "city": "Hyderabad India",
       "total": 73,
-      "contacted": 6,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-25",
       "label": "12-25",
-      "sent": 0,
+      "sent": 3,
       "failed": 0
     }
   ],
@@ -190,6 +190,27 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "I Car Service – Luxury Car Specialists Hyderabad",
+      "to_email": "i***@gmail.com",
+      "subject": "Quick idea for I Car Service – Luxury Car Specialists Hyderabad",
+      "status": "sent",
+      "sent_at": "2026-12-25T05:29:11.729339+00:00"
+    },
+    {
+      "lead_name": "V -AUTO CARE 🚘 MULTI BRAND WORKSHOP",
+      "to_email": "e***@vcaregroup.in",
+      "subject": "Quick note regarding V -AUTO CARE's website",
+      "status": "sent",
+      "sent_at": "2026-12-25T05:29:11.637119+00:00"
+    },
+    {
+      "lead_name": "K FITNESS CLUB",
+      "to_email": "N***@gmail.com",
+      "subject": "Quick question about K Fitness Club's website",
+      "status": "sent",
+      "sent_at": "2026-12-25T05:29:11.546855+00:00"
+    },
     {
       "lead_name": "Envi Salon & Spa - Next Galleria Mall, Punjagutta",
       "to_email": "s***@mychitti.net",
@@ -252,27 +273,6 @@
       "subject": "Quick thought on Go-Best Dentist website",
       "status": "sent",
       "sent_at": "2026-12-23T02:01:31.214564+00:00"
-    },
-    {
-      "lead_name": "GoMechanic - Garage on Wheelx",
-      "to_email": "f***@gomechanic.in",
-      "subject": "Quick mobile preview for GoMechanic - Garage on Wheelx",
-      "status": "sent",
-      "sent_at": "2026-12-23T02:01:31.119661+00:00"
-    },
-    {
-      "lead_name": "Rehan Auto Repair Services Machanic",
-      "to_email": "a***@gmail.com",
-      "subject": "Quick idea for Rehan Auto Repair Services Machanic",
-      "status": "sent",
-      "sent_at": "2026-12-22T13:39:46.701736+00:00"
-    },
-    {
-      "lead_name": "New Light Beauty saloon",
-      "to_email": "s***@yesmadam.com",
-      "subject": "Quick thought on New Light Beauty Saloon's website",
-      "status": "sent",
-      "sent_at": "2026-12-22T05:50:49.048842+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target dentist in Pune India: +3 leads, 1 demos built (2 skipped: no email), 152 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-25T05:29:09.774467+00:00",
+  "server_time": "2026-12-25T05:29:12.018137+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
