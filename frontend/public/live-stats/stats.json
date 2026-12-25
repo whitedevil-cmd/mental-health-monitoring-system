@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 356,
+    "total_leads": 359,
     "new": 0,
     "audited": 172,
-    "demo_ready": 126,
+    "demo_ready": 129,
     "contacted": 58,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 184,
+    "demos_built": 187,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 3,
-    "with_email": 178,
-    "with_live_demo": 184,
+    "with_email": 181,
+    "with_live_demo": 187,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 356,
+      "count": 359,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 184,
-      "pct": 51.7
+      "count": 187,
+      "pct": 52.1
     },
     {
       "stage": "Hosted Live",
-      "count": 184,
-      "pct": 51.7
+      "count": 187,
+      "pct": 52.1
     },
     {
       "stage": "Contacted",
       "count": 58,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "stage": "Replied",
@@ -94,8 +94,8 @@
     },
     {
       "niche": "salon",
-      "total": 64,
-      "demos_built": 33,
+      "total": 67,
+      "demos_built": 36,
       "contacted": 15,
       "won": 0,
       "revenue": 0.0,
@@ -133,7 +133,7 @@
     },
     {
       "city": "Gurugram India",
-      "total": 60,
+      "total": 63,
       "contacted": 9,
       "won": 0,
       "revenue": 0.0
@@ -185,8 +185,8 @@
   ],
   "score_buckets": {
     "critical": 70,
-    "weak": 106,
-    "strong": 180,
+    "weak": 107,
+    "strong": 182,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 49,
-      "started_at": "2026-12-25T19:36:35.255496+00:00",
+      "id": 50,
+      "started_at": "2026-12-25T23:44:27.212299+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Gurugram India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 49,
+      "started_at": "2026-12-25T19:36:35.255496+00:00",
+      "finished_at": "2026-12-25T19:37:16.670334+00:00",
+      "status": "completed",
+      "city": "Gurugram India",
+      "niche": "clinic",
+      "discovered": 4,
+      "processed": 1,
+      "deployed": 184,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Gurugram India: +4 leads, 1 demos built (3 skipped: no email), 184 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 48,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Pune India: +3 leads, 0 demos built (3 skipped: no email), 0 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 40,
-      "started_at": "2026-12-23T08:40:16.028942+00:00",
-      "finished_at": "2026-12-23T08:41:06.795979+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "salon",
-      "discovered": 6,
-      "processed": 2,
-      "deployed": 160,
-      "emailed": 1,
-      "followups": 0,
-      "summary": "Target salon in Pune India: +6 leads, 2 demos built (4 skipped: no email), 160 hosted, 1 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-25T19:37:15.232799+00:00",
+  "server_time": "2026-12-25T23:45:50.580322+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
