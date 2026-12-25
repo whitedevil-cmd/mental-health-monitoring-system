@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 346,
+    "total_leads": 352,
     "new": 0,
     "audited": 169,
-    "demo_ready": 119,
+    "demo_ready": 125,
     "contacted": 58,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 177,
+    "demos_built": 183,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 3,
-    "with_email": 170,
-    "with_live_demo": 177,
+    "with_email": 176,
+    "with_live_demo": 183,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 346,
+      "count": 352,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 177,
-      "pct": 51.2
+      "count": 183,
+      "pct": 52.0
     },
     {
       "stage": "Hosted Live",
-      "count": 177,
-      "pct": 51.2
+      "count": 183,
+      "pct": 52.0
     },
     {
       "stage": "Contacted",
       "count": 58,
-      "pct": 16.8
+      "pct": 16.5
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "dentist",
+      "total": 77,
+      "demos_built": 54,
+      "contacted": 10,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 77
+    },
+    {
       "niche": "auto_repair",
       "total": 74,
       "demos_built": 38,
@@ -64,15 +73,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 47
-    },
-    {
-      "niche": "dentist",
-      "total": 71,
-      "demos_built": 48,
-      "contacted": 10,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 77
     },
     {
       "niche": "clinic",
@@ -133,7 +133,7 @@
     },
     {
       "city": "Gurugram India",
-      "total": 50,
+      "total": 56,
       "contacted": 9,
       "won": 0,
       "revenue": 0.0
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 69,
+    "critical": 70,
     "weak": 105,
-    "strong": 172,
+    "strong": 177,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 47,
-      "started_at": "2026-12-25T05:28:07.272925+00:00",
+      "id": 48,
+      "started_at": "2026-12-25T13:13:42.152031+00:00",
       "finished_at": "",
       "status": "running",
-      "city": "Hyderabad India",
-      "niche": "auto_repair",
+      "city": "Gurugram India",
+      "niche": "dentist",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 47,
+      "started_at": "2026-12-25T05:28:07.272925+00:00",
+      "finished_at": "2026-12-25T05:29:13.281431+00:00",
+      "status": "completed",
+      "city": "Hyderabad India",
+      "niche": "auto_repair",
+      "discovered": 5,
+      "processed": 2,
+      "deployed": 177,
+      "emailed": 3,
+      "followups": 0,
+      "summary": "Target auto_repair in Hyderabad India: +5 leads, 2 demos built (3 skipped: no email), 177 hosted, 3 emailed, 0 follow-ups."
     },
     {
       "id": 46,
@@ -401,23 +415,9 @@
       "emailed": 3,
       "followups": 0,
       "summary": "Target clinic in Pune India: +8 leads, 6 demos built (2 skipped: no email), 158 hosted, 3 emailed, 0 follow-ups."
-    },
-    {
-      "id": 38,
-      "started_at": "2026-12-22T20:15:27.204937+00:00",
-      "finished_at": "2026-12-22T20:16:07.650177+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "dentist",
-      "discovered": 3,
-      "processed": 1,
-      "deployed": 152,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target dentist in Pune India: +3 leads, 1 demos built (2 skipped: no email), 152 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-25T05:29:12.018137+00:00",
+  "server_time": "2026-12-25T13:16:01.839249+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
