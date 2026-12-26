@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 359,
+    "total_leads": 367,
     "new": 0,
-    "audited": 172,
-    "demo_ready": 129,
+    "audited": 176,
+    "demo_ready": 133,
     "contacted": 58,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 187,
+    "demos_built": 191,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 3,
-    "with_email": 181,
-    "with_live_demo": 187,
+    "emails_sent_today": 0,
+    "with_email": 185,
+    "with_live_demo": 191,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 359,
+      "count": 367,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 187,
-      "pct": 52.1
+      "count": 191,
+      "pct": 52.0
     },
     {
       "stage": "Hosted Live",
-      "count": 187,
-      "pct": 52.1
+      "count": 191,
+      "pct": 52.0
     },
     {
       "stage": "Contacted",
       "count": 58,
-      "pct": 16.2
+      "pct": 15.8
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 77
     },
     {
+      "niche": "gym",
+      "total": 76,
+      "demos_built": 34,
+      "contacted": 13,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 52
+    },
+    {
       "niche": "auto_repair",
       "total": 74,
       "demos_built": 38,
@@ -82,15 +91,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 61
-    },
-    {
-      "niche": "gym",
-      "total": 68,
-      "demos_built": 30,
-      "contacted": 13,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 53
     },
     {
       "niche": "salon",
@@ -133,19 +133,13 @@
     },
     {
       "city": "Gurugram India",
-      "total": 63,
+      "total": 71,
       "contacted": 9,
       "won": 0,
       "revenue": 0.0
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-19",
-      "label": "12-19",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-20",
       "label": "12-20",
@@ -181,12 +175,18 @@
       "label": "12-25",
       "sent": 3,
       "failed": 0
+    },
+    {
+      "date": "2026-12-26",
+      "label": "12-26",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 70,
-    "weak": 107,
-    "strong": 182,
+    "critical": 74,
+    "weak": 109,
+    "strong": 184,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 50,
-      "started_at": "2026-12-25T23:44:27.212299+00:00",
+      "id": 51,
+      "started_at": "2026-12-26T04:55:02.532269+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Gurugram India",
-      "niche": "salon",
+      "niche": "gym",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 50,
+      "started_at": "2026-12-25T23:44:27.212299+00:00",
+      "finished_at": "2026-12-25T23:45:52.214326+00:00",
+      "status": "completed",
+      "city": "Gurugram India",
+      "niche": "salon",
+      "discovered": 3,
+      "processed": 3,
+      "deployed": 187,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target salon in Gurugram India: +3 leads, 3 demos built (0 skipped: no email), 187 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 49,
@@ -401,23 +415,9 @@
       "emailed": 1,
       "followups": 0,
       "summary": "Target auto_repair in Pune India: +2 leads, 1 demos built (1 skipped: no email), 161 hosted, 1 emailed, 0 follow-ups."
-    },
-    {
-      "id": 41,
-      "started_at": "2026-12-23T17:04:07.565589+00:00",
-      "finished_at": "2026-12-23T17:04:19.786796+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "gym",
-      "discovered": 3,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Pune India: +3 leads, 0 demos built (3 skipped: no email), 0 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-25T23:45:50.580322+00:00",
+  "server_time": "2026-12-26T04:56:35.823240+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
