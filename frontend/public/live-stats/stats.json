@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 367,
+    "total_leads": 370,
     "new": 0,
-    "audited": 176,
-    "demo_ready": 131,
+    "audited": 177,
+    "demo_ready": 133,
     "contacted": 60,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 191,
+    "demos_built": 193,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 2,
-    "with_email": 185,
-    "with_live_demo": 191,
+    "with_email": 187,
+    "with_live_demo": 193,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 367,
+      "count": 370,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 191,
-      "pct": 52.0
+      "count": 193,
+      "pct": 52.2
     },
     {
       "stage": "Hosted Live",
-      "count": 191,
-      "pct": 52.0
+      "count": 193,
+      "pct": 52.2
     },
     {
       "stage": "Contacted",
       "count": 60,
-      "pct": 16.3
+      "pct": 16.2
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 77,
+      "demos_built": 40,
+      "contacted": 14,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 46
+    },
+    {
       "niche": "dentist",
       "total": 77,
       "demos_built": 54,
@@ -73,15 +82,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
-    },
-    {
-      "niche": "auto_repair",
-      "total": 74,
-      "demos_built": 38,
-      "contacted": 14,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 47
     },
     {
       "niche": "clinic",
@@ -111,6 +111,13 @@
       "revenue": 0.0
     },
     {
+      "city": "Gurugram India",
+      "total": 74,
+      "contacted": 11,
+      "won": 0,
+      "revenue": 0.0
+    },
+    {
       "city": "Hyderabad India",
       "total": 73,
       "contacted": 9,
@@ -128,13 +135,6 @@
       "city": "Pune India",
       "total": 72,
       "contacted": 13,
-      "won": 0,
-      "revenue": 0.0
-    },
-    {
-      "city": "Gurugram India",
-      "total": 71,
-      "contacted": 11,
       "won": 0,
       "revenue": 0.0
     }
@@ -184,9 +184,9 @@
     }
   ],
   "score_buckets": {
-    "critical": 74,
-    "weak": 109,
-    "strong": 184,
+    "critical": 75,
+    "weak": 110,
+    "strong": 185,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 51,
-      "started_at": "2026-12-26T04:55:02.532269+00:00",
+      "id": 52,
+      "started_at": "2026-12-26T12:35:59.046987+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Gurugram India",
-      "niche": "gym",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 51,
+      "started_at": "2026-12-26T04:55:02.532269+00:00",
+      "finished_at": "2026-12-26T04:56:39.092460+00:00",
+      "status": "completed",
+      "city": "Gurugram India",
+      "niche": "gym",
+      "discovered": 8,
+      "processed": 4,
+      "deployed": 191,
+      "emailed": 2,
+      "followups": 0,
+      "summary": "Target gym in Gurugram India: +8 leads, 4 demos built (4 skipped: no email), 191 hosted, 2 emailed, 0 follow-ups."
     },
     {
       "id": 50,
@@ -401,23 +415,9 @@
       "emailed": 3,
       "followups": 0,
       "summary": "Target dentist in Hyderabad India: +3 leads, 3 demos built (0 skipped: no email), 164 hosted, 3 emailed, 0 follow-ups."
-    },
-    {
-      "id": 42,
-      "started_at": "2026-12-23T22:39:35.572821+00:00",
-      "finished_at": "2026-12-23T22:40:11.919787+00:00",
-      "status": "completed",
-      "city": "Pune India",
-      "niche": "auto_repair",
-      "discovered": 2,
-      "processed": 1,
-      "deployed": 161,
-      "emailed": 1,
-      "followups": 0,
-      "summary": "Target auto_repair in Pune India: +2 leads, 1 demos built (1 skipped: no email), 161 hosted, 1 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-26T04:56:37.876637+00:00",
+  "server_time": "2026-12-26T12:36:52.039745+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
