@@ -3,8 +3,8 @@
     "total_leads": 370,
     "new": 0,
     "audited": 177,
-    "demo_ready": 133,
-    "contacted": 60,
+    "demo_ready": 131,
+    "contacted": 62,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 193,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 2,
+    "emails_sent_today": 4,
     "with_email": 187,
     "with_live_demo": 193,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 60,
-      "pct": 16.2
+      "count": 62,
+      "pct": 16.8
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "auto_repair",
       "total": 77,
       "demos_built": 40,
-      "contacted": 14,
+      "contacted": 16,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 46
@@ -113,7 +113,7 @@
     {
       "city": "Gurugram India",
       "total": 74,
-      "contacted": 11,
+      "contacted": 13,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-26",
       "label": "12-26",
-      "sent": 2,
+      "sent": 4,
       "failed": 0
     }
   ],
@@ -190,6 +190,20 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Stallion Deutsche Motors, Luxury Car Repair",
+      "to_email": "s***@gmail.com",
+      "subject": "Quick thought on Stallion Deutsche Motors's mobile site",
+      "status": "sent",
+      "sent_at": "2026-12-26T12:36:53.774923+00:00"
+    },
+    {
+      "lead_name": "Republic of Car Service",
+      "to_email": "i***@gmail.com",
+      "subject": "Quick thought on Republic of Car Service's online presence",
+      "status": "sent",
+      "sent_at": "2026-12-26T12:36:53.717355+00:00"
+    },
     {
       "lead_name": "Spartan Fitness Gurugram",
       "to_email": "i***@spartan.fitness",
@@ -259,20 +273,6 @@
       "subject": "Quick thought on Ankoor Fertility Clinic's website",
       "status": "sent",
       "sent_at": "2026-12-24T05:13:17.355426+00:00"
-    },
-    {
-      "lead_name": "Autoscan Car Solutions",
-      "to_email": "f***@gmail.com",
-      "subject": "Quick question regarding Autoscan Car Solutions's website",
-      "status": "sent",
-      "sent_at": "2026-12-23T22:40:09.959412+00:00"
-    },
-    {
-      "lead_name": "K SALONS PROFESSIONALS",
-      "to_email": "k***@gmail.com",
-      "subject": "Quick idea for K SALONS PROFESSIONALS",
-      "status": "sent",
-      "sent_at": "2026-12-23T08:41:05.192018+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target dentist in Hyderabad India: +3 leads, 3 demos built (0 skipped: no email), 164 hosted, 3 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-26T12:36:52.039745+00:00",
+  "server_time": "2026-12-26T12:36:54.153144+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
