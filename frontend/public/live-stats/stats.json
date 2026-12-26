@@ -3,8 +3,8 @@
     "total_leads": 367,
     "new": 0,
     "audited": 176,
-    "demo_ready": 133,
-    "contacted": 58,
+    "demo_ready": 131,
+    "contacted": 60,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 191,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 2,
     "with_email": 185,
     "with_live_demo": 191,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 58,
-      "pct": 15.8
+      "count": 60,
+      "pct": 16.3
     },
     {
       "stage": "Replied",
@@ -69,7 +69,7 @@
       "niche": "gym",
       "total": 76,
       "demos_built": 34,
-      "contacted": 13,
+      "contacted": 15,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
@@ -134,7 +134,7 @@
     {
       "city": "Gurugram India",
       "total": 71,
-      "contacted": 9,
+      "contacted": 11,
       "won": 0,
       "revenue": 0.0
     }
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-26",
       "label": "12-26",
-      "sent": 0,
+      "sent": 2,
       "failed": 0
     }
   ],
@@ -190,6 +190,20 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Spartan Fitness Gurugram",
+      "to_email": "i***@spartan.fitness",
+      "subject": "Quick idea for Spartan Fitness Gurugram",
+      "status": "sent",
+      "sent_at": "2026-12-26T04:56:37.590457+00:00"
+    },
+    {
+      "lead_name": "Hype The Gym Sector 82",
+      "to_email": "s***@ultrafit360.com",
+      "subject": "Quick question about Hype The Gym Sector 82",
+      "status": "sent",
+      "sent_at": "2026-12-26T04:56:37.526332+00:00"
+    },
     {
       "lead_name": "I Car Service – Luxury Car Specialists Hyderabad",
       "to_email": "i***@gmail.com",
@@ -259,20 +273,6 @@
       "subject": "Quick idea for K SALONS PROFESSIONALS",
       "status": "sent",
       "sent_at": "2026-12-23T08:41:05.192018+00:00"
-    },
-    {
-      "lead_name": "House Of Dentistry™️- Sadashivanagar | Invisalign Bangalore",
-      "to_email": "i***@houseofdentistry.in",
-      "subject": "Quick note on House of Dentistry's website",
-      "status": "sent",
-      "sent_at": "2026-12-23T02:01:31.314216+00:00"
-    },
-    {
-      "lead_name": "Go-Best Dentist | Dr Mokashi Dental clinic | Baner",
-      "to_email": "d***@gmail.com",
-      "subject": "Quick thought on Go-Best Dentist website",
-      "status": "sent",
-      "sent_at": "2026-12-23T02:01:31.214564+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target auto_repair in Pune India: +2 leads, 1 demos built (1 skipped: no email), 161 hosted, 1 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-26T04:56:35.823240+00:00",
+  "server_time": "2026-12-26T04:56:37.876637+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
