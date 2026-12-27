@@ -1,10 +1,10 @@
 {
   "stats": {
-    "total_leads": 381,
+    "total_leads": 382,
     "new": 0,
-    "audited": 181,
-    "demo_ready": 138,
-    "contacted": 62,
+    "audited": 182,
+    "demo_ready": 135,
+    "contacted": 65,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 200,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 4,
+    "emails_sent_today": 3,
     "with_email": 194,
     "with_live_demo": 200,
     "reply_rate_pct": 0.0,
@@ -21,23 +21,23 @@
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 381,
+      "count": 382,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
       "count": 200,
-      "pct": 52.5
+      "pct": 52.4
     },
     {
       "stage": "Hosted Live",
       "count": 200,
-      "pct": 52.5
+      "pct": 52.4
     },
     {
       "stage": "Contacted",
-      "count": 62,
-      "pct": 16.3
+      "count": 65,
+      "pct": 17.0
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "clinic",
       "total": 81,
       "demos_built": 34,
-      "contacted": 6,
+      "contacted": 9,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 61
@@ -94,7 +94,7 @@
     },
     {
       "niche": "salon",
-      "total": 67,
+      "total": 68,
       "demos_built": 36,
       "contacted": 15,
       "won": 0,
@@ -105,8 +105,8 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 90,
-      "contacted": 16,
+      "total": 91,
+      "contacted": 19,
       "won": 0,
       "revenue": 0.0
     },
@@ -140,12 +140,6 @@
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-20",
-      "label": "12-20",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-21",
       "label": "12-21",
@@ -181,15 +175,42 @@
       "label": "12-26",
       "sent": 4,
       "failed": 0
+    },
+    {
+      "date": "2026-12-27",
+      "label": "12-27",
+      "sent": 3,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 77,
+    "critical": 78,
     "weak": 112,
     "strong": 192,
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "CARE ON CALL (Central Clinic)",
+      "to_email": "I***@geetanjalidiagnostics.com",
+      "subject": "Quick note regarding Care On Call's website",
+      "status": "sent",
+      "sent_at": "2026-12-27T04:43:41.385999+00:00"
+    },
+    {
+      "lead_name": "BRINDHAVVAN AREION HOSPITAL",
+      "to_email": "s***@sarpublication.com",
+      "subject": "Quick note regarding BRINDHAVVAN AREION HOSPITAL's website",
+      "status": "sent",
+      "sent_at": "2026-12-27T04:43:41.257402+00:00"
+    },
+    {
+      "lead_name": "MM Clinic",
+      "to_email": "E***@mmc.co.jp",
+      "subject": "Quick thought on MM Clinic's online presence",
+      "status": "sent",
+      "sent_at": "2026-12-27T04:43:41.132078+00:00"
+    },
     {
       "lead_name": "Stallion Deutsche Motors, Luxury Car Repair",
       "to_email": "s***@gmail.com",
@@ -252,43 +273,36 @@
       "subject": "Quick website concept for your Himayatnagar clinic",
       "status": "sent",
       "sent_at": "2026-12-24T13:26:32.541098+00:00"
-    },
-    {
-      "lead_name": "The Dentist - Electronic City Phase 1",
-      "to_email": "p***@thedentistindia.in",
-      "subject": "Quick note on your Neeladri Road clinic page",
-      "status": "sent",
-      "sent_at": "2026-12-24T05:13:17.477585+00:00"
-    },
-    {
-      "lead_name": "Rahul Car Repairing",
-      "to_email": "i***@rahulautoworkshop.in",
-      "subject": "Quick idea for Rahul Car Repairing's website",
-      "status": "sent",
-      "sent_at": "2026-12-24T05:13:17.423199+00:00"
-    },
-    {
-      "lead_name": "Ankoor Fertility Clinic",
-      "to_email": "d***@gmail.com",
-      "subject": "Quick thought on Ankoor Fertility Clinic's website",
-      "status": "sent",
-      "sent_at": "2026-12-24T05:13:17.355426+00:00"
     }
   ],
   "recent_runs": [
     {
-      "id": 54,
-      "started_at": "2026-12-26T23:25:53.311110+00:00",
+      "id": 55,
+      "started_at": "2026-12-27T04:43:37.055957+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "clinic",
+      "niche": "salon",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 54,
+      "started_at": "2026-12-26T23:25:53.311110+00:00",
+      "finished_at": "2026-12-26T23:28:33.936084+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "clinic",
+      "discovered": 8,
+      "processed": 5,
+      "deployed": 200,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Bengaluru India: +8 leads, 5 demos built (3 skipped: no email), 200 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 53,
@@ -401,23 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target gym in Hyderabad India: +5 leads, 3 demos built (2 skipped: no email), 175 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 45,
-      "started_at": "2026-12-24T19:49:53.845389+00:00",
-      "finished_at": "2026-12-24T19:51:29.629514+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "salon",
-      "discovered": 4,
-      "processed": 4,
-      "deployed": 172,
-      "emailed": 1,
-      "followups": 0,
-      "summary": "Target salon in Hyderabad India: +4 leads, 4 demos built (0 skipped: no email), 172 hosted, 1 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-26T23:28:32.404778+00:00",
+  "server_time": "2026-12-27T04:43:41.746744+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
