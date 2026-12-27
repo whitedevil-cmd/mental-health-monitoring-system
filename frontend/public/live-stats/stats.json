@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 382,
+    "total_leads": 388,
     "new": 0,
-    "audited": 182,
-    "demo_ready": 135,
+    "audited": 186,
+    "demo_ready": 137,
     "contacted": 65,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 200,
+    "demos_built": 202,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 3,
-    "with_email": 194,
-    "with_live_demo": 200,
+    "with_email": 196,
+    "with_live_demo": 202,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 382,
+      "count": 388,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 200,
-      "pct": 52.4
+      "count": 202,
+      "pct": 52.1
     },
     {
       "stage": "Hosted Live",
-      "count": 200,
-      "pct": 52.4
+      "count": 202,
+      "pct": 52.1
     },
     {
       "stage": "Contacted",
       "count": 65,
-      "pct": 17.0
+      "pct": 16.8
     },
     {
       "stage": "Replied",
@@ -56,6 +56,15 @@
     }
   ],
   "by_niche": [
+    {
+      "niche": "gym",
+      "total": 82,
+      "demos_built": 36,
+      "contacted": 15,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 52
+    },
     {
       "niche": "clinic",
       "total": 81,
@@ -84,15 +93,6 @@
       "avg_health": 46
     },
     {
-      "niche": "gym",
-      "total": 76,
-      "demos_built": 34,
-      "contacted": 15,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 52
-    },
-    {
       "niche": "salon",
       "total": 68,
       "demos_built": 36,
@@ -105,7 +105,7 @@
   "by_city": [
     {
       "city": "Bengaluru India",
-      "total": 91,
+      "total": 97,
       "contacted": 19,
       "won": 0,
       "revenue": 0.0
@@ -185,8 +185,8 @@
   ],
   "score_buckets": {
     "critical": 78,
-    "weak": 112,
-    "strong": 192,
+    "weak": 117,
+    "strong": 193,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,32 @@
   ],
   "recent_runs": [
     {
-      "id": 55,
-      "started_at": "2026-12-27T04:43:37.055957+00:00",
+      "id": 56,
+      "started_at": "2026-12-27T12:47:05.454264+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Bengaluru India",
-      "niche": "salon",
+      "niche": "gym",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 55,
+      "started_at": "2026-12-27T04:43:37.055957+00:00",
+      "finished_at": "2026-12-27T04:43:43.271480+00:00",
+      "status": "completed",
+      "city": "Bengaluru India",
+      "niche": "salon",
+      "discovered": 1,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 3,
+      "followups": 0,
+      "summary": "Target salon in Bengaluru India: +1 leads, 0 demos built (1 skipped: no email), 0 hosted, 3 emailed, 0 follow-ups."
     },
     {
       "id": 54,
@@ -401,23 +415,9 @@
       "emailed": 3,
       "followups": 0,
       "summary": "Target auto_repair in Hyderabad India: +5 leads, 2 demos built (3 skipped: no email), 177 hosted, 3 emailed, 0 follow-ups."
-    },
-    {
-      "id": 46,
-      "started_at": "2026-12-24T23:57:12.509449+00:00",
-      "finished_at": "2026-12-24T23:58:41.399991+00:00",
-      "status": "completed",
-      "city": "Hyderabad India",
-      "niche": "gym",
-      "discovered": 5,
-      "processed": 3,
-      "deployed": 175,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target gym in Hyderabad India: +5 leads, 3 demos built (2 skipped: no email), 175 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-27T04:43:41.746744+00:00",
+  "server_time": "2026-12-27T12:48:07.366613+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
