@@ -3,8 +3,8 @@
     "total_leads": 388,
     "new": 0,
     "audited": 186,
-    "demo_ready": 137,
-    "contacted": 65,
+    "demo_ready": 136,
+    "contacted": 66,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 202,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 3,
+    "emails_sent_today": 4,
     "with_email": 196,
     "with_live_demo": 202,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 65,
-      "pct": 16.8
+      "count": 66,
+      "pct": 17.0
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "gym",
       "total": 82,
       "demos_built": 36,
-      "contacted": 15,
+      "contacted": 16,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
@@ -106,7 +106,7 @@
     {
       "city": "Bengaluru India",
       "total": 97,
-      "contacted": 19,
+      "contacted": 20,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-27",
       "label": "12-27",
-      "sent": 3,
+      "sent": 4,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "ICONIC FITNESS KORAMANGALA 1st BLOCK - Largest fitness chain in Bangalore | Best Rated | Unisex Fitness Centers | Gx Studios",
+      "to_email": "i***@gmail.com",
+      "subject": "Quick thought on your Koramangala website",
+      "status": "sent",
+      "sent_at": "2026-12-27T12:48:09.078886+00:00"
+    },
     {
       "lead_name": "CARE ON CALL (Central Clinic)",
       "to_email": "I***@geetanjalidiagnostics.com",
@@ -266,13 +273,6 @@
       "subject": "Quick idea for Envi Salon & Spa - Next Galleria Mall, Punjagutta",
       "status": "sent",
       "sent_at": "2026-12-24T19:51:28.009975+00:00"
-    },
-    {
-      "lead_name": "Dr Prahalad Health Care Clinic / sugar clinic",
-      "to_email": "s***@healthsonline.com",
-      "subject": "Quick website concept for your Himayatnagar clinic",
-      "status": "sent",
-      "sent_at": "2026-12-24T13:26:32.541098+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target auto_repair in Hyderabad India: +5 leads, 2 demos built (3 skipped: no email), 177 hosted, 3 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-27T12:48:07.366613+00:00",
+  "server_time": "2026-12-27T12:48:09.498319+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
