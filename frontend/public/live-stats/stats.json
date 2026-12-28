@@ -3,8 +3,8 @@
     "total_leads": 397,
     "new": 0,
     "audited": 188,
-    "demo_ready": 143,
-    "contacted": 66,
+    "demo_ready": 139,
+    "contacted": 70,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 209,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 4,
     "with_email": 203,
     "with_live_demo": 209,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 66,
-      "pct": 16.6
+      "count": 70,
+      "pct": 17.6
     },
     {
       "stage": "Replied",
@@ -60,7 +60,7 @@
       "niche": "clinic",
       "total": 85,
       "demos_built": 38,
-      "contacted": 9,
+      "contacted": 12,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 60
@@ -69,7 +69,7 @@
       "niche": "gym",
       "total": 82,
       "demos_built": 36,
-      "contacted": 16,
+      "contacted": 17,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
@@ -106,14 +106,14 @@
     {
       "city": "Bengaluru India",
       "total": 101,
-      "contacted": 20,
+      "contacted": 21,
       "won": 0,
       "revenue": 0.0
     },
     {
       "city": "Mumbai India",
       "total": 77,
-      "contacted": 11,
+      "contacted": 14,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-28",
       "label": "12-28",
-      "sent": 0,
+      "sent": 4,
       "failed": 0
     }
   ],
@@ -190,6 +190,34 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "Dr.Ranbir Singh Clinics - DRSC",
+      "to_email": "D***@gmail.com",
+      "subject": "Quick note regarding drsc.co.in",
+      "status": "sent",
+      "sent_at": "2026-12-28T05:09:20.325485+00:00"
+    },
+    {
+      "lead_name": "Dr Jeenam Shah Pulmonologist and Asthma Allergy Clinic In Mumbai",
+      "to_email": "r***@gmail.com",
+      "subject": "Quick question regarding Dr Jeenam Shah Pulmonologist and Asthma Allergy Clinic In Mumbai's website",
+      "status": "sent",
+      "sent_at": "2026-12-28T05:09:20.236449+00:00"
+    },
+    {
+      "lead_name": "CURL FIT",
+      "to_email": "k***@gmail.com",
+      "subject": "Quick idea for CURL FIT",
+      "status": "sent",
+      "sent_at": "2026-12-28T05:09:20.139646+00:00"
+    },
+    {
+      "lead_name": "Sun Clinic",
+      "to_email": "w***@gmail.com",
+      "subject": "Quick question regarding Sun Clinic's website",
+      "status": "sent",
+      "sent_at": "2026-12-28T05:09:20.048826+00:00"
+    },
     {
       "lead_name": "ICONIC FITNESS KORAMANGALA 1st BLOCK - Largest fitness chain in Bangalore | Best Rated | Unisex Fitness Centers | Gx Studios",
       "to_email": "i***@gmail.com",
@@ -245,34 +273,6 @@
       "subject": "Quick question about Hype The Gym Sector 82",
       "status": "sent",
       "sent_at": "2026-12-26T04:56:37.526332+00:00"
-    },
-    {
-      "lead_name": "I Car Service – Luxury Car Specialists Hyderabad",
-      "to_email": "i***@gmail.com",
-      "subject": "Quick idea for I Car Service – Luxury Car Specialists Hyderabad",
-      "status": "sent",
-      "sent_at": "2026-12-25T05:29:11.729339+00:00"
-    },
-    {
-      "lead_name": "V -AUTO CARE 🚘 MULTI BRAND WORKSHOP",
-      "to_email": "e***@vcaregroup.in",
-      "subject": "Quick note regarding V -AUTO CARE's website",
-      "status": "sent",
-      "sent_at": "2026-12-25T05:29:11.637119+00:00"
-    },
-    {
-      "lead_name": "K FITNESS CLUB",
-      "to_email": "N***@gmail.com",
-      "subject": "Quick question about K Fitness Club's website",
-      "status": "sent",
-      "sent_at": "2026-12-25T05:29:11.546855+00:00"
-    },
-    {
-      "lead_name": "Envi Salon & Spa - Next Galleria Mall, Punjagutta",
-      "to_email": "s***@mychitti.net",
-      "subject": "Quick idea for Envi Salon & Spa - Next Galleria Mall, Punjagutta",
-      "status": "sent",
-      "sent_at": "2026-12-24T19:51:28.009975+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target salon in Gurugram India: +3 leads, 3 demos built (0 skipped: no email), 187 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-28T05:09:18.161748+00:00",
+  "server_time": "2026-12-28T05:09:21.074348+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
