@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 397,
+    "total_leads": 406,
     "new": 0,
-    "audited": 188,
-    "demo_ready": 139,
+    "audited": 195,
+    "demo_ready": 141,
     "contacted": 70,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 209,
+    "demos_built": 211,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 4,
-    "with_email": 203,
-    "with_live_demo": 209,
+    "emails_sent_today": 0,
+    "with_email": 205,
+    "with_live_demo": 211,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 397,
+      "count": 406,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 209,
-      "pct": 52.6
+      "count": 211,
+      "pct": 52.0
     },
     {
       "stage": "Hosted Live",
-      "count": 209,
-      "pct": 52.6
+      "count": 211,
+      "pct": 52.0
     },
     {
       "stage": "Contacted",
       "count": 70,
-      "pct": 17.6
+      "pct": 17.2
     },
     {
       "stage": "Replied",
@@ -57,6 +57,15 @@
   ],
   "by_niche": [
     {
+      "niche": "auto_repair",
+      "total": 85,
+      "demos_built": 44,
+      "contacted": 16,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 47
+    },
+    {
       "niche": "clinic",
       "total": 85,
       "demos_built": 38,
@@ -67,21 +76,12 @@
     },
     {
       "niche": "gym",
-      "total": 82,
+      "total": 84,
       "demos_built": 36,
       "contacted": 17,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
-    },
-    {
-      "niche": "auto_repair",
-      "total": 81,
-      "demos_built": 42,
-      "contacted": 16,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 47
     },
     {
       "niche": "dentist",
@@ -94,12 +94,12 @@
     },
     {
       "niche": "salon",
-      "total": 68,
+      "total": 71,
       "demos_built": 36,
       "contacted": 15,
       "won": 0,
       "revenue": 0.0,
-      "avg_health": 64
+      "avg_health": 62
     }
   ],
   "by_city": [
@@ -112,7 +112,7 @@
     },
     {
       "city": "Mumbai India",
-      "total": 77,
+      "total": 86,
       "contacted": 14,
       "won": 0,
       "revenue": 0.0
@@ -140,12 +140,6 @@
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-22",
-      "label": "12-22",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-23",
       "label": "12-23",
@@ -181,12 +175,18 @@
       "label": "12-28",
       "sent": 4,
       "failed": 0
+    },
+    {
+      "date": "2026-12-29",
+      "label": "12-29",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 80,
-    "weak": 120,
-    "strong": 197,
+    "critical": 83,
+    "weak": 124,
+    "strong": 199,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,60 @@
   ],
   "recent_runs": [
     {
-      "id": 59,
-      "started_at": "2026-12-28T05:08:04.335908+00:00",
+      "id": 62,
+      "started_at": "2026-12-29T09:12:40.822446+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Mumbai India",
-      "niche": "clinic",
+      "niche": "auto_repair",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 61,
+      "started_at": "2026-12-29T00:29:40.711191+00:00",
+      "finished_at": "2026-12-29T00:29:45.674528+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "gym",
+      "discovered": 2,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target gym in Mumbai India: +2 leads, 0 demos built (2 skipped: no email), 0 hosted, 0 emailed, 0 follow-ups."
+    },
+    {
+      "id": 60,
+      "started_at": "2026-12-28T15:46:38.114837+00:00",
+      "finished_at": "2026-12-28T15:46:49.510086+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "salon",
+      "discovered": 3,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target salon in Mumbai India: +3 leads, 0 demos built (3 skipped: no email), 0 hosted, 0 emailed, 0 follow-ups."
+    },
+    {
+      "id": 59,
+      "started_at": "2026-12-28T05:08:04.335908+00:00",
+      "finished_at": "2026-12-28T05:09:22.459983+00:00",
+      "status": "completed",
+      "city": "Mumbai India",
+      "niche": "clinic",
+      "discovered": 4,
+      "processed": 4,
+      "deployed": 209,
+      "emailed": 4,
+      "followups": 0,
+      "summary": "Target clinic in Mumbai India: +4 leads, 4 demos built (0 skipped: no email), 209 hosted, 4 emailed, 0 follow-ups."
     },
     {
       "id": 58,
@@ -373,51 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target dentist in Bengaluru India: +3 leads, 2 demos built (1 skipped: no email), 195 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 52,
-      "started_at": "2026-12-26T12:35:59.046987+00:00",
-      "finished_at": "2026-12-26T12:36:55.481665+00:00",
-      "status": "completed",
-      "city": "Gurugram India",
-      "niche": "auto_repair",
-      "discovered": 3,
-      "processed": 2,
-      "deployed": 193,
-      "emailed": 2,
-      "followups": 0,
-      "summary": "Target auto_repair in Gurugram India: +3 leads, 2 demos built (1 skipped: no email), 193 hosted, 2 emailed, 0 follow-ups."
-    },
-    {
-      "id": 51,
-      "started_at": "2026-12-26T04:55:02.532269+00:00",
-      "finished_at": "2026-12-26T04:56:39.092460+00:00",
-      "status": "completed",
-      "city": "Gurugram India",
-      "niche": "gym",
-      "discovered": 8,
-      "processed": 4,
-      "deployed": 191,
-      "emailed": 2,
-      "followups": 0,
-      "summary": "Target gym in Gurugram India: +8 leads, 4 demos built (4 skipped: no email), 191 hosted, 2 emailed, 0 follow-ups."
-    },
-    {
-      "id": 50,
-      "started_at": "2026-12-25T23:44:27.212299+00:00",
-      "finished_at": "2026-12-25T23:45:52.214326+00:00",
-      "status": "completed",
-      "city": "Gurugram India",
-      "niche": "salon",
-      "discovered": 3,
-      "processed": 3,
-      "deployed": 187,
-      "emailed": 0,
-      "followups": 0,
-      "summary": "Target salon in Gurugram India: +3 leads, 3 demos built (0 skipped: no email), 187 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-28T05:09:21.074348+00:00",
+  "server_time": "2026-12-29T09:13:32.352388+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
