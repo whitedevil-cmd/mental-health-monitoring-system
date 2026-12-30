@@ -1,43 +1,43 @@
 {
   "stats": {
-    "total_leads": 412,
+    "total_leads": 422,
     "new": 0,
-    "audited": 198,
-    "demo_ready": 144,
+    "audited": 205,
+    "demo_ready": 147,
     "contacted": 70,
     "replied": 0,
     "booked": 0,
     "won": 0,
     "lost": 0,
-    "demos_built": 214,
+    "demos_built": 217,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
     "emails_sent_today": 0,
-    "with_email": 208,
-    "with_live_demo": 214,
+    "with_email": 211,
+    "with_live_demo": 217,
     "reply_rate_pct": 0.0,
     "win_rate_pct": 0.0
   },
   "funnel": [
     {
       "stage": "Discovered",
-      "count": 412,
+      "count": 422,
       "pct": 100.0
     },
     {
       "stage": "Demo Built",
-      "count": 214,
-      "pct": 51.9
+      "count": 217,
+      "pct": 51.4
     },
     {
       "stage": "Hosted Live",
-      "count": 214,
-      "pct": 51.9
+      "count": 217,
+      "pct": 51.4
     },
     {
       "stage": "Contacted",
       "count": 70,
-      "pct": 17.0
+      "pct": 16.6
     },
     {
       "stage": "Replied",
@@ -66,6 +66,15 @@
       "avg_health": 60
     },
     {
+      "niche": "gym",
+      "total": 88,
+      "demos_built": 39,
+      "contacted": 17,
+      "won": 0,
+      "revenue": 0.0,
+      "avg_health": 52
+    },
+    {
       "niche": "auto_repair",
       "total": 85,
       "demos_built": 44,
@@ -73,15 +82,6 @@
       "won": 0,
       "revenue": 0.0,
       "avg_health": 47
-    },
-    {
-      "niche": "gym",
-      "total": 84,
-      "demos_built": 36,
-      "contacted": 17,
-      "won": 0,
-      "revenue": 0.0,
-      "avg_health": 52
     },
     {
       "niche": "dentist",
@@ -94,12 +94,12 @@
     },
     {
       "niche": "salon",
-      "total": 71,
+      "total": 77,
       "demos_built": 36,
       "contacted": 15,
       "won": 0,
       "revenue": 0.0,
-      "avg_health": 62
+      "avg_health": 60
     }
   ],
   "by_city": [
@@ -111,16 +111,16 @@
       "revenue": 0.0
     },
     {
-      "city": "Mumbai India",
-      "total": 86,
-      "contacted": 14,
+      "city": "Pune India",
+      "total": 88,
+      "contacted": 13,
       "won": 0,
       "revenue": 0.0
     },
     {
-      "city": "Pune India",
-      "total": 78,
-      "contacted": 13,
+      "city": "Mumbai India",
+      "total": 86,
+      "contacted": 14,
       "won": 0,
       "revenue": 0.0
     },
@@ -140,12 +140,6 @@
     }
   ],
   "daily_emails_7d": [
-    {
-      "date": "2026-12-23",
-      "label": "12-23",
-      "sent": 5,
-      "failed": 0
-    },
     {
       "date": "2026-12-24",
       "label": "12-24",
@@ -181,12 +175,18 @@
       "label": "12-29",
       "sent": 0,
       "failed": 0
+    },
+    {
+      "date": "2026-12-30",
+      "label": "12-30",
+      "sent": 0,
+      "failed": 0
     }
   ],
   "score_buckets": {
-    "critical": 85,
-    "weak": 124,
-    "strong": 203,
+    "critical": 88,
+    "weak": 129,
+    "strong": 205,
     "unaudited": 0
   },
   "recent_emails": [
@@ -277,18 +277,46 @@
   ],
   "recent_runs": [
     {
-      "id": 64,
-      "started_at": "2026-12-29T23:11:49.987375+00:00",
+      "id": 66,
+      "started_at": "2026-12-30T13:47:41.245198+00:00",
       "finished_at": "",
       "status": "running",
       "city": "Pune India",
-      "niche": "clinic",
+      "niche": "gym",
       "discovered": 0,
       "processed": 0,
       "deployed": 0,
       "emailed": 0,
       "followups": 0,
       "summary": ""
+    },
+    {
+      "id": 65,
+      "started_at": "2026-12-30T05:21:06.275852+00:00",
+      "finished_at": "2026-12-30T05:21:24.895548+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "salon",
+      "discovered": 6,
+      "processed": 0,
+      "deployed": 0,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target salon in Pune India: +6 leads, 0 demos built (6 skipped: no email), 0 hosted, 0 emailed, 0 follow-ups."
+    },
+    {
+      "id": 64,
+      "started_at": "2026-12-29T23:11:49.987375+00:00",
+      "finished_at": "2026-12-29T23:12:36.113335+00:00",
+      "status": "completed",
+      "city": "Pune India",
+      "niche": "clinic",
+      "discovered": 4,
+      "processed": 2,
+      "deployed": 214,
+      "emailed": 0,
+      "followups": 0,
+      "summary": "Target clinic in Pune India: +4 leads, 2 demos built (2 skipped: no email), 214 hosted, 0 emailed, 0 follow-ups."
     },
     {
       "id": 63,
@@ -387,37 +415,9 @@
       "emailed": 0,
       "followups": 0,
       "summary": "Target auto_repair in Bengaluru India: +4 leads, 2 demos built (2 skipped: no email), 204 hosted, 0 emailed, 0 follow-ups."
-    },
-    {
-      "id": 56,
-      "started_at": "2026-12-27T12:47:05.454264+00:00",
-      "finished_at": "2026-12-27T12:48:10.803103+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "gym",
-      "discovered": 6,
-      "processed": 2,
-      "deployed": 202,
-      "emailed": 1,
-      "followups": 0,
-      "summary": "Target gym in Bengaluru India: +6 leads, 2 demos built (4 skipped: no email), 202 hosted, 1 emailed, 0 follow-ups."
-    },
-    {
-      "id": 55,
-      "started_at": "2026-12-27T04:43:37.055957+00:00",
-      "finished_at": "2026-12-27T04:43:43.271480+00:00",
-      "status": "completed",
-      "city": "Bengaluru India",
-      "niche": "salon",
-      "discovered": 1,
-      "processed": 0,
-      "deployed": 0,
-      "emailed": 3,
-      "followups": 0,
-      "summary": "Target salon in Bengaluru India: +1 leads, 0 demos built (1 skipped: no email), 0 hosted, 3 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-29T23:12:34.664269+00:00",
+  "server_time": "2026-12-30T13:49:05.599509+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
