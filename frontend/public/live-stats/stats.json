@@ -3,8 +3,8 @@
     "total_leads": 422,
     "new": 0,
     "audited": 205,
-    "demo_ready": 147,
-    "contacted": 70,
+    "demo_ready": 146,
+    "contacted": 71,
     "replied": 0,
     "booked": 0,
     "won": 0,
@@ -12,7 +12,7 @@
     "demos_built": 217,
     "total_revenue": 0.0,
     "pipeline_value": 0.0,
-    "emails_sent_today": 0,
+    "emails_sent_today": 1,
     "with_email": 211,
     "with_live_demo": 217,
     "reply_rate_pct": 0.0,
@@ -36,8 +36,8 @@
     },
     {
       "stage": "Contacted",
-      "count": 70,
-      "pct": 16.6
+      "count": 71,
+      "pct": 16.8
     },
     {
       "stage": "Replied",
@@ -69,7 +69,7 @@
       "niche": "gym",
       "total": 88,
       "demos_built": 39,
-      "contacted": 17,
+      "contacted": 18,
       "won": 0,
       "revenue": 0.0,
       "avg_health": 52
@@ -113,7 +113,7 @@
     {
       "city": "Pune India",
       "total": 88,
-      "contacted": 13,
+      "contacted": 14,
       "won": 0,
       "revenue": 0.0
     },
@@ -179,7 +179,7 @@
     {
       "date": "2026-12-30",
       "label": "12-30",
-      "sent": 0,
+      "sent": 1,
       "failed": 0
     }
   ],
@@ -190,6 +190,13 @@
     "unaudited": 0
   },
   "recent_emails": [
+    {
+      "lead_name": "ABS Fitness Club | CAMP",
+      "to_email": "E***@franchiseforam.com",
+      "subject": "Quick thought on absfitnessclub.in",
+      "status": "sent",
+      "sent_at": "2026-12-30T13:49:07.544120+00:00"
+    },
     {
       "lead_name": "Dr.Ranbir Singh Clinics - DRSC",
       "to_email": "D***@gmail.com",
@@ -266,13 +273,6 @@
       "subject": "Quick idea for Spartan Fitness Gurugram",
       "status": "sent",
       "sent_at": "2026-12-26T04:56:37.590457+00:00"
-    },
-    {
-      "lead_name": "Hype The Gym Sector 82",
-      "to_email": "s***@ultrafit360.com",
-      "subject": "Quick question about Hype The Gym Sector 82",
-      "status": "sent",
-      "sent_at": "2026-12-26T04:56:37.526332+00:00"
     }
   ],
   "recent_runs": [
@@ -417,7 +417,7 @@
       "summary": "Target auto_repair in Bengaluru India: +4 leads, 2 demos built (2 skipped: no email), 204 hosted, 0 emailed, 0 follow-ups."
     }
   ],
-  "server_time": "2026-12-30T13:49:05.599509+00:00",
+  "server_time": "2026-12-30T13:49:07.954188+00:00",
   "autopilot": {
     "enabled": true,
     "market": "IN",
