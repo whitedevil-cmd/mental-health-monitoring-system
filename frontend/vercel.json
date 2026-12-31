@@ -1,8 +1,23 @@
 {
-  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/p/:path*",
+      "destination": "https://studio.emoiva.in/p/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/live-stats/:path*",
+      "destination": "https://studio.emoiva.in/live-stats/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!p/|live-stats/).*)",
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
