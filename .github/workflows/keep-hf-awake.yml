@@ -1,0 +1,34 @@
+name: Keep Hugging Face Backend Awake
+
+on:
+  schedule:
+    # Pings /health every 6 hours (well inside HF Spaces' 48-hour sleep threshold)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping-backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check HF_BACKEND_URL secret
+        id: cfg
+        env:
+          HF_BACKEND_URL: ${{ secrets.HF_BACKEND_URL }}
+        run: |
+          if [ -n "$HF_BACKEND_URL" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ping /health endpoint
+        if: steps.cfg.outputs.enabled == 'true'
+        env:
+          HF_BACKEND_URL: ${{ secrets.HF_BACKEND_URL }}
+        run: |
+          URL="${HF_BACKEND_URL%/}/health"
+          echo "Pinging $URL"
+          curl --fail --silent --show-error --max-time 60 --retry 2 --retry-delay 10 "$URL"
+          echo ""
+          echo "Backend is awake."
