@@ -16,10 +16,14 @@ import logging
 from pathlib import Path
 from typing import Any
 
-import librosa
+try:
+    import librosa
+except ImportError:  # pragma: no cover - optional heavy dependency
+    librosa = None  # type: ignore
 import numpy as np
 import soundfile as sf
 
+from backend.services.gemini_emotion import detect_audio_emotion_gemini
 from backend.utils.config import get_settings
 
 logger = logging.getLogger(__name__)
@@ -100,6 +104,23 @@ def _get_resampler(orig_sr: int):
     )
 
 
+def _trim_silence(audio: np.ndarray, top_db: float = 30.0) -> np.ndarray:
+    """Trim leading/trailing silence using librosa when available, else pure NumPy."""
+    if audio.size == 0:
+        return audio
+    if librosa is not None:
+        trimmed, _ = librosa.effects.trim(audio, top_db=top_db)
+        return trimmed
+    peak = float(np.max(np.abs(audio)))
+    if peak <= 0:
+        return audio
+    threshold = peak * (10.0 ** (-top_db / 20.0))
+    non_silent = np.flatnonzero(np.abs(audio) >= threshold)
+    if non_silent.size == 0:
+        return audio
+    return audio[non_silent[0] : non_silent[-1] + 1]
+
+
 def _resample_if_needed(audio: np.ndarray, sr: int) -> tuple[np.ndarray, int]:
     """
     Resample audio to TARGET_SAMPLE_RATE if needed.
@@ -108,14 +129,18 @@ def _resample_if_needed(audio: np.ndarray, sr: int) -> tuple[np.ndarray, int]:
     if sr == TARGET_SAMPLE_RATE or audio.size == 0:
         return audio, sr
 
-    torch = _get_torch()
-    waveform = torch.from_numpy(audio).unsqueeze(0)
-
-    resampler = _get_resampler(sr)
-
-    resampled = resampler(waveform).squeeze(0).cpu().numpy().astype(np.float32)
-
-    return resampled, TARGET_SAMPLE_RATE
+    try:
+        torch = _get_torch()
+        waveform = torch.from_numpy(audio).unsqueeze(0)
+        resampler = _get_resampler(sr)
+        resampled = resampler(waveform).squeeze(0).cpu().numpy().astype(np.float32)
+        return resampled, TARGET_SAMPLE_RATE
+    except ImportError:  # pragma: no cover - lightweight mode without torch/torchaudio
+        target_len = max(1, int(round(audio.size * (TARGET_SAMPLE_RATE / float(sr)))))
+        old_idx = np.linspace(0.0, 1.0, num=audio.size, endpoint=True)
+        new_idx = np.linspace(0.0, 1.0, num=target_len, endpoint=True)
+        resampled = np.interp(new_idx, old_idx, audio).astype(np.float32)
+        return resampled, TARGET_SAMPLE_RATE
 
 
 # ---------------------------------------------------------
@@ -165,6 +190,10 @@ def detect_emotion(audio_path: str | Path) -> dict[str, float]:
     if path.suffix.lower() != ".wav":
         raise ValueError("Only WAV audio files are supported.")
 
+    backend_mode = (get_settings().EMOTION_BACKEND or "local").strip().lower()
+    if backend_mode == "gemini":
+        return detect_audio_emotion_gemini(path)
+
     # -----------------------------------------------------
     # Load audio
     # -----------------------------------------------------
@@ -173,7 +202,7 @@ def detect_emotion(audio_path: str | Path) -> dict[str, float]:
     # -----------------------------------------------------
     # Trim silence
     # -----------------------------------------------------
-    audio, _ = librosa.effects.trim(audio, top_db=30)
+    audio = _trim_silence(audio, top_db=30)
 
     # -----------------------------------------------------
     # Normalize

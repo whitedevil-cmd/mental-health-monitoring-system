@@ -1,17 +1,27 @@
 services:
   - type: web
-    name: ai-therapist-backend
+    name: emoiva-backend
     env: python
     plan: free
     buildCommand: pip install -r backend/requirements.txt
     startCommand: sh -c "uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"
+    healthCheckPath: /health
     envVars:
       - key: PYTHON_VERSION
-        value: 3.10.13
-      - key: TRANSFORMERS_CACHE
-        value: /opt/render/project/cache
-
-      - key: HF_HOME
-        value: /opt/render/project/cache
-
-
+        value: 3.11.9
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: DATA_BACKEND
+        value: supabase
+      - key: EMOTION_BACKEND
+        value: gemini
+      - key: EMOTION_GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_MODEL
+        value: gemini-4-helium
+      - key: AUDIO_STORAGE_DIR
+        value: /tmp/audio
+      - key: LLM_PROVIDER
+        value: gemini

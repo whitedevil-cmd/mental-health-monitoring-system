@@ -36,11 +36,13 @@ class Settings(BaseSettings):
     LOG_LEVEL: str = "info"
 
     # LLM / Emotion model
+    EMOTION_BACKEND: str = "local"  # "local" (PyTorch/HF) | "gemini" (lightweight API)
+    EMOTION_GEMINI_MODEL: str = "gemini-3.5-flash-lite"
     MODEL_NAME: str = "superb/wav2vec2-base-superb-er"
     LLM_PROVIDER: str | None = "gemini"
     LLM_API_KEY: str | None = None
     GEMINI_API_KEY: str | None = None
-    GEMINI_MODEL: str = "gemini-2.5-flash-lite"
+    GEMINI_MODEL: str = "gemini-4-helium"
     GEMINI_API_BASE_URL: str = "https://generativelanguage.googleapis.com/v1beta"
 
     # Deepgram Speech-to-Text (REST uploads)

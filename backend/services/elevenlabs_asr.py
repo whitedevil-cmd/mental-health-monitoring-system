@@ -11,7 +11,10 @@ import logging
 from typing import Any, Callable
 from urllib.parse import urlparse
 
-import librosa
+try:
+    import librosa
+except ImportError:  # pragma: no cover - optional heavy dependency
+    librosa = None  # type: ignore
 import numpy as np
 import soundfile as sf
 try:
@@ -71,7 +74,13 @@ def _decode_audio_to_pcm16(audio_bytes: bytes, *, target_sr: int = 16000) -> tup
 
     audio = np.asarray(audio, dtype=np.float32)
     if sr != target_sr and audio.size:
-        audio = librosa.resample(audio, orig_sr=sr, target_sr=target_sr)
+        if librosa is not None:
+            audio = librosa.resample(audio, orig_sr=sr, target_sr=target_sr)
+        else:
+            target_len = max(1, int(round(audio.size * (target_sr / float(sr)))))
+            old_idx = np.linspace(0.0, 1.0, num=audio.size, endpoint=True)
+            new_idx = np.linspace(0.0, 1.0, num=target_len, endpoint=True)
+            audio = np.interp(new_idx, old_idx, audio).astype(np.float32)
         sr = target_sr
 
     audio = np.clip(audio, -1.0, 1.0)

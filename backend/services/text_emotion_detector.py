@@ -5,6 +5,9 @@ from __future__ import annotations
 from functools import lru_cache
 from typing import Any
 
+from backend.services.gemini_emotion import detect_text_emotion_gemini
+from backend.utils.config import get_settings
+
 MODEL_ID = "j-hartmann/emotion-english-distilroberta-base"
 
 
@@ -18,6 +21,9 @@ class TextEmotionDetector:
         """Return emotion probability scores for the provided text."""
         if not text or not text.strip():
             raise ValueError("Text input is required for emotion detection.")
+
+        if (get_settings().EMOTION_BACKEND or "local").strip().lower() == "gemini":
+            return detect_text_emotion_gemini(text)
 
         classifier = _get_classifier(self._model_id)
         predictions = classifier(text, truncation=True)
